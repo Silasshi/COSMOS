@@ -88,7 +88,7 @@ from datasets import load_dataset
 cosmos = load_dataset("Yuhongshi/COSMOS", split="test")
 row = cosmos[0]
 row["image"]                 # a PIL image
-print(row["form_question"])  # the instruction, the context, the question, the lettered options and the answer format
+print(row["form_question"])  # the full text the model receives with the image
 print(row["form_answer"])
 ```
 

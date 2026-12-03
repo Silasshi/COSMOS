@@ -1,23 +1,82 @@
-# COSMOS
-
-Code for *Can AI Do Visually Grounded Scientific Reasoning in Counterfactual Worlds?*
-
-[Yuhong Shi](https://www.linkedin.com/in/yuhong-shi-silas/)<sup>1</sup>, [Sean Wu](https://seannwu.github.io)<sup>2</sup>, [Junchi Yu](https://samyu0304.github.io)<sup>1</sup>, [Su Liu](https://www.linkedin.com/in/suliu-sl/)<sup>3</sup>, [Yupeng Chen](https://samchen2003.github.io)<sup>1</sup>, [Linjie Li](https://scholar.google.com/citations?user=WR875gYAAAAJ)<sup>4</sup>, [Philip Torr](https://eng.ox.ac.uk/people/philip-torr)<sup>1</sup>, [Kevin Qinghong Lin](https://qhlin.me)<sup>1</sup>
-
-<sup>1</sup>University of Oxford, <sup>2</sup>Stanford University, <sup>3</sup>University of Cambridge, <sup>4</sup>University of Washington
-
-[Project page](https://cosmos-sci.github.io) | [Dataset](https://huggingface.co/datasets/Yuhongshi/COSMOS) | [Leaderboard](https://cosmos-sci.github.io/#compare)
-
 <p align="center">
-  <img src="data/sample/images/phys_rainbow/rainbow-f196c183-c1.jpg" width="300" alt="A real image of a rainbow">
-  <img src="data/sample/images/phys_rainbow/rainbow-f196c183-c2.jpg" width="300" alt="The counterfactual image of the same rainbow, its colors in reverse order">
+  <img src="assets/cosmos_logo.png" width="110" alt="COSMOS logo">
 </p>
 
-A real image of a rainbow (left) and its counterfactual image (right), in which the refractive index of water increases with wavelength, so that the colors appear in reverse order. Both images are edited from *Rainbow over Unterer Rheinweg, Basel, Switzerland* by Jules Verne Times Two ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Rainbow_over_Unterer_Rheinweg,_Basel,_Switzerland_julesvernex2-2.jpg)).
+<h1 align="center">COSMOS</h1>
+
+<p align="center">
+  <b>Can AI Do Visually Grounded Scientific Reasoning in Counterfactual Worlds?</b>
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/yuhong-shi-silas/">Yuhong Shi</a><sup>1</sup>,
+  <a href="https://seannwu.github.io">Sean Wu</a><sup>2</sup>,
+  <a href="https://samyu0304.github.io">Junchi Yu</a><sup>1</sup>,
+  <a href="https://www.linkedin.com/in/suliu-sl/">Su Liu</a><sup>3</sup>,
+  <a href="https://samchen2003.github.io">Yupeng Chen</a><sup>1</sup>,
+  <a href="https://scholar.google.com/citations?user=WR875gYAAAAJ">Linjie Li</a><sup>4</sup>,
+  <a href="https://eng.ox.ac.uk/people/philip-torr">Philip Torr</a><sup>1</sup>,
+  <a href="https://qhlin.me">Kevin Qinghong Lin</a><sup>1</sup>
+  <br>
+  <sup>1</sup>University of Oxford&emsp;<sup>2</sup>Stanford University&emsp;<sup>3</sup>University of Cambridge&emsp;<sup>4</sup>University of Washington
+</p>
+
+<p align="center">
+  <a href="https://cosmos-sci.github.io"><img src="https://img.shields.io/badge/Project-Page-2E5AA8?style=flat&logo=googlechrome&logoColor=white" alt="Project page"></a>
+  <a href="https://huggingface.co/datasets/Yuhongshi/COSMOS"><img src="https://img.shields.io/badge/Dataset-Hugging%20Face-FFD21E?style=flat&logo=huggingface&logoColor=black" alt="Dataset on Hugging Face"></a>
+  <a href="https://cosmos-sci.github.io/#compare"><img src="https://img.shields.io/badge/Leaderboard-19%20VLMs-D7263D?style=flat" alt="Leaderboard"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/Code-Apache%202.0-555555?style=flat" alt="Code license: Apache 2.0"></a>
+  <a href="docs/licenses.md"><img src="https://img.shields.io/badge/Data-CC%20BY--SA%204.0-555555?style=flat" alt="Data license: CC BY-SA 4.0"></a>
+</p>
+
+<p align="center">
+  <img src="assets/teaser.png" width="100%" alt="Deduction, induction and abduction on one rainbow, and the counterfactual rainbow of Visual Deduction">
+</p>
+
+**COSMOS disentangles scientific reasoning from memorization.** An illustration of three representative forms of scientific reasoning (deduction, induction, and abduction) on one rainbow, whose colors are ordered by wavelength. We test VLMs by asking them to explain what an image shows. On the real image, memorization and reasoning from the image give the same answer. To avoid this, our "Visual Deduction" constructs the counterfactual image by reversing the color order, as if the refractive index of water increased with wavelength, so that memorization fails and only reasoning from the image succeeds. GT denotes the ground-truth law that each image depicts.
+
+## News
+
+- **2026-12-03**: The code is released.
+- **2026-12-02**: The dataset is released on [Hugging Face](https://huggingface.co/datasets/Yuhongshi/COSMOS).
 
 ## Abstract
 
 Most scientific discoveries begin with abduction—identifying an anomaly and then formulating a hypothesis to explain it. Humans observe such anomalies most naturally through vision, as when the positron was discovered in a cloud-chamber photograph. However, testing whether vision-language models (VLMs) can reason in this way poses two obstacles: familiar phenomena can be explained from memorized knowledge, and arbitrary visual anomalies are not scientifically explainable. Motivated by this, we introduce the Counterfactual Scientific Multimodal Space (COSMOS), a testbed for visually grounded scientific reasoning with 4,923 questions on 1,641 real and counterfactual images across five natural sciences. COSMOS is built by "Visual Deduction": first modifying a scientific law (e.g., letting the refractive index of water increase with wavelength), then inferring how the modified law would manifest in real-world images (a rainbow whose colors appear in reverse order), making the resulting anomalies explainable yet impossible to resolve through memorization alone. To fully diagnose VLMs' capabilities, we ask three separate questions about every image: "Anomaly" (whether the scene obeys real-world laws), "Law" (which law has changed), and "Form" (what form it has taken). Across nineteen VLMs, we find that (i) scientific reasoning in counterfactual worlds is substantially harder than in the real world, (ii) VLMs' scientific reasoning is biased toward real-world priors: most of their wrong answers on counterfactual images give the real-world answer, and (iii) VLMs struggle to recognize and accept anomalies in images. The main bottleneck lies in grounding scientific reasoning in visual perception.
+
+## Visual Deduction
+
+<p align="center">
+  <img src="assets/visual_deduction.png" width="85%" alt="The real image, an arbitrary anomaly and two counterfactual images of a rainbow">
+</p>
+
+**One phenomenon under Visual Deduction.** The real image and two counterfactual images of a rainbow, beside an arbitrary anomaly (Wrong) that follows from no law. Only the counterfactual images are both memorization-resistant and explainable by a modified law.
+
+## Construction
+
+<p align="center">
+  <img src="assets/construction.png" width="100%" alt="The four steps of the COSMOS construction">
+</p>
+
+**Illustration of the COSMOS construction.** **(a) Phenomenon collection**: phenomena from Wikipedia are kept only if they are observable, attributable, discernible, and illustrable. **(b) Law deduction**: a model modifies the law of each phenomenon and deduces step by step how the scene should appear, once from text alone and once from a retrieved image, and the result is written as an **editing instruction** only when the two agree. **(c) Image generation**: from the original image that a human picks, the **AIGC model** renders the real and the counterfactual images. The *VLM as judge* has an image redrawn when the image does not show the change as designed or also alters other parts of the image, and the *human in the loop* admits the phenomenon or sends its design back to (b). **(d) Question design**: every image of a phenomenon receives the same context and three questions, which differ only in their correct answers.
+
+## Examples
+
+<p align="center">
+  <img src="assets/examples.png" width="100%" alt="Real and counterfactual images from chemistry, biology, Earth science and astronomy with one model's answers">
+</p>
+
+**Examples from four natural sciences.** One phenomenon each from chemistry, biology, earth science, and astronomy, with its real and counterfactual images and GPT-6 Luna's answers to the three questions. The questions are simplified slightly for clarity and brevity.
+
+## Results
+
+<p align="center">
+  <img src="assets/human_study.png" width="100%" alt="Accuracy of the human participants and four VLMs on the questionnaires of the human study">
+</p>
+
+**Humans against the VLMs (%).** Acc<sub>both</sub> on each question and Acc<sub>all</sub> (All) of the participants, Claude Fable 5.2 and the ablation models on the 215 questionnaires the participants completed. Each model's bars show it answering a whole questionnaire in one conversation (multi-turn), and the tick on each bar shows it answering each question in a separate call (single-turn).
+
+The [leaderboard](https://cosmos-sci.github.io/#compare) on the project page gives the main results of all nineteen VLMs.
 
 ## Dataset
 
@@ -83,6 +142,9 @@ Credentials are read from the process environment only: `ANTHROPIC_API_KEY`, `OP
 
 ## Repository layout
 
+<details>
+<summary>The folders of the repository</summary>
+
 ```
 cosmos/            shared library: settings and paths, JSON and CSV helpers, hashing, prompt loader, reply schemas,
                    the call loop with waits, call records, scoring, statistics, the release lists
@@ -98,7 +160,10 @@ prompts/           every prompt a model receives, one file per prompt, with the 
 data/              the sample and the description of the dataset
 docs/              construction, evaluation, data schema, licenses
 tests/             offline tests, with small fixtures in tests/golden/
+assets/            the logo and the figures of this page
 ```
+
+</details>
 
 ## License
 
@@ -114,3 +179,18 @@ The code, including the prompts, is released under the Apache License 2.0 (`LICE
   url    = {https://cosmos-sci.github.io}
 }
 ```
+
+## Image credits
+
+<details>
+<summary>The photographs and icons in the figures of this page</summary>
+
+The figures are those of the paper, and every edited image in them carries the license of its original image.
+
+- Rainbow over Unterer Rheinweg, Basel, Switzerland by Jules Verne Times Two (CC BY-SA 4.0, via Wikimedia Commons): the rainbow of the first figure, of the Visual Deduction figure and of the construction figure.
+- A rainbow at sunset after rain in Gaziantep, Turkey.IMG 2448 by YG01 (CC BY 4.0), Skipton-on-Swale MMB 02 by mattbuck (CC BY-SA 3.0), After the rain - panoramio (9) by Juri Kowski (CC BY-SA 3.0), and Arc en Ciel Plage de Radès by Smailtn (CC BY-SA 4.0), all via Wikimedia Commons: the four observations of the first figure's induction panel.
+- Rainbow over Shorncliffe-01+ by Sheba_Also 17.5 Mil + views (CC BY-SA 2.0, via Flickr) and Double-alaskan-rainbow by Eric Rolph at English Wikipedia (CC BY-SA 2.5, via Wikimedia Commons): retrieved images in the construction figure.
+- Dew 2 by Michael Apel (CC BY 2.5), Phototropism by Tangopaso (CC BY-SA 3.0), and Cotopaxi volcano 2008-06-27T1322 by Gerard Prins (CC BY-SA 3.0), all via Wikimedia Commons, and ESA's PROBA-2 View of Europe's Solar Eclipse by NASA Goddard Photo and Video (CC BY 2.0, via Flickr): the examples figure.
+- The icons, except the Wikipedia mark and the developers' logos beside the model names, are from the Kawaii Lineal color set by Magnific on [Flaticon](https://www.flaticon.com) and are used under the Flaticon free license, which requires this attribution. The COSMOS logo is assembled from the Saturn and Sparkles icons of the Lineal color set by Magnific on Flaticon. The developers' logos are from lobe-icons (MIT License), and each is the trademark of its owner.
+
+</details>

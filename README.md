@@ -125,8 +125,11 @@ The four steps of the construction pipeline and its human review, as the paper's
 Two decisions are made by a person: which retrieved image becomes the original image of a phenomenon, and which generated images do not work. Neither needs a form service. `cosmos-review select-page` and `review-sheet` write a page or a picture, and the person's answer is a small JSON file that `cosmos-review select --answers` and `pull --answers` read:
 
 ```
-{"pick": 2, "none_reason": ""}                         selection of the original image (the rank shown; 0 for none)
-{"ticked": ["Version 2"], "comment": ""}                the versions that do not work (an empty list: all work)
+# selection of the original image: the rank shown, or 0 for none
+{"pick": 2, "none_reason": ""}
+
+# the versions that do not work: an empty list when all work
+{"ticked": ["Version 2"], "comment": ""}
 ```
 
 `cosmos-deduce render`, `cosmos-generate render` and `cosmos-questions render` print the text of a model call without making it, and `construction/human_review/README.md` describes the human steps. Every prompt a model receives is in `prompts/`, one file per prompt, and `prompts/README.md` maps the prompts printed in the paper to their files.

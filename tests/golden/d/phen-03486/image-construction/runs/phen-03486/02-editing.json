@@ -1,0 +1,25 @@
+{
+ "variants": [
+  {
+   "images": [
+    {
+     "sha256": "345fe08cc2e92211e2b69b8c4ddfb1be1d79127b8b508646bafb0363f2edb7ae"
+    }
+   ]
+  },
+  {
+   "images": [
+    {
+     "sha256": "7acc22817ed2e46dde5a59eac004e8e017aaffd661fe0b06801ae02a4e949ae6"
+    }
+   ]
+  },
+  {
+   "images": [
+    {
+     "sha256": "eb1bec42132710381414077b37e6de593fd49232eb977a5ddae094a9953298cf"
+    }
+   ]
+  }
+ ]
+}

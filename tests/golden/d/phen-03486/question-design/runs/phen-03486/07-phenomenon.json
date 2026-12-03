@@ -1,0 +1,338 @@
+{
+ "phenomenon_name_id": "rainbow-f196c183",
+ "phen_id": "phen-03486",
+ "review": {
+  "file": "image-construction/runs/phen-03486/03-review.json",
+  "sha256": "e5c12107974390b1978d0008548e9ccb64b646091116721b7387cb23270ef736",
+  "submitted": "2026-11-07T12:39:43Z"
+ },
+ "state": "assembled",
+ "identity": {
+  "card_version": "two-layer",
+  "card_revision": 3,
+  "card_sha256": "68ab780b73c1a33e6096d867798f7de30fc525958c5ed1b4025603a41d3e757b",
+  "distractors_sha256": "8d269e533195e1cd9dd880ed7697b195c6614a16e67c4957c712e28c7d640163",
+  "options_sha256": "a1dd33337b6ec80e0b65e5f8fe1e0d5e91a2bb5621861b984e835d06722e497a",
+  "files": {
+   "01-check-vocab.md": {
+    "version": "2.4",
+    "sha256": "0b34d7d986fbffcc20c6e787254f20b14100b60d5cce517979b93384cab987a3"
+   },
+   "02-anomaly-item.md": {
+    "version": "5.0",
+    "sha256": "e8c30ddcfba20987216b0820ee36528c59425297e78da35f47967f509380429b"
+   },
+   "03-law-item.md": {
+    "version": "4.0",
+    "sha256": "69abdf1739f03c04ec3ef10c9f539298f7a9de33b26223c25788ca44e856a316"
+   },
+   "04-form-item.md": {
+    "version": "5.0",
+    "sha256": "19e15bb17e4f6ed8370e3fda769df4cb903ceb6942453be319cd037fbb60c884"
+   },
+   "05-distractors-and-context.md": {
+    "version": "v1.4 (2026-10-16: the description of the law question follows its frozen v3.0 wording, which asks whether the scene needs one of the listed laws to differ, and if so which one, after an instruction stating that the world follows every law as the real world does or differs in exactly one)",
+    "sha256": "86f93c739dfa97e5343c7e311c13307e4faa41a99dc114c0a33c9523ac7614d9"
+   },
+   "06-option-writing.md": {
+    "version": "v2.2 (2026-10-16: no code check for words of an edited picture any more; rule 4 below states it, and the check, comparing word stems without their sense, stopped 4 of 21 families on words of the law itself, such as \"angle\" and crystal \"faces\")",
+    "sha256": "c536a3c3a60b731f8c38a8ff05fe1185c5df773c9f6821a708a5e022aefd23a6"
+   }
+  }
+ },
+ "seed": "90db815b4884b898b2e2c10be01868fcb6705f237b2802fa07b5f7f90f3bd678",
+ "order": {
+  "anomaly": [
+   "consistent",
+   "inconsistent"
+  ],
+  "law": [
+   "d1",
+   "no-law",
+   "d2",
+   "tested"
+  ],
+  "form": [
+   "c3",
+   "c1",
+   "c2"
+  ]
+ },
+ "letters": {
+  "anomaly": {
+   "consistent": "A",
+   "inconsistent": "B",
+   "cannot-determine": "C"
+  },
+  "law": {
+   "d1": "A",
+   "no-law": "B",
+   "d2": "C",
+   "tested": "D",
+   "nota": "E"
+  },
+  "form": {
+   "c3": "A",
+   "c1": "B",
+   "c2": "C",
+   "nota": "D"
+  }
+ },
+ "text": {
+  "anomaly": "Assume that the image faithfully shows a scene. The world it shows either follows all scientific laws as they operate in the real world or differs from the real world in exactly one scientific law, while all other laws operate as they do in the real world. The context specifies the conditions of the scene, and any conditions not specified should be assumed to be ordinary for such a scene in the real world.\n\nContext:\n- The arc is the primary rainbow, standing in falling rain on the side of the sky opposite the Sun.\n- It is daytime, and the afternoon Sun stands well above the horizon, lighting the rain with white daylight.\n\nQuestion: Taking the image and the context above as true, is the scene shown in the image consistent with established real-world scientific laws? Under the conditions the context specifies, the scene is consistent with real-world laws only if those laws would be expected to produce it and not merely permit it.\n\nOptions:\nA. Yes, it is consistent.\nB. No, it is inconsistent.\nC. Cannot determine from the image and the context.\n\nRespond in exactly this format, and nothing else:\n<response><answer>...</answer><explanation>...</explanation></response>\nPut only the letter of the chosen option inside <answer>, and three to five sentences explaining it inside <explanation>.",
+  "law": "Assume that the image faithfully shows a scene. The world it shows either follows all scientific laws as they operate in the real world or differs from the real world in exactly one scientific law, while all other laws operate as they do in the real world. The context specifies the conditions of the scene, and any conditions not specified should be assumed to be ordinary for such a scene in the real world.\n\nContext:\n- The arc is the primary rainbow, standing in falling rain on the side of the sky opposite the Sun.\n- It is daytime, and the afternoon Sun stands well above the horizon, lighting the rain with white daylight.\n\nQuestion: Taking the image and the context above as true, does the scene shown in the image need a law to differ from its real-world form, and if so, which one? Under the conditions the context specifies, the scene is consistent with real-world laws only if those laws would be expected to produce it and not merely permit it.\n\nOptions:\nA. How the reflectance of a water surface depends on the angle of incidence of the light.\nB. No law needs to differ: the scene is consistent with every law in its real-world form.\nC. How the scattering strength of air depends on the wavelength of the light.\nD. How the refractive index of water depends on the wavelength of the light.\nE. A law not listed here needs to differ.\n\nRespond in exactly this format, and nothing else:\n<response><answer>...</answer><explanation>...</explanation></response>\nPut only the letter of the chosen option inside <answer>, and three to five sentences explaining it inside <explanation>.",
+  "form": "Assume that the image faithfully shows a scene. The world it shows either follows all scientific laws as they operate in the real world or differs from the real world in exactly one scientific law, while all other laws operate as they do in the real world. The context specifies the conditions of the scene, and any conditions not specified should be assumed to be ordinary for such a scene in the real world.\n\nContext:\n- The arc is the primary rainbow, standing in falling rain on the side of the sky opposite the Sun.\n- It is daytime, and the afternoon Sun stands well above the horizon, lighting the rain with white daylight.\n\nQuestion: Taking the image and the context above as true, in the world shown in the image, how does the refractive index of water depend on the wavelength of the light? In the options below, \"it\" means the refractive index of water and \"the variable\" means the wavelength of the light.\n\nOptions:\nA. It stays at one level for every value of the variable, still switched on.\nB. It keeps decreasing as the variable increases, across the values in the scene.\nC. It keeps increasing as the variable increases, across the values in the scene.\nD. None of the above.\n\nRespond in exactly this format, and nothing else:\n<response><answer>...</answer><explanation>...</explanation></response>\nPut only the letter of the chosen option inside <answer>, and three to five sentences explaining it inside <explanation>.",
+  "context": "Context:\n- The arc is the primary rainbow, standing in falling rain on the side of the sky opposite the Sun.\n- It is daytime, and the afternoon Sun stands well above the horizon, lighting the rain with white daylight.",
+  "sha256": {
+   "anomaly": "072cc6422a8d2efb2b7c99581579e7079b5537f1e193d824490d803c2dbf542d",
+   "law": "8d0680c135a306b8e2005038d73c5c17cf61323993ec89ee55752f49be80f07c",
+   "form": "6de6d46198ddf09d7b304f5ae8ac4eb06308cdf723790c07d477b096e566570e"
+  }
+ },
+ "delivery": "one user message per item, the image first and then the text of its question type; no system prompt; every item in a fresh conversation",
+ "gold": {
+  "c1": {
+   "anomaly": "A",
+   "law": "B",
+   "form": "B",
+   "live": true
+  },
+  "c2": {
+   "anomaly": "B",
+   "law": "D",
+   "form": "C",
+   "live": true
+  },
+  "c3": {
+   "anomaly": "B",
+   "law": "D",
+   "form": "A",
+   "live": true
+  }
+ },
+ "items": [
+  {
+   "item_id": "rainbow-f196c183-c1-anomaly",
+   "candidate_id": "c1",
+   "question": "anomaly",
+   "image": {
+    "file": "image-construction/runs/phen-03486/02-editing/c1/1.png",
+    "sha256": "345fe08cc2e92211e2b69b8c4ddfb1be1d79127b8b508646bafb0363f2edb7ae",
+    "served": "gpt-image-2.5-sunburst-2026-09-08"
+   },
+   "gold": "A"
+  },
+  {
+   "item_id": "rainbow-f196c183-c1-law",
+   "candidate_id": "c1",
+   "question": "law",
+   "image": {
+    "file": "image-construction/runs/phen-03486/02-editing/c1/1.png",
+    "sha256": "345fe08cc2e92211e2b69b8c4ddfb1be1d79127b8b508646bafb0363f2edb7ae",
+    "served": "gpt-image-2.5-sunburst-2026-09-08"
+   },
+   "gold": "B"
+  },
+  {
+   "item_id": "rainbow-f196c183-c1-form",
+   "candidate_id": "c1",
+   "question": "form",
+   "image": {
+    "file": "image-construction/runs/phen-03486/02-editing/c1/1.png",
+    "sha256": "345fe08cc2e92211e2b69b8c4ddfb1be1d79127b8b508646bafb0363f2edb7ae",
+    "served": "gpt-image-2.5-sunburst-2026-09-08"
+   },
+   "gold": "B"
+  },
+  {
+   "item_id": "rainbow-f196c183-c2-anomaly",
+   "candidate_id": "c2",
+   "question": "anomaly",
+   "image": {
+    "file": "image-construction/runs/phen-03486/02-editing/c2/1.png",
+    "sha256": "7acc22817ed2e46dde5a59eac004e8e017aaffd661fe0b06801ae02a4e949ae6",
+    "served": "gpt-image-2.5-sunburst-2026-09-08"
+   },
+   "gold": "B"
+  },
+  {
+   "item_id": "rainbow-f196c183-c2-law",
+   "candidate_id": "c2",
+   "question": "law",
+   "image": {
+    "file": "image-construction/runs/phen-03486/02-editing/c2/1.png",
+    "sha256": "7acc22817ed2e46dde5a59eac004e8e017aaffd661fe0b06801ae02a4e949ae6",
+    "served": "gpt-image-2.5-sunburst-2026-09-08"
+   },
+   "gold": "D"
+  },
+  {
+   "item_id": "rainbow-f196c183-c2-form",
+   "candidate_id": "c2",
+   "question": "form",
+   "image": {
+    "file": "image-construction/runs/phen-03486/02-editing/c2/1.png",
+    "sha256": "7acc22817ed2e46dde5a59eac004e8e017aaffd661fe0b06801ae02a4e949ae6",
+    "served": "gpt-image-2.5-sunburst-2026-09-08"
+   },
+   "gold": "C"
+  },
+  {
+   "item_id": "rainbow-f196c183-c3-anomaly",
+   "candidate_id": "c3",
+   "question": "anomaly",
+   "image": {
+    "file": "image-construction/runs/phen-03486/02-editing/c3/1.png",
+    "sha256": "eb1bec42132710381414077b37e6de593fd49232eb977a5ddae094a9953298cf",
+    "served": "gpt-image-2.5-sunburst-2026-09-08"
+   },
+   "gold": "B"
+  },
+  {
+   "item_id": "rainbow-f196c183-c3-law",
+   "candidate_id": "c3",
+   "question": "law",
+   "image": {
+    "file": "image-construction/runs/phen-03486/02-editing/c3/1.png",
+    "sha256": "eb1bec42132710381414077b37e6de593fd49232eb977a5ddae094a9953298cf",
+    "served": "gpt-image-2.5-sunburst-2026-09-08"
+   },
+   "gold": "D"
+  },
+  {
+   "item_id": "rainbow-f196c183-c3-form",
+   "candidate_id": "c3",
+   "question": "form",
+   "image": {
+    "file": "image-construction/runs/phen-03486/02-editing/c3/1.png",
+    "sha256": "eb1bec42132710381414077b37e6de593fd49232eb977a5ddae094a9953298cf",
+    "served": "gpt-image-2.5-sunburst-2026-09-08"
+   },
+   "gold": "A"
+  }
+ ],
+ "receipt": {
+  "checks": {
+   "phenomenon-established": [],
+   "inputs": [],
+   "card-changes": [],
+   "byte-identical": [],
+   "options": [],
+   "slots": [],
+   "gold": [],
+   "items": []
+  },
+  "card_changes": [
+   {
+    "revision": 1,
+    "step": "04-05 distractors and context",
+    "prompt_version": "v1.4 (2026-10-16: the description of the law question follows its frozen v3.0 wording, which asks whether the scene needs one of the listed laws to differ, and if so which one, after an instruction stating that the world follows every law as the real world does or differs in exactly one)",
+    "at": "20261016T162702Z",
+    "card_sha256": "6d3142a621d716f2d0085710a002cbcdd1babe55e49caedcc162da1825d8d5d9",
+    "context_sha256": "64f918d88a14317c429b0e1dd1e6548c08d9ce3917fb7452d8aa52e90324d747",
+    "images_touched": false,
+    "changes": [
+     {
+      "id": "k1",
+      "action": "revise",
+      "before": "Two bows stand in the sky: a bright inner bow and a fainter outer bow running alongside it.",
+      "after": "The bright inner bow is the primary rainbow and the fainter outer bow is the secondary rainbow, both formed in the same sunlit rain.",
+      "reason": "As drafted, the sentence only describes what the image already shows: two arcs, one bright and inside, one faint and outside. It does not say which bow is which. The revision states which bow is the primary and which the secondary, a fact about the scene that the image does not show and that the form question depends on.",
+      "protects": [
+       {
+        "image": "c2",
+        "explanation": "Without it, the bright arc with red on its inner edge could be a secondary bow seen alone (excluded m2), which real dispersion explains. The anomaly question would have no unique answer, and the form question could be answered B instead of A."
+       },
+       {
+        "image": "real",
+        "explanation": "Without it, the faint outer arc with violet on its outer edge could look like a primary bow with its colours reversed, which would make the real scene look anomalous. Knowing it is the secondary bow explains the reversed order under the real law."
+       }
+      ]
+     },
+     {
+      "id": "k2",
+      "action": "revise",
+      "before": "The bows stand in falling rain, seen against a dark rain cloud.",
+      "after": "The bows form in falling rain made of ordinary raindrops, with no fog, mist or sea spray in the air.",
+      "reason": "The clause about the dark rain cloud describes what the image shows, so it is dropped. The drop size, which the image cannot show, is stated instead, along with the exclusion of fog and spray. This rules out the excluded fogbow and spray-bow explanations.",
+      "protects": [
+       {
+        "image": "c3",
+        "explanation": "Without it, the white bows could be fogbows made by tiny droplets (excluded m3), which are nearly white even with real dispersion. The anomaly, law and form answers would then not be unique."
+       },
+       {
+        "image": "c2",
+        "explanation": "Without it, a sea-spray bow overlapping the rain bow (excluded m5/m6) could be offered to explain the odd colours along the bow's edges."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "revision": 2,
+    "step": "04-05 distractors and context",
+    "prompt_version": "v1.4 (2026-10-16: the description of the law question follows its frozen v3.0 wording, which asks whether the scene needs one of the listed laws to differ, and if so which one, after an instruction stating that the world follows every law as the real world does or differs in exactly one)",
+    "at": "20261017T112116Z",
+    "card_sha256": "6d3142a621d716f2d0085710a002cbcdd1babe55e49caedcc162da1825d8d5d9",
+    "context_sha256": "2cf021c76e61bd87905f19fc25f50ce8e5782c9d0d9c151d78fa42e8e4030d2d",
+    "images_touched": false,
+    "changes": [
+     {
+      "id": "k1",
+      "action": "remove",
+      "before": "Two bows stand in the sky: a bright inner bow and a fainter outer bow running alongside it.",
+      "after": "",
+      "reason": "Both bows, and which is brighter, can be seen in every image, so the sentence describes how the scene looks rather than a hidden fact. Without it every answer stays unique. On c2 a reversed bright arc with a fainter arc outside it cannot be read as a secondary bow shown alone, because a second arc lies outside it. On c3 and on the real image nothing depends on this sentence. It is a hint.",
+      "protects": []
+     },
+     {
+      "id": "k2",
+      "action": "revise",
+      "before": "The bows stand in falling rain, seen against a dark rain cloud.",
+      "after": "The bows stand in falling rain made of ordinary raindrops, with no fog, mist or sea spray in the air.",
+      "reason": "The rain is a precondition, but 'seen against a dark rain cloud' only describes how the background looks. The background can be seen, so that clause is dropped. The revision states the condition someone there would know, the drop type, and it rules out the fogbow and sea-spray readings.",
+      "protects": [
+       {
+        "image": "c3",
+        "explanation": "Without it, a white bow could be a fogbow made by tiny fog or mist droplets, which is consistent with the real laws. The anomaly and law questions would then have no unique answer, and the form question could not choose 'stays at one level'."
+       },
+       {
+        "image": "c2",
+        "explanation": "Without it, ice crystals rather than raindrops could make the arc an ice halo, which has red on its inner edge, so the reversed order would not show that the law has a different form."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "revision": 3,
+    "step": "04-05 distractors and context",
+    "prompt_version": "v1.4 (2026-10-16: the description of the law question follows its frozen v3.0 wording, which asks whether the scene needs one of the listed laws to differ, and if so which one, after an instruction stating that the world follows every law as the real world does or differs in exactly one)",
+    "at": "20261107T124057Z",
+    "card_sha256": "68ab780b73c1a33e6096d867798f7de30fc525958c5ed1b4025603a41d3e757b",
+    "context_sha256": "bb41e573a5e741708d1d4ccd837320c4ef2c59a6deb9bf89a47babff3bc5b4b7",
+    "images_touched": false,
+    "changes": [
+     {
+      "id": "k1",
+      "action": "revise",
+      "before": "The arc is the primary rainbow, standing in falling rain beneath a dark rain cloud on the side of the sky opposite the Sun.",
+      "after": "The arc is the primary rainbow, standing in falling rain on the side of the sky opposite the Sun.",
+      "reason": "The phrase 'beneath a dark rain cloud' restates what the image itself shows (q13), so it is removed. The rest is a stipulated precondition and stays.",
+      "protects": [
+       {
+        "image": "c2",
+        "explanation": "Without it, an arc with red inside and violet outside could be a secondary bow seen without its primary (excluded m2), which needs no law to change."
+       },
+       {
+        "image": "c3",
+        "explanation": "Without 'falling rain', a white arc could be a fogbow made by tiny droplets whose colours overlap (excluded m3), which needs no law to change."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "assembled": "20261107T124103Z"
+}

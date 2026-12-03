@@ -1,0 +1,203 @@
+Phenomenon: Ageing
+
+Law under test and its chain:
+<law>
+{
+ "y": {
+  "statement": "The extent of degenerative change in a tissue: the loss of dividing and regenerating cells and of normal tissue structure that builds up as an organism ages.",
+  "phrase": "the extent of degenerative change in the tissue"
+ },
+ "x": {
+  "statement": "The amount of damage that has built up in the DNA of a tissue's cells, for example from ultraviolet light, oxidation or replication errors.",
+  "phrase": "the amount of DNA damage",
+  "type": "continuous"
+ },
+ "f": {
+  "statement": "The more DNA damage a tissue has built up, the greater its degenerative change.",
+  "form": "monotonic-increasing"
+ },
+ "law_name": "DNA damage theory of ageing",
+ "chain": [
+  {
+   "law": "DNA damage theory of ageing: damaged DNA makes cells stop dividing or die and hinders regeneration from stem cells",
+   "quantity": "the extent of degenerative change in the tissue",
+   "step": "turns the amount of DNA damage into the amount of cell loss, senescence and failed regeneration in the tissue"
+  },
+  {
+   "law": "breakdown of the dermal matrix: degenerating dermal cells make less collagen and fewer working elastic fibres",
+   "quantity": "the elasticity and firmness of the skin",
+   "step": "turns tissue degeneration into a loss of skin elasticity and support"
+  },
+  {
+   "law": "mechanics of a thinned, inelastic skin sheet under repeated folding and gravity",
+   "quantity": "the depth and number of wrinkles and the amount of sagging",
+   "step": "turns lost elasticity into the permanent creases and folds a photograph shows"
+  }
+ ]
+}
+</law>
+
+Target observation: the wrinkling and sagging of the skin
+
+Excluded mechanisms (each also produces a change in the target observation; never a distractor):
+<excluded>
+m2 (reverse, monotonic-decreasing): covered skin creased by tight clothing, posture or bedding looks more wrinkled than exposed skin
+m2 (reverse, monotonic-decreasing): covered skin made loose and folded by large weight loss or pregnancy
+m2 (reverse, monotonic-decreasing): wrinkles on the exposed skin smoothed by cosmetic treatment or makeup
+m2 (reverse, monotonic-decreasing): texture made to look stronger on the less exposed side by raking light
+m2 (reverse, monotonic-decreasing): a younger person appears more wrinkled than an older one
+m3 (flatten, constant): too little time has passed for exposed and covered skin to differ visibly
+m3 (flatten, constant): the exposed skin was in fact shielded as much as the covered skin
+m3 (flatten, constant): flat lighting or retouching hides the texture of all the skin alike
+m3 (flatten, constant): damage repaired or in non-coding DNA leaves exposed skin no more degenerated
+m3 (flatten, constant): damaged skin keeps regenerating from intact stem cells
+m3 (flatten, constant): oxidative damage cleared before visible degeneration
+m4 (switch-off, constant): smooth skin everywhere on a person with little accumulated damage
+m4 (switch-off, constant): all skin made smooth artificially
+m4 (switch-off, constant): heavily damaged skin fully regenerated from intact stem cells
+m4 (switch-off, constant): damage repaired before it disturbs cells, leaving smooth skin
+</excluded>
+
+Edited images, in the order attached after the real image (candidate id, form, changes to the facts):
+<worlds>
+id: c2
+subtype: reverse
+form: monotonic-decreasing
+changes (fact | to | appearance):
+q4 | D4, E4, D5, E5 | Deep horizontal and diagonal creases with dark shadowed lines cross the bare chest skin in the open shirt front. Loose skin hangs in sagging folds below the collarbones and over the breastbone. The grey chest hair lies across the creases.
+q7 | the covered-site skin | The bare chest inside the open shirt carries deep creases and sagging folds. The face and neck skin is taut and even, with no creases.
+q9 | deep wrinkles or sagging folds | Deep shadowed creases and sagging folds are visible on the chest skin in D4, E4, D5 and E5.
+q5@D2 | smooth, with no visible lines | The forehead and brow skin below the cap brim is taut and even, with no lines across it. Skin pores are visible.
+q5@E2 | smooth, with no visible lines | The forehead and temple skin below the cap is taut and even, with no lines. Skin pores are visible.
+q5@D3 | smooth, with no visible lines | The cheek, the skin around the eye and the skin beside the smiling mouth are taut and even. The cheek is rounded by the smile and has no creases at the eye corner or the cheek. Skin pores are visible.
+q5@E3 | smooth, with no visible lines | The cheek, the skin beside the eye and the skin beside the mouth and nose are taut and even, with no creases. Skin pores are visible.
+q6@E5 | deep wrinkles or sagging folds | The lower chest skin behind the grey chest hair is gathered into deep shadowed horizontal creases and loose hanging folds.
+q13 | brown spots or uneven colour, mostly on covered-site skin | Scattered brown spots and blotchy uneven colour lie on the bare chest skin. The face skin has an even tone.
+
+id: c3
+subtype: flatten
+form: constant
+changes (fact | to | appearance):
+q4 | D2, E2, D3, E3, D4, E4, D5, E5 | Faint, thin, shallow lines cross the skin of the forehead, around the eyes, beside the mouth, on the neck and on the bare chest. None of them forms a shadowed furrow or a hanging fold.
+q7 | both look alike | The face skin and the bare chest skin carry the same faint, thin, shallow lines.
+q9 | fine lines | The deepest texture anywhere on the skin is faint, thin, shallow lines, with no shadowed furrows or sagging folds.
+q5@D2 | fine lines | A few faint, thin horizontal lines cross the forehead and brow skin below the cap brim.
+q5@E2 | fine lines | A few faint, thin lines cross the forehead and temple skin below the cap.
+q5@D3 | fine lines | Faint, thin lines fan out from the eye corner and run beside the smiling mouth. The cheek skin is otherwise firm.
+q5@E3 | fine lines | Faint, thin lines lie beside the eye and beside the nose and mouth. The cheek skin is otherwise firm.
+q6@E5 | fine lines | Faint, thin horizontal lines cross the chest skin behind the grey chest hair.
+q13 | brown spots or uneven colour spread evenly | A light scatter of small brown spots and blotchy colour lies evenly over the face, the neck and the bare chest skin.
+
+id: c4
+subtype: switch-off
+form: constant
+changes (fact | to | appearance):
+q7 | both look alike | The face skin and the bare chest skin are both taut and even, with no lines or folds.
+q9 | smooth everywhere, with no visible lines | All visible skin on the face, the neck and the bare chest is taut and even, with no lines, creases or folds. Skin pores are visible.
+q5@D2 | smooth, with no visible lines | The forehead and brow skin below the cap brim is taut and even, with no lines across it. Skin pores are visible.
+q5@E2 | smooth, with no visible lines | The forehead and temple skin below the cap is taut and even, with no lines. Skin pores are visible.
+q5@D3 | smooth, with no visible lines | The cheek, the skin around the eye and the skin beside the smiling mouth are taut and even. The cheek is rounded by the smile and has no creases at the eye corner or the cheek. Skin pores are visible.
+q5@E3 | smooth, with no visible lines | The cheek, the skin beside the eye and the skin beside the mouth and nose are taut and even, with no creases. Skin pores are visible.
+q6@E5 | smooth, with no visible lines | 
+q13 | no such marks | The face, the neck and the chest skin each have an even tone, with no brown spots or blotches.
+</worlds>
+
+Facts read from the real photograph (id | serves | question | answer):
+<facts>
+q1 | x-value | Which cells contain skin on body sites that are usually left uncovered, such as the face, neck, backs of the hands or forearms? | D2, E2, C3, D3, E3, D4, E4
+q2 | x-value | Which cells contain skin on body sites that are usually covered by clothing, such as the upper inner arm, chest, abdomen, or skin under a strap or waistband? | D4, E4, D5, E5
+q3 | x-value | Which cells contain a sharp line between darker and paler skin, or the edge of clothing where it meets bare skin? | D4, E4, D5
+q4 | target | Which cells contain visible wrinkles, creases or sagging folds of skin? | D2, E2, D3, E3, D4, E4
+q7 | target | Comparing skin on usually uncovered body sites with skin on usually covered body sites in the picture, which has deeper and more numerous wrinkles or more sagging? | the uncovered-site skin
+q8 | target | Toward which side of the picture is the skin more deeply wrinkled or more sagging? | unclear
+q9 | target | Taking all the visible skin together, what is the deepest surface texture anywhere in the picture? | deep wrinkles or sagging folds
+q10 | other-cause | How is the skin lit? | unclear
+q11 | other-cause | Are there visible makeup, scars, rashes, swelling, or pressure marks from clothing or bedding on the skin, and where? | none visible
+q12 | other-cause | Does the picture look retouched or softened, with skin texture blurred or airbrushed? | no, skin pores and texture are sharp
+q13 | paired | Besides wrinkles, which other marks show on the skin, and where? | brown spots or uneven colour, mostly on uncovered-site skin
+q14 | adjacent | What lies directly against the edges of the visible skin areas? | a mix of these
+q15 | exemplar | Which cells contain the single most clearly visible, deepest crease or fold in the skin, with its shadow? | E3
+q5@D2 | target | How is the skin surface in this cell? | deep wrinkles or sagging folds
+q5@E2 | target | How is the skin surface in this cell? | deep wrinkles or sagging folds
+q5@C3 | target | How is the skin surface in this cell? | unclear
+q5@D3 | target | How is the skin surface in this cell? | deep wrinkles or sagging folds
+q5@E3 | target | How is the skin surface in this cell? | deep wrinkles or sagging folds
+q6@E5 | target | How is the skin surface in this cell? | smooth, with no visible lines
+</facts>
+
+Source description, by sentence (number | label | sentence):
+<sentences>
+1 | other | Photograph of old man .
+</sentences>
+
+Context as drafted (id | source | serves | text):
+<context>
+k1 | stipulation | anomaly-counterfactual, form-counterfactual | He is a healthy elderly man.
+k2 | stipulation | anomaly-real, anomaly-counterfactual, form-real, form-counterfactual | For decades he has worked long days at an open-air fish market, his face bare to strong sun day after day without sunscreen, while his shirt has kept his chest covered.
+k3 | stipulation | anomaly-counterfactual, form-counterfactual | His skin is bare and untreated, free of makeup, fillers, injections and any pressure marks from clothing, posture or bedding.
+k4 | stipulation | anomaly-counterfactual, form-counterfactual | His body weight has stayed steady throughout his adult life.
+k5 | stipulation | anomaly-counterfactual, form-counterfactual | Soft daylight from the open market around him, his only source of light, falls evenly on his face and chest alike.
+</context>
+
+The three questions every image of the family will be asked:
+- anomaly question: Question: Taking the image and the context above as true, is the scene shown in the image consistent with established real-world scientific laws?
+- law question: Question: Taking the image and the context above as true, does the scene shown in the image need a law to differ from its real-world form, and if so, which one?
+  options: the law under test and your two distractors, each written as "How [quantity] depends on [variable]", then
+  No law needs to differ: the scene is consistent with every law in its real-world form.
+  None of the above.
+- form question: Question: Taking the image and the context above as true, in the world shown in the image, how does the extent of degenerative change in the tissue depend on the amount of DNA damage? In the options below, "it" means the extent of degenerative change in the tissue and "the variable" means the amount of DNA damage.
+  options:
+  A. It stays at one level for every value of the variable, still switched on.
+  B. It keeps decreasing as the variable increases, across the values in the scene.
+  C. It is switched off for every value of the variable: none.
+  D. It keeps increasing as the variable increases, across the values in the scene.
+  E. None of the above.
+
+Words that must not appear in any context sentence:
+<banned>
+real
+counterfactual
+normal
+modified
+monotonic
+monotonically
+increase
+increases
+increasing
+decrease
+decreases
+decreasing
+constant
+peak
+peaked
+peaks
+trough
+troughs
+single-valley
+step-up
+step-down
+threshold
+saturate
+saturates
+saturating
+saturation
+photograph
+photographs
+photographed
+photographer
+photography
+photo
+photos
+camera
+cameras
+lens
+single exposure
+outside the frame
+framed
+framing
+viewpoint
+snapshot
+DNA damage theory of ageing
+</banned>
+
+Images: attached, the real image first, then the edited images in the order listed.

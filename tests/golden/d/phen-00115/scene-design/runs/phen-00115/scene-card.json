@@ -1,0 +1,1467 @@
+{
+ "phenomenon_name_id": "air-mass-thunderstorm-d5449882",
+ "pair": {
+  "phen_id": "phen-00115",
+  "phenomenon": "Air-mass thunderstorm",
+  "discipline": "earth science",
+  "defining_feature": "a generally weak, non-severe, short-lived isolated thunderstorm",
+  "variable": "minimal vertical wind shear",
+  "variable_quote": "As they form in areas of minimal vertical wind shear, the thunderstorm's rainfall creates a moist and relatively cool outflow boundary which undercuts the storm's low level inflow, and quickly causes dissipation.",
+  "source_url": "https://en.wikipedia.org/wiki/Air-mass_thunderstorm"
+ },
+ "original_image": {
+  "file_title": "File:Pre Storm Clouds (40294662).jpeg",
+  "source": "commons",
+  "origin": "category:Cumulonimbus clouds",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Pre_Storm_Clouds_(40294662).jpeg",
+  "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Pre_Storm_Clouds_%2840294662%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Pre_Storm_Clouds_%2840294662%29.jpeg/1920px-Pre_Storm_Clouds_%2840294662%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "mime": "image/jpeg",
+  "width": 2048,
+  "height": 1365,
+  "sha1": "a343a4565a651123ee047b7eb0bb8af3ca210c14",
+  "license": "CC-BY-SA",
+  "license_short": "CC BY-SA 3.0",
+  "license_evidence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "author": "Mark Caudill",
+  "title": "Pre Storm Clouds",
+  "description": "500px provided description: Pre Storm Clouds [#sky ,#clouds]",
+  "credit": "Imported from 500px ( archived version ) by the Archive Team . ( detail page )",
+  "original_image_id": "d5449882701935fdc4f261f4bab5e24970af8cf5415e8e6f093066d3ce861740",
+  "local_file": "d5449882701935fd.jpg",
+  "dhash": 54619318585613084238088518439578358376018895575620400827181057509527794950143,
+  "expectations": {
+   "phenomenon_summary": {
+    "lead_verbatim": "An air-mass thunderstorm, also called an \"ordinary\", \"single cell\", \"isolated\" or \"garden variety\" thunderstorm, is a thunderstorm that is generally weak and usually not severe. These storms form in environments where at least some amount of Convective Available Potential Energy (CAPE) is present, but with very low levels of wind shear and helicity. The lifting source, which is a crucial factor in thunderstorm development, is usually the result of uneven heating of the surface, though they can be induced by weather fronts and other low-level boundaries associated with wind convergence. The energy needed for these storms to form comes in the form of insolation, or solar radiation. Air-mass thunderstorms do not move quickly, last no longer than an hour, and have the threats of lightning, as well as showery light, moderate, or heavy rainfall. Lightning characteristics are related to characteristics of the parent thunderstorm, and could induce wildfires near thunderstorms with minimal rainfall. On unusual occasions, there could be a weak downburst and small hail. They are common in temperate zones during a summer afternoon. Like all thunderstorms, the mean-layered wind field the storms form within determine motion. When the deep-layered wind flow is light, outflow boundary progression will determine storm movement. Since thunderstorms can be a hazard to aviation, pilots are advised to fly above any haze layers within regions of better visibility and to avoid flying under the anvil of these thunderstorms, which can be regions where hail falls from the parent thunderstorm. Vertical wind shear is also a hazard near the base of thunderstorms which have generated outflow boundaries.",
+    "plain": "A single, standalone thundercloud — a tall, cauliflower-topped cloud tower, often with a flat spreading top and a gray rain shaft below — that grows on a calm summer afternoon, standing by itself in an otherwise fair sky."
+   },
+   "feature_appearance": "One isolated cumulonimbus cloud (thundercloud) standing apart from other large clouds: a tall white-to-gray tower with crisp, bubbly, cauliflower-like edges, often topped by a flat or fibrous spreading top (anvil); its base is flat and darker gray, and a gray curtain or streaks of rain (rain shaft) often hang from part of the base. It usually towers well above nearby fair-weather cumulus and occupies only part of the sky, with clear or partly cloudy sky around it; in older cells the tower looks softer and fibrous while the anvil remains. Scale cues: landscape, trees, buildings or a horizon beneath it; seen from a distance it fills a fraction of the frame rather than covering the whole sky. Typical lighting is bright afternoon sun, sometimes late-afternoon warm light. Lightning may or may not be visible. The look is of a single cell, not a line, wall, or sky-wide cloud deck, and without the rotating, banded or laminar structures of organised severe storms.",
+   "extra_manifestations": [
+    "Rain shaft or curtain of heavy shower falling from one part of the cloud base",
+    "Lightning bolt from the cloud to the ground (in a single-exposure photo)",
+    "Flat or spreading anvil top, sometimes with the lower tower already softening/dissipating",
+    "Small fair-weather cumulus clouds and growing towering cumulus nearby",
+    "Gust front or low ragged shelf of cloud at the edge of the rain-cooled outflow",
+    "Waterspout beneath a cell over water",
+    "Small hail or graupel on the ground beneath the storm"
+   ],
+   "confusables": [
+    "Supercell thunderstorm: rotating, striated or corkscrew-shaped updraft, wall cloud, often a long-lived organised storm",
+    "Squall line or multicell cluster: a line or band of many storm towers, a long shelf cloud across the horizon",
+    "Towering cumulus (cumulus congestus) that has not yet become a thunderstorm: no anvil, no rain shaft",
+    "Pyrocumulonimbus or volcanic/fire plume cloud rising from smoke",
+    "Frontal rain under a uniform gray overcast with no distinct tower",
+    "Mammatus or anvil underside alone, with no visible storm tower",
+    "Radar images, satellite images, diagrams or illustrations of a single-cell storm life cycle",
+    "Long-exposure or stacked lightning composites showing many strikes over time",
+    "Time-lapse composites of a storm's growth",
+    "Altocumulus castellanus or lenticular clouds that only resemble towers"
+   ],
+   "queries": [
+    "air-mass thunderstorm",
+    "single cell thunderstorm",
+    "isolated thunderstorm cloud",
+    "ordinary thunderstorm",
+    "garden variety thunderstorm",
+    "summer afternoon thunderstorm cumulonimbus",
+    "isolated cumulonimbus with anvil",
+    "pop-up thunderstorm",
+    "afternoon thunderhead over fields",
+    "cumulonimbus incus rain shaft"
+   ],
+   "categories": [
+    "Cumulonimbus clouds",
+    "Cumulonimbus incus",
+    "Thunderstorms",
+    "Cumulonimbus calvus",
+    "Rain shafts"
+   ],
+   "rater_guide": {
+    "what_it_is": "An ordinary summer thunderstorm: one lone, tall thundercloud that grows when the sun heats the ground, rains and perhaps flashes lightning, and dies within an hour.",
+    "law": "Such storms grow where wind barely changes with height; their own rain spreads cool air outward, cutting off the warm air feeding them, so they die quickly.",
+    "good_photo_shows": "One whole, clearly separate thundercloud tower (ideally with flat top or rain below), plus evidence of calm winds aloft: a caption saying so, or nearby small clouds, smoke or high streaks upright and drifting the same way. One such scene is enough.",
+    "does_not_count": "Lines of storms, rotating storms, plain overcast, drawings, radar images, multi-exposure lightning shots, or skies with torn, streaming clouds."
+   }
+  },
+  "screening": {
+   "criteria": {
+    "is_phenomenon": {
+     "score": 1,
+     "evidence": "A single cauliflower-topped cumulus tower fills the lower centre with no anvil, rain shaft or flat base visible; it could be towering cumulus (a listed confusable) or a developing thundercloud, so thunderstorm status can't be told."
+    },
+    "feature_visible": {
+     "score": 1,
+     "evidence": "The bubbly tower is sharp and clear, but there is no anvil, rain shaft or base. The cloud is cropped at the bottom edge, and the 'weak, short-lived isolated storm' character can't be inferred."
+    },
+    "x_establishable": {
+     "score": 2,
+     "evidence": "not asked: the card needs one value of x and has a context route, so the benchmark's question states it"
+    }
+   },
+   "has_text": false,
+   "false_colour": false,
+   "false_colour_basis": "",
+   "content": "A single bright cauliflower-topped cloud tower rises from the bottom centre of the frame against a hazy blue sky, with its darker shaded lower part cropped by the bottom edge and a small wispy cloud at left.",
+   "total": 2,
+   "reason": "It is a nice single convective tower, but it has no anvil, rain shaft or base, so it can't be told from towering cumulus, and the cloud is cropped at the bottom.",
+   "counterfactual_terrain": {
+    "holds": null,
+    "reason": "not asked: the card needs one value of x, so the picture has no two ends to swap"
+   }
+  },
+  "reading": {
+   "facts_file": "02d-reading/d5449882701935fd/facts.json",
+   "facts": [
+    {
+     "id": "q1",
+     "q": "q1",
+     "kind": "whole",
+     "serves": "x-value",
+     "question": "Away from the main storm, how do the smaller cumulus clouds, cloud fragments or smoke plumes look?",
+     "answer": "unclear",
+     "votes": "1/2",
+     "answers": {
+      "claude": "upright, rounded and puffy",
+      "gpt": "torn, streaming or leaning to one side"
+     }
+    },
+    {
+     "id": "q2",
+     "q": "q2",
+     "kind": "whole",
+     "serves": "x-value",
+     "question": "Do cloud streaks at different heights (low cloud fragments and high thin cirrus, not counting the storm's own anvil) point or stream in visibly different directions?",
+     "answer": "only one height of cloud is visible",
+     "votes": "2/2",
+     "answers": {
+      "claude": "only one height of cloud is visible",
+      "gpt": "only one height of cloud is visible"
+     }
+    },
+    {
+     "id": "q3",
+     "q": "q3",
+     "kind": "locate",
+     "serves": "target",
+     "question": "Which grid cells contain the storm's main cloud tower, the column of cloud running from its base up to its top?",
+     "answer": [
+      "E3",
+      "F3",
+      "E4",
+      "F4",
+      "F5"
+     ],
+     "votes": {
+      "E3": 2,
+      "F3": 2,
+      "E4": 2,
+      "F4": 2,
+      "F5": 2
+     },
+     "answers": {
+      "claude": [
+       "E3",
+       "F3",
+       "D4",
+       "E4",
+       "F4",
+       "E5",
+       "F5",
+       "D5"
+      ],
+      "gpt": [
+       "E3",
+       "F3",
+       "E4",
+       "F4",
+       "F5"
+      ]
+     }
+    },
+    {
+     "id": "q5",
+     "q": "q5",
+     "kind": "whole",
+     "serves": "target",
+     "question": "How does the storm's main cloud tower stand relative to vertical?",
+     "answer": "stands upright",
+     "votes": "2/2",
+     "answers": {
+      "claude": "stands upright",
+      "gpt": "stands upright"
+     }
+    },
+    {
+     "id": "q6",
+     "q": "q6",
+     "kind": "locate",
+     "serves": "x-star-value",
+     "question": "Which grid cells contain the tallest cumulus or cumulonimbus towers in the picture?",
+     "answer": [
+      "E3",
+      "F3"
+     ],
+     "votes": {
+      "E3": 2,
+      "F3": 2
+     },
+     "answers": {
+      "claude": [
+       "E3",
+       "F3"
+      ],
+      "gpt": [
+       "E3",
+       "F3"
+      ]
+     }
+    },
+    {
+     "id": "q7",
+     "q": "q7",
+     "kind": "locate",
+     "serves": "x-star-value",
+     "question": "Which grid cells contain the shortest cumulus towers in the picture?",
+     "answer": [
+      "B5",
+      "C5"
+     ],
+     "votes": {
+      "B5": 2,
+      "C5": 2
+     },
+     "answers": {
+      "claude": [
+       "D5",
+       "E5",
+       "C5",
+       "B5",
+       "E4"
+      ],
+      "gpt": [
+       "B5",
+       "C5"
+      ]
+     }
+    },
+    {
+     "id": "q8",
+     "q": "q8",
+     "kind": "whole",
+     "serves": "target",
+     "question": "Comparing the tallest and the shortest cloud towers in the picture, which lean further from vertical?",
+     "answer": "unclear",
+     "votes": "2/2",
+     "answers": {
+      "claude": "unclear",
+      "gpt": "unclear"
+     }
+    },
+    {
+     "id": "q9",
+     "q": "q9",
+     "kind": "locate",
+     "serves": "paired",
+     "question": "Which grid cells contain a visible rain shaft (a grey curtain of falling rain below the cloud base)?",
+     "answer": [],
+     "votes": {},
+     "answers": {
+      "claude": [],
+      "gpt": []
+     }
+    },
+    {
+     "id": "q10",
+     "q": "q10",
+     "kind": "whole",
+     "serves": "paired",
+     "question": "Where does the rain shaft fall compared with the base of the main tower?",
+     "answer": "no rain shaft is visible",
+     "votes": "2/2",
+     "answers": {
+      "claude": "no rain shaft is visible",
+      "gpt": "no rain shaft is visible"
+     }
+    },
+    {
+     "id": "q11",
+     "q": "q11",
+     "kind": "whole",
+     "serves": "paired",
+     "question": "How does the anvil spread from the top of the tower?",
+     "answer": "there is no anvil",
+     "votes": "2/2",
+     "answers": {
+      "claude": "there is no anvil",
+      "gpt": "there is no anvil"
+     }
+    },
+    {
+     "id": "q12",
+     "q": "q12",
+     "kind": "whole",
+     "serves": "other-cause",
+     "question": "Where in the frame is the main tower, and does the horizon or any building in the picture look curved or slanted?",
+     "answer": "no horizon or buildings visible",
+     "votes": "2/2",
+     "answers": {
+      "claude": "no horizon or buildings visible",
+      "gpt": "no horizon or buildings visible"
+     }
+    },
+    {
+     "id": "q13",
+     "q": "q13",
+     "kind": "whole",
+     "serves": "other-cause",
+     "question": "Are other cumulus towers growing right beside the main storm, on one flank of it?",
+     "answer": "yes, on one flank only",
+     "votes": "2/2",
+     "answers": {
+      "claude": "yes, on one flank only",
+      "gpt": "yes, on one flank only"
+     }
+    },
+    {
+     "id": "q14",
+     "q": "q14",
+     "kind": "whole",
+     "serves": "adjacent",
+     "question": "What lies directly behind and around the main tower?",
+     "answer": "a mix of these",
+     "votes": "2/2",
+     "answers": {
+      "claude": "a mix of these",
+      "gpt": "a mix of these"
+     }
+    },
+    {
+     "id": "q15",
+     "q": "q15",
+     "kind": "whole",
+     "serves": "exemplar",
+     "question": "On which side of the main tower is the sunlit face, and on which side does its shaded face lie?",
+     "answer": "sunlit on the left, shaded on the right",
+     "votes": "2/2",
+     "answers": {
+      "claude": "sunlit on the left, shaded on the right",
+      "gpt": "sunlit on the left, shaded on the right"
+     }
+    },
+    {
+     "id": "q4@E3",
+     "q": "q4",
+     "cell": "E3",
+     "kind": "per-cell",
+     "serves": "target",
+     "question": "In this cell, how does the edge of the cloud tower run?",
+     "answer": "slanting to one side",
+     "votes": "2/2",
+     "answers": {
+      "claude": "slanting to one side",
+      "gpt": "slanting to one side"
+     },
+     "x_ambiguous": false
+    },
+    {
+     "id": "q4@F3",
+     "q": "q4",
+     "cell": "F3",
+     "kind": "per-cell",
+     "serves": "target",
+     "question": "In this cell, how does the edge of the cloud tower run?",
+     "answer": "slanting to one side",
+     "votes": "2/2",
+     "answers": {
+      "claude": "slanting to one side",
+      "gpt": "slanting to one side"
+     },
+     "x_ambiguous": false
+    },
+    {
+     "id": "q4@E4",
+     "q": "q4",
+     "cell": "E4",
+     "kind": "per-cell",
+     "serves": "target",
+     "question": "In this cell, how does the edge of the cloud tower run?",
+     "answer": "no tower edge in this cell",
+     "votes": "2/2",
+     "answers": {
+      "claude": "no tower edge in this cell",
+      "gpt": "no tower edge in this cell"
+     },
+     "x_ambiguous": false
+    },
+    {
+     "id": "q4@F4",
+     "q": "q4",
+     "cell": "F4",
+     "kind": "per-cell",
+     "serves": "target",
+     "question": "In this cell, how does the edge of the cloud tower run?",
+     "answer": "unclear",
+     "votes": "1/2",
+     "answers": {
+      "claude": "slanting to one side",
+      "gpt": "no tower edge in this cell"
+     },
+     "x_ambiguous": false
+    },
+    {
+     "id": "q4@F5",
+     "q": "q4",
+     "cell": "F5",
+     "kind": "per-cell",
+     "serves": "target",
+     "question": "In this cell, how does the edge of the cloud tower run?",
+     "answer": "no tower edge in this cell",
+     "votes": "2/2",
+     "answers": {
+      "claude": "no tower edge in this cell",
+      "gpt": "no tower edge in this cell"
+     },
+     "x_ambiguous": false
+    }
+   ],
+   "sentences": [
+    {
+     "n": 1,
+     "text": "500px provided description: Pre Storm Clouds [#sky ,#clouds]",
+     "label": "other",
+     "votes": "1/2",
+     "labels": {
+      "claude": "reports-condition",
+      "gpt": "inferred-from-appearance"
+     }
+    }
+   ],
+   "grid": {
+    "cols": 8,
+    "rows": 5,
+    "text": "8 columns lettered A to H from the left, 5 rows numbered 1 to 5 from the top"
+   }
+  },
+  "human_decision": {
+   "picked_rank": 11,
+   "original_image": "d5449882701935fd",
+   "decided_by": "human",
+   "reviewer": "",
+   "when": "2026-10-13T15:53:17Z"
+  }
+ },
+ "phenomenon": {
+  "verdict": "designable",
+  "death": "",
+  "reason": "Vertical wind shear is a property of the day's wind profile, which a person at the scene would know from the sounding or forecast. It sets how far the storm's cloud tower leans, and a photograph shows that lean directly, so the shear can be stated and the lean read from the picture.",
+  "law": {
+   "y": {
+    "statement": "How far the storm's rising cloud column (its updraft tower) leans away from vertical.",
+    "phrase": "the tilt of the storm's updraft tower"
+   },
+   "x": {
+    "statement": "How much the horizontal wind changes in speed and direction with height through the layer the storm grows in, from minimal to strong.",
+    "phrase": "the vertical wind shear",
+    "type": "binary",
+    "values": [
+     "minimal vertical wind shear",
+     "strong vertical wind shear"
+    ]
+   },
+   "f": {
+    "statement": "Under minimal vertical wind shear the updraft tower stands close to upright, and under strong shear it is tilted downshear, so the tilt is greater at strong shear.",
+    "form": "monotonic-increasing",
+    "support": {
+     "grounded": false,
+     "quote": ""
+    }
+   },
+   "law_name": "updraft tilt by vertical wind shear",
+   "chain": [
+    {
+     "law": "advection of the rising cloud column by an environmental wind that differs with height (vertical wind shear tilting the updraft)",
+     "quantity": "the tilt of the storm's updraft tower",
+     "step": "turns the change of wind with height into how far the rising column leans from vertical"
+    },
+    {
+     "law": "fallout of precipitation from the updraft",
+     "quantity": "where the rain shaft falls relative to the updraft's inflow",
+     "step": "an upright updraft drops its rain back into its own base, while a tilted one drops it beside the base"
+    },
+    {
+     "law": "evaporative cooling and spreading of a cold density current (outflow boundary)",
+     "quantity": "how far the rain-cooled outflow undercuts the low-level inflow",
+     "step": "rain falling into the inflow region produces cool outflow that spreads beneath the inflow and cuts it off"
+    },
+    {
+     "law": "loss of buoyant inflow ending convection",
+     "quantity": "the storm's lifetime and strength",
+     "step": "inflow that has been undercut can no longer feed the updraft, so the storm weakens and dissipates quickly"
+    }
+   ],
+   "target_observation": "the tilt of the storm's cloud tower from vertical"
+  },
+  "exceptions": {
+   "sentences": [
+    "As they form in areas of minimal vertical wind shear, the thunderstorm's rainfall creates a moist and relatively cool outflow boundary which undercuts the storm's low level inflow, and quickly causes dissipation.",
+    "These storms form in environments where at least some amount of Convective Available Potential Energy (CAPE) is present, but with very low levels of wind shear and helicity.",
+    "An air-mass thunderstorm, also called an \"ordinary\", \"single cell\", \"isolated\" or \"garden variety\" thunderstorm, is a thunderstorm that is generally weak and usually not severe.",
+    "Pulse severe storms are poorly organized due to the minimal vertical wind shear in the storm's environment and occur randomly in time and space, making them difficult to forecast.",
+    "Between formation and dissipation, single cell thunderstorms normally last 20–30 minutes."
+   ],
+   "items": [
+    {
+     "id": "e1",
+     "qualifier": "generally (weak)",
+     "void": "factors",
+     "counterexample": "",
+     "cause": ""
+    },
+    {
+     "id": "e2",
+     "qualifier": "usually (not severe)",
+     "void": "factors",
+     "counterexample": "",
+     "cause": ""
+    },
+    {
+     "id": "e3",
+     "qualifier": "normally (last 20–30 minutes)",
+     "void": "number",
+     "counterexample": "",
+     "cause": ""
+    }
+   ]
+  },
+  "questionnaire": [
+   {
+    "id": "q1",
+    "kind": "whole",
+    "of": "",
+    "question": "Away from the main storm, how do the smaller cumulus clouds, cloud fragments or smoke plumes look?",
+    "options": [
+     "upright, rounded and puffy",
+     "torn, streaming or leaning to one side",
+     "none are visible",
+     "unclear"
+    ],
+    "serves": "x-value",
+    "x_class": "",
+    "sides": false
+   },
+   {
+    "id": "q2",
+    "kind": "whole",
+    "of": "",
+    "question": "Do cloud streaks at different heights (low cloud fragments and high thin cirrus, not counting the storm's own anvil) point or stream in visibly different directions?",
+    "options": [
+     "yes, they point in clearly different directions",
+     "no, they point the same way or show no streaking",
+     "only one height of cloud is visible",
+     "unclear"
+    ],
+    "serves": "x-value",
+    "x_class": "",
+    "sides": false
+   },
+   {
+    "id": "q3",
+    "kind": "locate",
+    "of": "",
+    "question": "Which grid cells contain the storm's main cloud tower, the column of cloud running from its base up to its top?",
+    "options": [],
+    "serves": "target",
+    "x_class": "",
+    "sides": false
+   },
+   {
+    "id": "q4",
+    "kind": "per-cell",
+    "of": "q3",
+    "question": "In this cell, how does the edge of the cloud tower run?",
+    "options": [
+     "straight up",
+     "slanting to one side",
+     "overhanging to one side",
+     "no tower edge in this cell",
+     "unclear"
+    ],
+    "serves": "target",
+    "x_class": "",
+    "sides": false
+   },
+   {
+    "id": "q5",
+    "kind": "whole",
+    "of": "",
+    "question": "How does the storm's main cloud tower stand relative to vertical?",
+    "options": [
+     "stands upright",
+     "leans slightly to one side",
+     "leans strongly to one side",
+     "unclear"
+    ],
+    "serves": "target",
+    "x_class": "",
+    "sides": false
+   },
+   {
+    "id": "q6",
+    "kind": "locate",
+    "of": "",
+    "question": "Which grid cells contain the tallest cumulus or cumulonimbus towers in the picture?",
+    "options": [],
+    "serves": "x-star-value",
+    "x_class": "the tallest cloud towers in the picture",
+    "sides": false
+   },
+   {
+    "id": "q7",
+    "kind": "locate",
+    "of": "",
+    "question": "Which grid cells contain the shortest cumulus towers in the picture?",
+    "options": [],
+    "serves": "x-star-value",
+    "x_class": "the shortest cloud towers in the picture",
+    "sides": false
+   },
+   {
+    "id": "q8",
+    "kind": "whole",
+    "of": "",
+    "question": "Comparing the tallest and the shortest cloud towers in the picture, which lean further from vertical?",
+    "options": [
+     "the tallest lean more",
+     "the shortest lean more",
+     "they lean alike",
+     "only one tower is visible",
+     "unclear"
+    ],
+    "serves": "target",
+    "x_class": "",
+    "sides": false
+   },
+   {
+    "id": "q9",
+    "kind": "locate",
+    "of": "",
+    "question": "Which grid cells contain a visible rain shaft (a grey curtain of falling rain below the cloud base)?",
+    "options": [],
+    "serves": "paired",
+    "x_class": "",
+    "sides": false
+   },
+   {
+    "id": "q10",
+    "kind": "whole",
+    "of": "",
+    "question": "Where does the rain shaft fall compared with the base of the main tower?",
+    "options": [
+     "directly beneath the tower's base",
+     "beside the base, partly offset",
+     "well away from the base, with a rain-free base beside it",
+     "no rain shaft is visible",
+     "unclear"
+    ],
+    "serves": "paired",
+    "x_class": "",
+    "sides": false
+   },
+   {
+    "id": "q11",
+    "kind": "whole",
+    "of": "",
+    "question": "How does the anvil spread from the top of the tower?",
+    "options": [
+     "roughly evenly on all sides",
+     "mostly to one side",
+     "far to one side in a long plume",
+     "there is no anvil",
+     "unclear"
+    ],
+    "serves": "paired",
+    "x_class": "",
+    "sides": false
+   },
+   {
+    "id": "q12",
+    "kind": "whole",
+    "of": "",
+    "question": "Where in the frame is the main tower, and does the horizon or any building in the picture look curved or slanted?",
+    "options": [
+     "tower near the centre, horizon straight and level",
+     "tower near an edge, horizon straight and level",
+     "horizon or buildings visibly curved or slanted",
+     "no horizon or buildings visible",
+     "unclear"
+    ],
+    "serves": "other-cause",
+    "x_class": "",
+    "sides": false
+   },
+   {
+    "id": "q13",
+    "kind": "whole",
+    "of": "",
+    "question": "Are other cumulus towers growing right beside the main storm, on one flank of it?",
+    "options": [
+     "yes, on one flank only",
+     "yes, on several sides",
+     "no, the storm stands alone",
+     "unclear"
+    ],
+    "serves": "other-cause",
+    "x_class": "",
+    "sides": false
+   },
+   {
+    "id": "q14",
+    "kind": "whole",
+    "of": "",
+    "question": "What lies directly behind and around the main tower?",
+    "options": [
+     "clear sky",
+     "haze",
+     "other clouds",
+     "a mix of these",
+     "unclear"
+    ],
+    "serves": "adjacent",
+    "x_class": "",
+    "sides": false
+   },
+   {
+    "id": "q15",
+    "kind": "whole",
+    "of": "",
+    "question": "On which side of the main tower is the sunlit face, and on which side does its shaded face lie?",
+    "options": [
+     "sunlit on the left, shaded on the right",
+     "sunlit on the right, shaded on the left",
+     "sunlit facing the camera",
+     "lit from behind, shaded toward the camera",
+     "evenly lit or overcast",
+     "unclear"
+    ],
+    "serves": "exemplar",
+    "x_class": "",
+    "sides": false
+   }
+  ],
+  "menu": [
+   {
+    "id": "m1",
+    "subtype": "none",
+    "form": "monotonic-increasing",
+    "x_star": "",
+    "null": "",
+    "is_real": true,
+    "hits": [],
+    "target_present": true,
+    "predicted": [
+     {
+      "q": "q5",
+      "allowed": [
+       "stands upright",
+       "leans slightly to one side"
+      ]
+     },
+     {
+      "q": "q8",
+      "allowed": [
+       "they lean alike",
+       "only one tower is visible"
+      ]
+     }
+    ],
+    "look": [
+     {
+      "q": "q5",
+      "answers": [
+       "stands upright"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "m2",
+    "subtype": "reverse",
+    "form": "monotonic-decreasing",
+    "x_star": "",
+    "null": "",
+    "is_real": false,
+    "hits": [
+     {
+      "case": "mechanism",
+      "what": "a tower that only appears to lean because of perspective or lens distortion",
+      "cause": "a wide-angle lens with the tower placed near the edge of the frame",
+      "excluded_by": "the tower photographed near the centre of the frame, with a straight, level horizon"
+     },
+     {
+      "case": "mechanism",
+      "what": "a tower that bulges toward fresh growth on one flank, where new cells are being set off along the outflow boundary",
+      "cause": "new updrafts developing on one flank of the storm",
+      "excluded_by": "a single isolated cell with no new towers growing beside it"
+     }
+    ],
+    "target_present": true,
+    "predicted": [
+     {
+      "q": "q5",
+      "allowed": [
+       "leans strongly to one side"
+      ]
+     },
+     {
+      "q": "q8",
+      "allowed": [
+       "the tallest lean more",
+       "the shortest lean more",
+       "they lean alike",
+       "only one tower is visible"
+      ]
+     }
+    ],
+    "look": []
+   },
+   {
+    "id": "m3",
+    "subtype": "flatten",
+    "form": "constant",
+    "x_star": "",
+    "null": "",
+    "is_real": false,
+    "hits": [
+     {
+      "case": "mechanism",
+      "what": "a tower that only appears to lean because of perspective or lens distortion",
+      "cause": "a wide-angle lens with the tower placed near the edge of the frame",
+      "excluded_by": "the tower photographed near the centre of the frame, with a straight, level horizon"
+     },
+     {
+      "case": "mechanism",
+      "what": "a tower that bulges toward fresh growth on one flank, where new cells are being set off along the outflow boundary",
+      "cause": "new updrafts developing on one flank of the storm",
+      "excluded_by": "a single isolated cell with no new towers growing beside it"
+     }
+    ],
+    "target_present": true,
+    "predicted": [
+     {
+      "q": "q5",
+      "allowed": [
+       "stands upright",
+       "leans slightly to one side",
+       "leans strongly to one side"
+      ]
+     },
+     {
+      "q": "q8",
+      "allowed": [
+       "the tallest lean more",
+       "the shortest lean more",
+       "they lean alike",
+       "only one tower is visible"
+      ]
+     }
+    ],
+    "look": []
+   },
+   {
+    "id": "m4",
+    "subtype": "switch-off",
+    "form": "constant",
+    "x_star": "",
+    "null": "upright, with no tilt",
+    "is_real": false,
+    "hits": [
+     {
+      "case": "mechanism",
+      "what": "an upright tower, which is what the real law produces under minimal shear",
+      "cause": "light winds at all heights",
+      "excluded_by": "a scene stated to have strong vertical wind shear"
+     }
+    ],
+    "target_present": true,
+    "predicted": [
+     {
+      "q": "q5",
+      "allowed": [
+       "stands upright"
+      ]
+     },
+     {
+      "q": "q8",
+      "allowed": [
+       "they lean alike",
+       "only one tower is visible"
+      ]
+     }
+    ],
+    "look": []
+   },
+   {
+    "id": "m5",
+    "subtype": "swap-variable",
+    "form": "monotonic-increasing",
+    "x_star": "the height of each cloud tower",
+    "null": "",
+    "is_real": false,
+    "hits": [
+     {
+      "case": "mechanism",
+      "what": "taller towers leaning more because only their tops reach a layer of stronger wind",
+      "cause": "wind increasing near the tops of the tallest towers",
+      "excluded_by": "a sounding showing light winds through the full depth, up to the storm tops"
+     },
+     {
+      "case": "mechanism",
+      "what": "taller towers only appearing to lean because perspective or lens distortion is strongest near the frame edges",
+      "cause": "a wide-angle lens with the tallest towers near the frame edge",
+      "excluded_by": "a straight, level horizon, with the towers away from the frame edges"
+     }
+    ],
+    "target_present": true,
+    "predicted": [
+     {
+      "q": "q5",
+      "allowed": [
+       "leans slightly to one side",
+       "leans strongly to one side"
+      ]
+     },
+     {
+      "q": "q8",
+      "allowed": [
+       "the tallest lean more",
+       "only one tower is visible"
+      ]
+     }
+    ],
+    "look": []
+   }
+  ],
+  "routes": [
+   {
+    "id": "r1",
+    "source": "context",
+    "how": "The scene is stated to have formed on a day when the winds were light at every height, as reported by the morning upper-air sounding or the forecast for that afternoon.",
+    "known_without_y": "A person on the spot would know the day's wind profile from the sounding or forecast, or from feeling calm air at the ground and seeing slow, uniform cloud drift, without looking at how the storm tower stands.",
+    "statement_kind": "a report of the wind speed and direction at different heights on that day (for example, a sounding showing light winds through the whole depth)",
+    "axis": "none within the picture: a single value applies to the whole scene"
+   },
+   {
+    "id": "r2",
+    "source": "visible",
+    "how": "Look at the small cumulus clouds, cloud fragments, smoke plumes and high cirrus away from the main storm: puffy, upright clouds and streaks all pointing the same way go with light, uniform winds, while torn, streaming clouds and streaks pointing different ways at different heights go with strong shear.",
+    "known_without_y": "These indicators are separate clouds and plumes, not the storm tower, and they show the wind at their own heights.",
+    "statement_kind": "",
+    "axis": ""
+   }
+  ],
+  "values_needed": {
+   "values": "one value is enough: a storm photographed under the stated minimal vertical wind shear",
+   "threshold": ""
+  },
+  "derived": {
+   "menu": {
+    "m1": {
+     "eligible": true,
+     "needs_exclusion": 0,
+     "why": "the real law"
+    },
+    "m2": {
+     "eligible": true,
+     "needs_exclusion": 2,
+     "why": "real cases make the same picture: drawn only with one context sentence ruling out each cause: a tower that only appears to lean because of perspective or lens distortion (a wide-angle lens with the tower placed near the edge of the frame); a tower that bulges toward fresh growth on one flank, where new cells are being set off along the outflow boundary (new updrafts developing on one flank of the storm)"
+    },
+    "m3": {
+     "eligible": true,
+     "needs_exclusion": 2,
+     "why": "real cases make the same picture: drawn only with one context sentence ruling out each cause: a tower that only appears to lean because of perspective or lens distortion (a wide-angle lens with the tower placed near the edge of the frame); a tower that bulges toward fresh growth on one flank, where new cells are being set off along the outflow boundary (new updrafts developing on one flank of the storm)"
+    },
+    "m4": {
+     "eligible": false,
+     "needs_exclusion": 1,
+     "why": "the real form allows every answer it allows: no picture of it breaks the real law"
+    },
+    "m5": {
+     "eligible": true,
+     "needs_exclusion": 2,
+     "why": "real cases make the same picture: drawn only with one context sentence ruling out each cause: taller towers leaning more because only their tops reach a layer of stronger wind (wind increasing near the tops of the tallest towers); taller towers only appearing to lean because perspective or lens distortion is strongest near the frame edges (a wide-angle lens with the tallest towers near the frame edge)"
+    }
+   },
+   "death": ""
+  }
+ },
+ "modification": {
+  "class": "variable"
+ },
+ "candidates": [
+  {
+   "id": "c1",
+   "menu_id": "m1",
+   "seat": 1,
+   "subtype": "none",
+   "form": "monotonic-increasing",
+   "x_star": "",
+   "is_real": true,
+   "role": "gold",
+   "reason": "This is the real law: under the stated light winds the main tower stands upright, which matches q5.",
+   "constant": "",
+   "pivot": "",
+   "refs": [
+    "q5"
+   ],
+   "x_star_values": [],
+   "blocked_by": [],
+   "demoted_at_change_lists": "",
+   "status": "candidate",
+   "changes": []
+  },
+  {
+   "id": "c2",
+   "menu_id": "m5",
+   "seat": 2,
+   "subtype": "swap-variable",
+   "form": "monotonic-increasing",
+   "x_star": "the height of each cloud tower",
+   "is_real": false,
+   "role": "gold",
+   "reason": "If tilt followed tower height, the tallest towers in E3/F3 would lean while the short towers in B5/C5 stayed upright, which differs from the upright tower in the real picture; k1 rules out stronger wind near the tower tops and k2 rules out an apparent lean from distortion of the view.",
+   "constant": "",
+   "pivot": "",
+   "refs": [
+    "q5",
+    "q6",
+    "q7"
+   ],
+   "x_star_values": [
+    {
+     "value": "the shortest cumulus towers",
+     "refs": [
+      "q7"
+     ]
+    },
+    {
+     "value": "the tallest cumulus towers",
+     "refs": [
+      "q6"
+     ]
+    }
+   ],
+   "blocked_by": [
+    "k1",
+    "k2"
+   ],
+   "demoted_at_change_lists": "",
+   "status": "candidate",
+   "changes": [
+    {
+     "fact": "q5",
+     "to": "leans strongly to one side",
+     "appearance": "The main white cumulus tower runs as a column that rises on a clear diagonal, from its base in the lower left (D5–E5) up and to the right to its cauliflower top in E3–F3. Its left edge and its right edge both run on that same diagonal, not straight up and down. The low cumulus bumps in B5–C5 still stand upright.",
+     "like": ""
+    },
+    {
+     "fact": "q3",
+     "to": "D5, E5, D4, E4, E3, F3",
+     "appearance": "The tower's column fills D5 and E5 at its base, crosses D4 and E4 on a diagonal, and ends with its billowing top in E3 and F3.",
+     "like": ""
+    },
+    {
+     "fact": "q4@E4",
+     "to": "slanting to one side",
+     "appearance": "In E4 the tower's lit left edge runs on a diagonal, from the lower left of the cell to the upper right.",
+     "like": ""
+    },
+    {
+     "fact": "q4@E3",
+     "to": "slanting to one side",
+     "appearance": "In E3 the tower's left edge runs on a diagonal up toward the upper right of the cell, ending at the rounded top.",
+     "like": ""
+    },
+    {
+     "fact": "q4@F3",
+     "to": "slanting to one side",
+     "appearance": "In F3 the shaded right edge of the tower's top runs on a diagonal, from the lower left of the cell to the upper right.",
+     "like": ""
+    }
+   ]
+  }
+ ],
+ "context": [
+  {
+   "id": "k1",
+   "text": "On the afternoon this storm grew, the morning upper-air sounding showed light winds at every height, from the ground up to above the tops of the tallest cloud towers.",
+   "source": "stipulation",
+   "sentences": [],
+   "refs": [],
+   "serves": [
+    "anomaly-real",
+    "anomaly-counterfactual",
+    "form-real",
+    "form-counterfactual"
+   ]
+  },
+  {
+   "id": "k2",
+   "text": "The storm is seen from many kilometres away, looking level at its middle, so that vertical lines in the scene appear truly vertical.",
+   "source": "stipulation",
+   "sentences": [],
+   "refs": [
+    "q3",
+    "q6"
+   ],
+   "serves": [
+    "anomaly-counterfactual",
+    "form-counterfactual"
+   ]
+  }
+ ],
+ "context_removed_at_change_lists": [],
+ "reading": {
+  "x_route": {
+   "id": "r1",
+   "source": "context",
+   "how": "The scene is stated to have formed on a day when the winds were light at every height, as reported by the morning upper-air sounding or the forecast for that afternoon.",
+   "known_without_y": "A person on the spot would know the day's wind profile from the sounding or forecast, or from feeling calm air at the ground and seeing slow, uniform cloud drift, without looking at how the storm tower stands.",
+   "statement_kind": "a report of the wind speed and direction at different heights on that day (for example, a sounding showing light winds through the whole depth)",
+   "axis": "none within the picture: a single value applies to the whole scene"
+  },
+  "x_values": [
+   {
+    "value": "minimal vertical wind shear",
+    "refs": []
+   }
+  ],
+  "threshold_basis": {
+   "sides": [],
+   "refs": [],
+   "sentences": []
+  },
+  "x_scene_fact": {
+   "context": "k1",
+   "sentences": [],
+   "refs": []
+  },
+  "x_high_side": "",
+  "x_peak_side": {
+   "side": "",
+   "context": ""
+  }
+ },
+ "editing": {
+  "edit_regions": [
+   {
+    "of": "q3",
+    "cells": [
+     "E3",
+     "F3",
+     "E4",
+     "F4",
+     "F5"
+    ]
+   }
+  ],
+  "scene_invariants": [
+   "q6",
+   "q7",
+   "q12",
+   "q13",
+   "q14",
+   "q15",
+   "q10",
+   "q11"
+  ],
+  "x_cues": [],
+  "paired": []
+ },
+ "traces": {
+  "real_check": [],
+  "set_aside": [],
+  "candidate_decisions": {},
+  "counterfactuals": [
+   {
+    "id": "c2",
+    "steps": [
+     "Fixed conditions: light winds at every height (minimal vertical wind shear); the storm is viewed level from far away, so true verticals look vertical.",
+     "The cloud towers in the scene have different heights: the tallest tower is the main tower whose top is in E3–F3 (q6); the shortest cumulus towers are the low bumps in B5–C5 (q7).",
+     "Pivot (swap-variable, monotonic-increasing): each tower's tilt from vertical depends only on its own height and increases with it, whatever the wind shear, so the low B5–C5 towers stand nearly upright and the tallest, main tower has the largest lean in the scene.",
+     "Shown as the main tower's column: its base sits low and to the left (D5–E5) and the column runs up and to the right to its top, which stays in E3–F3, so the tower's edges in E3, F3 and E4 run on a clear diagonal.",
+     "The next steps in the chain (rain fallout, outflow, storm lifetime) do not show anything new in this frame: no rain shaft or anvil is visible, and those facts are kept as invariants."
+    ],
+    "pivot_step": 2,
+    "changes": [
+     {
+      "fact": "q5",
+      "to": "leans strongly to one side",
+      "appearance": "The main white cumulus tower runs as a column that rises on a clear diagonal, from its base in the lower left (D5–E5) up and to the right to its cauliflower top in E3–F3. Its left edge and its right edge both run on that same diagonal, not straight up and down. The low cumulus bumps in B5–C5 still stand upright.",
+      "like": ""
+     },
+     {
+      "fact": "q3",
+      "to": "D5, E5, D4, E4, E3, F3",
+      "appearance": "The tower's column fills D5 and E5 at its base, crosses D4 and E4 on a diagonal, and ends with its billowing top in E3 and F3.",
+      "like": ""
+     },
+     {
+      "fact": "q4@E4",
+      "to": "slanting to one side",
+      "appearance": "In E4 the tower's lit left edge runs on a diagonal, from the lower left of the cell to the upper right.",
+      "like": ""
+     },
+     {
+      "fact": "q4@E3",
+      "to": "slanting to one side",
+      "appearance": "In E3 the tower's left edge runs on a diagonal up toward the upper right of the cell, ending at the rounded top.",
+      "like": ""
+     },
+     {
+      "fact": "q4@F3",
+      "to": "slanting to one side",
+      "appearance": "In F3 the shaded right edge of the tower's top runs on a diagonal, from the lower left of the cell to the upper right.",
+      "like": ""
+     }
+    ],
+    "derivable": true,
+    "reason": "If tilt depends only on tower height and increases with it, the heights of the towers in the photo give a definite picture: the low B5–C5 towers stand nearly upright and the tallest, main tower leans clearly, while the rest of the chain shows no visible change because there is no rain shaft or anvil in the frame."
+   }
+  ]
+ },
+ "attributes": {
+  "law_form": "monotonic-increasing",
+  "x_type": "binary",
+  "x_source": "context",
+  "chain_length": 3,
+  "modification_subtype": [
+   "swap-variable"
+  ],
+  "gold_world_count": 1,
+  "edit_region_count": 1,
+  "scene_type": ""
+ },
+ "validation": {
+  "check_errors": {
+   "phenomenon": [],
+   "design": [],
+   "change_lists": []
+  },
+  "calls": {
+   "expect": {
+    "models": [
+     "claude-opus-5-5"
+    ],
+    "efforts": [
+     "medium"
+    ],
+    "prompt_version": "v3.3 (2026-10-02; criterion 1 as screening now states it: one exposure, no long exposures or composites; confusables are things that are not the phenomenon, since a poor view of the phenomenon is judged by criterion 2)",
+    "calls": 1,
+    "tokens": {
+     "input": 2,
+     "cache_write_5m": 3556,
+     "cache_write_1h": 0,
+     "cache_read": 2407,
+     "output": 2277,
+     "thinking": 114
+    },
+    "cost_usd": 0.0638
+   },
+   "explain": {
+    "models": [
+     "claude-opus-5-5"
+    ],
+    "efforts": [
+     "medium"
+    ],
+    "prompt_version": "v1.0 (2026-10-04; first version)",
+    "calls": 1,
+    "tokens": {
+     "input": 2,
+     "cache_write_5m": 1043,
+     "cache_write_1h": 0,
+     "cache_read": 746,
+     "output": 277,
+     "thinking": 0
+    },
+    "cost_usd": 0.0109
+   },
+   "phenomenon": {
+    "models": [
+     "claude-opus-5-5"
+    ],
+    "efforts": [
+     "high"
+    ],
+    "prompt_version": "v2.10 (2026-10-02; after a cold review of the final prompts: every gate the System did not yet state is stated — the x phrase keeps the words of the given x, the real entry's subtype is none, two entries may not allow the same answers, a look leaves some option out, a per-cell question names an earlier locate question, no question names the law; each subtype's form is given; what makes a form drawable is stated where values_needed relies on it; the switch-off example no longer gives the answer of a validation phenomenon; a binary x's question about a value the photograph lacks is left out however it is read; the law's name is checked in question text only, as code always did)",
+    "calls": 2,
+    "tokens": {
+     "input": 4,
+     "cache_write_5m": 7085,
+     "cache_write_1h": 0,
+     "cache_read": 19328,
+     "output": 28228,
+     "thinking": 18668
+    },
+    "cost_usd": 0.6038
+   },
+   "read:claude": {
+    "models": [
+     "claude-sonnet-5-5"
+    ],
+    "efforts": [
+     "medium"
+    ],
+    "prompt_version": "v2.1 (2026-10-05; two readers from two model families: an answer is",
+    "calls": 2,
+    "tokens": {
+     "input": 4,
+     "cache_write_5m": 13277,
+     "cache_write_1h": 0,
+     "cache_read": 1896,
+     "output": 1012,
+     "thinking": 408
+    },
+    "cost_usd": 0.0437
+   },
+   "read:gpt": {
+    "models": [
+     "gpt-6-luna"
+    ],
+    "efforts": [
+     "max"
+    ],
+    "prompt_version": "v2.1 (2026-10-05; two readers from two model families: an answer is",
+    "calls": 2,
+    "tokens": {
+     "input": 16555,
+     "cache_write_5m": 0,
+     "cache_write_1h": 0,
+     "cache_read": 4864,
+     "output": 12674,
+     "thinking": 12305,
+     "total": 34093
+    },
+    "cost_usd": 0.0
+   },
+   "reason": {
+    "models": [
+     "claude-opus-5-5"
+    ],
+    "efforts": [
+     "high"
+    ],
+    "prompt_version": "v6.7 (2026-10-06; header only: the call runs after the photo gate, on the picked photo only; the code checks before it run in the design pre-check, after the sketch)",
+    "calls": 1,
+    "tokens": {
+     "input": 2,
+     "cache_write_5m": 7857,
+     "cache_write_1h": 0,
+     "cache_read": 2308,
+     "output": 2447,
+     "thinking": 1449
+    },
+    "cost_usd": 0.0887
+   },
+   "screen": {
+    "models": [
+     "claude-sonnet-5-5"
+    ],
+    "efforts": [
+     "low"
+    ],
+    "prompt_version": "v2.11 (2026-10-09; for a context route the screener no longer judges whether the benchmark's question could state a value for a place without contradicting the picture, and the rule that places looking alike in a visible x hold one value goes with that judgement. On a card that needs two or more values it lists, in context_places, the places in the picture where the phenomenon is present and that are told apart along the route's axis (or are separate samples or sides), and code counts each place as a value, added to the values read from the picture (one of each makes two, since most photographs show few values of x directly), on whichever side of a threshold the values read leave empty, since the question states the values; a card that needs one value and has a context route is not asked about x at all, and code scores criterion 3 at 2. Values by a visible, upstream or source route are listed as before. That judgement depended on the model family: of 388 labelled photographs, those with a value listed by a context route were 94 to 111 in four Claude Sonnet passes, but 14 and 50 for GPT-6 Luna at medium and high effort, which so docked photographs and lost phenomena, and 157 of 321 for GPT-6.1-Sol (Claude 67 to 89 on the same photographs), which listed them even for parts of the scene outside the frame. Whether places can be told apart in the picture is a question about the picture alone)",
+    "calls": 41,
+    "tokens": {
+     "input": 82,
+     "cache_write_5m": 132448,
+     "cache_write_1h": 0,
+     "cache_read": 138990,
+     "output": 20679,
+     "thinking": 0
+    },
+    "cost_usd": 0.5657
+   },
+   "design": {
+    "models": [
+     "claude-opus-5-5"
+    ],
+    "efforts": [
+     "high"
+    ],
+    "prompt_version": "v3.8 (2026-10-06; a real form that is a single peak or valley is shown by an ordered pair of values of x that lie on one side of its turn: the sketch states that side in a context sentence and names the side and the sentence in x.peak_side, which code checks; three values are needed only when every counterfactual that may be drawn is a peak or valley. Header: code checks the sketch before the gate, and forward reasoning runs after the pick)",
+    "calls": 1,
+    "tokens": {
+     "input": 2,
+     "cache_write_5m": 10437,
+     "cache_write_1h": 0,
+     "cache_read": 5996,
+     "output": 3066,
+     "thinking": 1928
+    },
+    "cost_usd": 0.1147
+   },
+   "sources:claude": {
+    "models": [
+     "claude-sonnet-5-5"
+    ],
+    "efforts": [
+     "medium"
+    ],
+    "prompt_version": "v1.2 (2026-10-05; two readers: a label is used only when both give it)",
+    "calls": 1,
+    "tokens": {
+     "input": 2,
+     "cache_write_5m": 689,
+     "cache_write_1h": 0,
+     "cache_read": 1049,
+     "output": 214,
+     "thinking": 187
+    },
+    "cost_usd": 0.0041
+   },
+   "sources:gpt": {
+    "models": [
+     "gpt-6-luna"
+    ],
+    "efforts": [
+     "max"
+    ],
+    "prompt_version": "v1.2 (2026-10-05; two readers: a label is used only when both give it)",
+    "calls": 1,
+    "tokens": {
+     "input": 475,
+     "cache_write_5m": 0,
+     "cache_write_1h": 0,
+     "cache_read": 4864,
+     "output": 241,
+     "thinking": 212,
+     "total": 5580
+    },
+    "cost_usd": 0.0
+   },
+   "translate": {
+    "models": [
+     "gpt-6-luna"
+    ],
+    "efforts": [
+     "medium"
+    ],
+    "prompt_version": "v1.4 (2026-10-06; the payload also carries, for each photograph shown, every context sentence its sketch wrote, which the form lists under the photograph; the instructions to the model are unchanged)",
+    "calls": 1,
+    "tokens": {
+     "input": 6046,
+     "cache_write_5m": 0,
+     "cache_write_1h": 0,
+     "cache_read": 0,
+     "output": 846,
+     "thinking": 0,
+     "total": 6892
+    },
+    "cost_usd": 0.0
+   }
+  },
+  "cost_usd": 1.4954
+ },
+ "card_version": "two-layer"
+}

@@ -1,0 +1,2093 @@
+{
+ "phenomenon_name_id": "ageing-278fc337",
+ "pair": {
+  "phen_id": "phen-00099",
+  "phenomenon": "Ageing",
+  "discipline": "biology",
+  "defining_feature": "the process of becoming older — the accumulation of degenerative changes in an organism over time",
+  "variable": "DNA damage",
+  "variable_quote": "In a 2021 review article, Vijg stated that \"Based on an abundance of evidence, DNA damage is now considered as the single most important driver of the degenerative processes that collectively cause ageing.\"",
+  "source_url": "https://en.wikipedia.org/wiki/Ageing"
+ },
+ "original_image": {
+  "file_title": "File:Fishmonger smiling.jpg",
+  "source": "commons",
+  "origin": "search:aging skin wrinkles",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Fishmonger_smiling.jpg",
+  "file_url": "https://upload.wikimedia.org/wikipedia/commons/2/26/Fishmonger_smiling.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Fishmonger_smiling.jpg/1920px-Fishmonger_smiling.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "mime": "image/jpeg",
+  "width": 3765,
+  "height": 2581,
+  "sha1": "02e240e820b82b42a8105d32489180ceaeafce10",
+  "license": "CC0",
+  "license_short": "CC0",
+  "license_evidence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "author": "Wilfredor",
+  "title": "Fishmonger smiling",
+  "description": "Photograph of old man .",
+  "credit": "Own work",
+  "original_image_id": "278fc337f1b6f0dc73d4a3aeabe23d7e725b448e9a9218c16716eb23e99517a8",
+  "local_file": "278fc337f1b6f0dc.jpg",
+  "dhash": 16572156375074596493141497384507048041985433802732624828976837525957052741390,
+  "expectations": {
+   "phenomenon_summary": {
+    "lead_verbatim": "Ageing (or aging in American English) is the process of becoming older. The term refers mainly to humans, many other animals, and fungi; whereas for example, bacteria, perennial plants and some simple animals are potentially biologically immortal. In a broader sense, ageing can refer to single cells within an organism which have ceased dividing, or to the population of a species.",
+    "plain": "Ageing is the visible wear that builds up in a living body over the years, seen in people as wrinkled, creased, sagging or blotchy skin and greying hair."
+   },
+   "feature_appearance": "In real photographs, ageing shows on human skin and hair. Look for wrinkles and creases: fine crisscross lines or deep furrows on the forehead, around the eyes (crow's feet), around the mouth and on the neck. Skin may be thin, loose or sagging, with jowls and folds. It may be leathery, rough or coarse-textured, with irregular brown spots (age spots), uneven colour, small visible blood vessels or rough patches. On the backs of the hands, skin can look thin and crepey over raised veins and knuckles. Hair may be grey or white, or thinning. Use the scale of the body for reference: wrinkle lines run from a fraction of a millimetre to several millimetres wide, and one face or one hand fills much of a close-up. Useful pictures put two regions side by side, such as the face and neck next to covered skin on the chest or inner arm, a tan line across the skin, or the two sides of one face. Others show two or more people of clearly different ages, or people with different outdoor working lives, together in one frame. Wrinkling should be visible on the skin surface itself, sharply enough to compare the texture of the two regions or people.",
+   "extra_manifestations": [
+    "Grey or white hair, and thinning hair or a receding hairline in the same person",
+    "Brown age spots and uneven pigmentation on the face, forearms and backs of hands",
+    "Sagging skin, jowls and drooping eyelids",
+    "Cloudy, whitish eye lenses (cataract) visible in the pupil",
+    "Thin, crepey skin with prominent veins on the backs of the hands",
+    "Stooped posture, or use of walking aids in elderly people"
+   ],
+   "confusables": [
+    "Theatrical or film old-age makeup and latex prosthetics on a young person",
+    "Digitally aged faces, age-progression software output, face-ageing app filters or AI-generated portraits",
+    "Before-and-after or then-and-now composites joining photos taken years apart",
+    "Drawings, paintings, sculptures, diagrams or medical illustrations of aged skin",
+    "Temporary expression lines from smiling, squinting or frowning on young faces",
+    "Pruney, wrinkled fingertips after soaking in water",
+    "Normal skin creases at knuckles, wrists, elbows and palms",
+    "Freckles, birthmarks, moles or scars mistaken for age spots",
+    "Grey or white hair that is dyed or a wig, or naturally blond or platinum hair",
+    "Sunburn, rash or eczema on young skin",
+    "Wrinkled skin in breeds such as Shar Pei dogs or in hairless animals, where folds are not due to age",
+    "Weathered leather, wood or bark textures that look like skin",
+    "People wearing ageing simulation suits"
+   ],
+   "queries": [
+    "Ageing",
+    "aging skin wrinkles",
+    "photoaging sun damaged skin",
+    "elderly farmer face wrinkles",
+    "old fisherman weathered face",
+    "tan line wrinkled neck elderly",
+    "trucker face sun damage one side",
+    "elderly hands age spots",
+    "grandparent and grandchild portrait",
+    "three generations family portrait"
+   ],
+   "categories": [
+    "Ageing",
+    "Old age",
+    "Wrinkles",
+    "Elderly people",
+    "Portraits of elderly people"
+   ],
+   "rater_guide": {
+    "what_it_is": "Ageing is the wear a living body builds up over the years. On people it shows mostly in the skin, as wrinkles, sagging and blotches, and in greying hair.",
+    "law": "The page names damage to DNA, the body's genetic material, as the main driver of ageing. Sunlight causes that damage in skin, so skin that has had more sun or more years should look more aged.",
+    "good_photo_shows": "Sharp, visible skin texture in two places that differ in exposure. That can be sun-exposed and covered skin on one person (for example face versus chest, or across a tan line), two sides of one face, or two people whose ages are clearly different.",
+    "does_not_count": "Makeup, digitally or app-aged faces, side-by-side photos from different years, paintings, smile lines on young faces, and water-wrinkled fingers."
+   }
+  },
+  "screening": {
+   "criteria": {
+    "is_phenomenon": {
+     "score": 2,
+     "evidence": "Real photograph of an elderly man: deep creases around eyes (crow's feet), forehead and cheeks, leathery weathered skin, grey stubble and chest hair. Smiling lines are present but the deep furrows and rough skin show age."
+    },
+    "feature_visible": {
+     "score": 2,
+     "evidence": "Face fills the frame, sharp; wrinkles around eyes, cheeks and mouth plainly inspectable, with chest skin visible below the open collar."
+    },
+    "x_establishable": {
+     "score": 2,
+     "evidence": "r1: bare face, neck and upper chest (sun-exposed) vs. covered skin under the checked shirt (shirt body, shoulders); the open-collar chest is only partly covered. No tan line or multiple people clearly shown; context places not applicable."
+    }
+   },
+   "has_text": false,
+   "false_colour": false,
+   "false_colour_basis": "",
+   "content": "A close portrait of a grinning elderly man in a flat cap, with deep wrinkles around his eyes, forehead and cheeks, grey stubble and weathered skin on the face and neck, while the shirt covers his body below the open collar, which shows the bare chest.",
+   "x_values_seen": [
+    {
+     "value": "higher sun exposure (more DNA damage)",
+     "where": "face, neck and open-collar upper chest of the man",
+     "route": "r1",
+     "how": "upstream",
+     "side": "",
+     "basis": "habitually uncovered body sites receive sunlight"
+    },
+    {
+     "value": "lower sun exposure (less DNA damage)",
+     "where": "skin covered by the checked shirt, not visible, only inferable at shirt-covered chest edge",
+     "route": "r1",
+     "how": "upstream",
+     "side": "",
+     "basis": "clothing blocks sunlight, but the covered skin itself is not visible"
+    }
+   ],
+   "context_places": [],
+   "counterfactual_terrain": {
+    "holds": false,
+    "reason": "Covered skin is hidden under the shirt, so nothing visible could show the less-wrinkled covered-skin end beside the exposed face; only one person and no tan line."
+   },
+   "total": 3,
+   "reason": "Sharp, large view of real aged facial skin with deep wrinkles, but the covered-skin comparison for x is weak and smiling lines slightly muddy it."
+  },
+  "reading": {
+   "facts_file": "02d-reading/278fc337f1b6f0dc/facts.json",
+   "facts": [
+    {
+     "id": "q1",
+     "q": "q1",
+     "kind": "locate",
+     "serves": "x-value",
+     "question": "Which cells contain skin on body sites that are usually left uncovered, such as the face, neck, backs of the hands or forearms?",
+     "answer": [
+      "D2",
+      "E2",
+      "C3",
+      "D3",
+      "E3",
+      "D4",
+      "E4"
+     ],
+     "votes": {
+      "D2": 2,
+      "E2": 2,
+      "C3": 2,
+      "D3": 2,
+      "E3": 2,
+      "D4": 2,
+      "E4": 2
+     },
+     "answers": {
+      "claude": [
+       "C3",
+       "D2",
+       "D3",
+       "E2",
+       "E3",
+       "D4",
+       "E4",
+       "F3",
+       "B3",
+       "F4"
+      ],
+      "gpt": [
+       "C2",
+       "D2",
+       "E2",
+       "C3",
+       "D3",
+       "E3",
+       "D4",
+       "E4"
+      ]
+     }
+    },
+    {
+     "id": "q2",
+     "q": "q2",
+     "kind": "locate",
+     "serves": "x-value",
+     "question": "Which cells contain skin on body sites that are usually covered by clothing, such as the upper inner arm, chest, abdomen, or skin under a strap or waistband?",
+     "answer": [
+      "D4",
+      "E4",
+      "D5",
+      "E5"
+     ],
+     "votes": {
+      "D4": 2,
+      "E4": 2,
+      "D5": 2,
+      "E5": 2
+     },
+     "answers": {
+      "claude": [
+       "D5",
+       "E5",
+       "D4",
+       "E4"
+      ],
+      "gpt": [
+       "D4",
+       "E4",
+       "D5",
+       "E5"
+      ]
+     }
+    },
+    {
+     "id": "q3",
+     "q": "q3",
+     "kind": "locate",
+     "serves": "x-value",
+     "question": "Which cells contain a sharp line between darker and paler skin, or the edge of clothing where it meets bare skin?",
+     "answer": [
+      "D4",
+      "E4",
+      "D5"
+     ],
+     "votes": {
+      "D4": 2,
+      "E4": 2,
+      "D5": 2
+     },
+     "answers": {
+      "claude": [
+       "D4",
+       "E4",
+       "F4",
+       "C4",
+       "F5",
+       "D5"
+      ],
+      "gpt": [
+       "D3",
+       "E3",
+       "D4",
+       "E4",
+       "D5",
+       "E5"
+      ]
+     }
+    },
+    {
+     "id": "q4",
+     "q": "q4",
+     "kind": "locate",
+     "serves": "target",
+     "question": "Which cells contain visible wrinkles, creases or sagging folds of skin?",
+     "answer": [
+      "D2",
+      "E2",
+      "D3",
+      "E3",
+      "D4",
+      "E4"
+     ],
+     "votes": {
+      "D2": 2,
+      "E2": 2,
+      "D3": 2,
+      "E3": 2,
+      "D4": 2,
+      "E4": 2
+     },
+     "answers": {
+      "claude": [
+       "D2",
+       "E2",
+       "D3",
+       "E3",
+       "D4",
+       "E4"
+      ],
+      "gpt": [
+       "C2",
+       "D2",
+       "E2",
+       "C3",
+       "D3",
+       "E3",
+       "D4",
+       "E4"
+      ]
+     }
+    },
+    {
+     "id": "q7",
+     "q": "q7",
+     "kind": "whole",
+     "serves": "target",
+     "question": "Comparing skin on usually uncovered body sites with skin on usually covered body sites in the picture, which has deeper and more numerous wrinkles or more sagging?",
+     "answer": "the uncovered-site skin",
+     "votes": "2/2",
+     "answers": {
+      "claude": "the uncovered-site skin",
+      "gpt": "the uncovered-site skin"
+     }
+    },
+    {
+     "id": "q8",
+     "q": "q8",
+     "kind": "whole",
+     "serves": "target",
+     "question": "Toward which side of the picture is the skin more deeply wrinkled or more sagging?",
+     "answer": "unclear",
+     "votes": "1/2",
+     "answers": {
+      "claude": "top",
+      "gpt": "right"
+     }
+    },
+    {
+     "id": "q9",
+     "q": "q9",
+     "kind": "whole",
+     "serves": "target",
+     "question": "Taking all the visible skin together, what is the deepest surface texture anywhere in the picture?",
+     "answer": "deep wrinkles or sagging folds",
+     "votes": "2/2",
+     "answers": {
+      "claude": "deep wrinkles or sagging folds",
+      "gpt": "deep wrinkles or sagging folds"
+     }
+    },
+    {
+     "id": "q10",
+     "q": "q10",
+     "kind": "whole",
+     "serves": "other-cause",
+     "question": "How is the skin lit?",
+     "answer": "unclear",
+     "votes": "1/2",
+     "answers": {
+      "claude": "evenly from the front, with few shadows on the skin",
+      "gpt": "from above, with shadows below folds"
+     }
+    },
+    {
+     "id": "q11",
+     "q": "q11",
+     "kind": "whole",
+     "serves": "other-cause",
+     "question": "Are there visible makeup, scars, rashes, swelling, or pressure marks from clothing or bedding on the skin, and where?",
+     "answer": "none visible",
+     "votes": "2/2",
+     "answers": {
+      "claude": "none visible",
+      "gpt": "none visible"
+     }
+    },
+    {
+     "id": "q12",
+     "q": "q12",
+     "kind": "whole",
+     "serves": "other-cause",
+     "question": "Does the picture look retouched or softened, with skin texture blurred or airbrushed?",
+     "answer": "no, skin pores and texture are sharp",
+     "votes": "2/2",
+     "answers": {
+      "claude": "no, skin pores and texture are sharp",
+      "gpt": "no, skin pores and texture are sharp"
+     }
+    },
+    {
+     "id": "q13",
+     "q": "q13",
+     "kind": "whole",
+     "serves": "paired",
+     "question": "Besides wrinkles, which other marks show on the skin, and where?",
+     "answer": "brown spots or uneven colour, mostly on uncovered-site skin",
+     "votes": "2/2",
+     "answers": {
+      "claude": "brown spots or uneven colour, mostly on uncovered-site skin",
+      "gpt": "brown spots or uneven colour, mostly on uncovered-site skin"
+     }
+    },
+    {
+     "id": "q14",
+     "q": "q14",
+     "kind": "whole",
+     "serves": "adjacent",
+     "question": "What lies directly against the edges of the visible skin areas?",
+     "answer": "a mix of these",
+     "votes": "2/2",
+     "answers": {
+      "claude": "a mix of these",
+      "gpt": "a mix of these"
+     }
+    },
+    {
+     "id": "q15",
+     "q": "q15",
+     "kind": "locate",
+     "serves": "exemplar",
+     "question": "Which cells contain the single most clearly visible, deepest crease or fold in the skin, with its shadow?",
+     "answer": [
+      "E3"
+     ],
+     "votes": {
+      "E3": 2
+     },
+     "answers": {
+      "claude": [
+       "E3"
+      ],
+      "gpt": [
+       "E3"
+      ]
+     }
+    },
+    {
+     "id": "q5@D2",
+     "q": "q5",
+     "cell": "D2",
+     "kind": "per-cell",
+     "serves": "target",
+     "question": "How is the skin surface in this cell?",
+     "answer": "deep wrinkles or sagging folds",
+     "votes": "2/2",
+     "answers": {
+      "claude": "deep wrinkles or sagging folds",
+      "gpt": "deep wrinkles or sagging folds"
+     },
+     "x_ambiguous": false
+    },
+    {
+     "id": "q5@E2",
+     "q": "q5",
+     "cell": "E2",
+     "kind": "per-cell",
+     "serves": "target",
+     "question": "How is the skin surface in this cell?",
+     "answer": "deep wrinkles or sagging folds",
+     "votes": "2/2",
+     "answers": {
+      "claude": "deep wrinkles or sagging folds",
+      "gpt": "deep wrinkles or sagging folds"
+     },
+     "x_ambiguous": false
+    },
+    {
+     "id": "q5@C3",
+     "q": "q5",
+     "cell": "C3",
+     "kind": "per-cell",
+     "serves": "target",
+     "question": "How is the skin surface in this cell?",
+     "answer": "unclear",
+     "votes": "1/2",
+     "answers": {
+      "claude": "smooth, with no visible lines",
+      "gpt": "fine lines"
+     },
+     "x_ambiguous": false
+    },
+    {
+     "id": "q5@D3",
+     "q": "q5",
+     "cell": "D3",
+     "kind": "per-cell",
+     "serves": "target",
+     "question": "How is the skin surface in this cell?",
+     "answer": "deep wrinkles or sagging folds",
+     "votes": "2/2",
+     "answers": {
+      "claude": "deep wrinkles or sagging folds",
+      "gpt": "deep wrinkles or sagging folds"
+     },
+     "x_ambiguous": false
+    },
+    {
+     "id": "q5@E3",
+     "q": "q5",
+     "cell": "E3",
+     "kind": "per-cell",
+     "serves": "target",
+     "question": "How is the skin surface in this cell?",
+     "answer": "deep wrinkles or sagging folds",
+     "votes": "2/2",
+     "answers": {
+      "claude": "deep wrinkles or sagging folds",
+      "gpt": "deep wrinkles or sagging folds"
+     },
+     "x_ambiguous": false
+    },
+    {
+     "id": "q5@D4",
+     "q": "q5",
+     "cell": "D4",
+     "kind": "per-cell",
+     "serves": "target",
+     "question": "How is the skin surface in this cell?",
+     "answer": "unclear",
+     "votes": "1/2",
+     "answers": {
+      "claude": "fine lines",
+      "gpt": "deep wrinkles or sagging folds"
+     },
+     "x_ambiguous": true
+    },
+    {
+     "id": "q5@E4",
+     "q": "q5",
+     "cell": "E4",
+     "kind": "per-cell",
+     "serves": "target",
+     "question": "How is the skin surface in this cell?",
+     "answer": "unclear",
+     "votes": "1/2",
+     "answers": {
+      "claude": "fine lines",
+      "gpt": "smooth, with no visible lines"
+     },
+     "x_ambiguous": true
+    },
+    {
+     "id": "q6@D4",
+     "q": "q6",
+     "cell": "D4",
+     "kind": "per-cell",
+     "serves": "target",
+     "question": "How is the skin surface in this cell?",
+     "answer": "unclear",
+     "votes": "1/2",
+     "answers": {
+      "claude": "fine lines",
+      "gpt": "deep wrinkles or sagging folds"
+     },
+     "x_ambiguous": true
+    },
+    {
+     "id": "q6@E4",
+     "q": "q6",
+     "cell": "E4",
+     "kind": "per-cell",
+     "serves": "target",
+     "question": "How is the skin surface in this cell?",
+     "answer": "unclear",
+     "votes": "1/2",
+     "answers": {
+      "claude": "fine lines",
+      "gpt": "smooth, with no visible lines"
+     },
+     "x_ambiguous": true
+    },
+    {
+     "id": "q6@D5",
+     "q": "q6",
+     "cell": "D5",
+     "kind": "per-cell",
+     "serves": "target",
+     "question": "How is the skin surface in this cell?",
+     "answer": "smooth, with no visible lines",
+     "votes": "2/2",
+     "answers": {
+      "claude": "smooth, with no visible lines",
+      "gpt": "smooth, with no visible lines"
+     },
+     "x_ambiguous": true
+    },
+    {
+     "id": "q6@E5",
+     "q": "q6",
+     "cell": "E5",
+     "kind": "per-cell",
+     "serves": "target",
+     "question": "How is the skin surface in this cell?",
+     "answer": "smooth, with no visible lines",
+     "votes": "2/2",
+     "answers": {
+      "claude": "smooth, with no visible lines",
+      "gpt": "smooth, with no visible lines"
+     },
+     "x_ambiguous": false
+    }
+   ],
+   "sentences": [
+    {
+     "n": 1,
+     "text": "Photograph of old man .",
+     "label": "other",
+     "votes": "1/2",
+     "labels": {
+      "claude": "other",
+      "gpt": "inferred-from-appearance"
+     }
+    }
+   ],
+   "grid": {
+    "cols": 8,
+    "rows": 5,
+    "text": "8 columns lettered A to H from the left, 5 rows numbered 1 to 5 from the top"
+   }
+  },
+  "human_decision": {
+   "picked_rank": 7,
+   "original_image": "278fc337f1b6f0dc",
+   "decided_by": "human",
+   "reviewer": "",
+   "when": "2026-10-16T01:16:03Z"
+  }
+ },
+ "phenomenon": {
+  "verdict": "designable",
+  "death": "",
+  "reason": "The page names DNA damage as the main driver of degenerative ageing change, and that change shows in photographs as wrinkled, sagging skin. A viewer can work out where DNA damage is greater without looking at the wrinkles, using visible sun-exposed versus covered body sites, tan lines, or stated facts such as which side faced the sun or how old each person is.",
+  "law": {
+   "y": {
+    "statement": "The extent of degenerative change in a tissue: the loss of dividing and regenerating cells and of normal tissue structure that builds up as an organism ages.",
+    "phrase": "the extent of degenerative change in the tissue"
+   },
+   "x": {
+    "statement": "The amount of damage that has built up in the DNA of a tissue's cells, for example from ultraviolet light, oxidation or replication errors.",
+    "phrase": "the amount of DNA damage",
+    "type": "continuous",
+    "values": []
+   },
+   "f": {
+    "statement": "The more DNA damage a tissue has built up, the greater its degenerative change.",
+    "form": "monotonic-increasing",
+    "support": {
+     "grounded": true,
+     "quote": "In a 2021 review article, Vijg stated that \"Based on an abundance of evidence, DNA damage is now considered as the single most important driver of the degenerative processes that collectively cause ageing.\""
+    }
+   },
+   "law_name": "DNA damage theory of ageing",
+   "chain": [
+    {
+     "law": "DNA damage theory of ageing: damaged DNA makes cells stop dividing or die and hinders regeneration from stem cells",
+     "quantity": "the extent of degenerative change in the tissue",
+     "step": "turns the amount of DNA damage into the amount of cell loss, senescence and failed regeneration in the tissue"
+    },
+    {
+     "law": "breakdown of the dermal matrix: degenerating dermal cells make less collagen and fewer working elastic fibres",
+     "quantity": "the elasticity and firmness of the skin",
+     "step": "turns tissue degeneration into a loss of skin elasticity and support"
+    },
+    {
+     "law": "mechanics of a thinned, inelastic skin sheet under repeated folding and gravity",
+     "quantity": "the depth and number of wrinkles and the amount of sagging",
+     "step": "turns lost elasticity into the permanent creases and folds a photograph shows"
+    }
+   ],
+   "target_observation": "the wrinkling and sagging of the skin"
+  },
+  "exceptions": {
+   "sentences": [
+    "In a 2021 review article, Vijg stated that \"Based on an abundance of evidence, DNA damage is now considered as the single most important driver of the degenerative processes that collectively cause ageing.\"",
+    "DNA damage theory of ageing: DNA damage is thought to be the common basis of both cancer and ageing, and it has been argued that intrinsic causes of DNA damage are the most important causes of ageing.",
+    "Genetic damage (aberrant structural alterations of the DNA), mutations (changes in the DNA sequence), and epimutations (methylation of gene promoter regions or alterations of the DNA scaffolding which regulate gene expression), can cause abnormal gene expression.",
+    "DNA damage causes the cells to stop dividing or induces apoptosis, often affecting stem cell pools and therefore hindering regeneration.",
+    "Free-radical theory: Damage by free radicals, or more generally reactive oxygen species or oxidative stress, create damage that may give rise to the symptoms we recognise as ageing.",
+    "Thus, reduction of oxidative DNA damage is associated with a slower rate of ageing and increased lifespan.",
+    "Studies of mtDNA mutator mice have shown that increased levels of somatic mtDNA mutations directly can cause a variety of ageing phenotypes."
+   ],
+   "items": [
+    {
+     "id": "e1",
+     "qualifier": "most (\"the single most important driver\")",
+     "void": "factors",
+     "counterexample": "",
+     "cause": ""
+    },
+    {
+     "id": "e2",
+     "qualifier": "most (\"the most important causes of ageing\")",
+     "void": "factors",
+     "counterexample": "",
+     "cause": ""
+    },
+    {
+     "id": "e3",
+     "qualifier": "can (\"can cause abnormal gene expression\")",
+     "void": "",
+     "counterexample": "Skin that has built up more DNA damage shows wrinkling and sagging no deeper than skin with less damage.",
+     "cause": "the damage is repaired, or falls in DNA that does not control gene expression, before it disturbs the cells"
+    },
+    {
+     "id": "e4",
+     "qualifier": "often (\"often affecting stem cell pools\")",
+     "void": "",
+     "counterexample": "Skin with more DNA damage keeps regenerating and is no more wrinkled or sagging than less damaged skin.",
+     "cause": "the damage hits mainly short-lived differentiated cells, which are replaced from undamaged stem cells"
+    },
+    {
+     "id": "e5",
+     "qualifier": "may (\"may give rise to the symptoms we recognise as ageing\")",
+     "void": "",
+     "counterexample": "Skin with more oxidative damage shows no more wrinkling or sagging than skin with less.",
+     "cause": "the damage is repaired or cleared before it produces visible degeneration"
+    },
+    {
+     "id": "e6",
+     "qualifier": "can (\"directly can cause a variety of ageing phenotypes\")",
+     "void": "prediction",
+     "counterexample": "",
+     "cause": ""
+    }
+   ]
+  },
+  "questionnaire": [
+   {
+    "id": "q1",
+    "kind": "locate",
+    "of": "",
+    "question": "Which cells contain skin on body sites that are usually left uncovered, such as the face, neck, backs of the hands or forearms?",
+    "options": [],
+    "serves": "x-value",
+    "x_class": "the most exposed skin",
+    "sides": false
+   },
+   {
+    "id": "q2",
+    "kind": "locate",
+    "of": "",
+    "question": "Which cells contain skin on body sites that are usually covered by clothing, such as the upper inner arm, chest, abdomen, or skin under a strap or waistband?",
+    "options": [],
+    "serves": "x-value",
+    "x_class": "the least exposed skin",
+    "sides": false
+   },
+   {
+    "id": "q3",
+    "kind": "locate",
+    "of": "",
+    "question": "Which cells contain a sharp line between darker and paler skin, or the edge of clothing where it meets bare skin?",
+    "options": [],
+    "serves": "x-value",
+    "x_class": "the boundary between exposed and covered skin",
+    "sides": false
+   },
+   {
+    "id": "q4",
+    "kind": "locate",
+    "of": "",
+    "question": "Which cells contain visible wrinkles, creases or sagging folds of skin?",
+    "options": [],
+    "serves": "target",
+    "x_class": "",
+    "sides": false
+   },
+   {
+    "id": "q5",
+    "kind": "per-cell",
+    "of": "q1",
+    "question": "How is the skin surface in this cell?",
+    "options": [
+     "smooth, with no visible lines",
+     "fine lines",
+     "deep wrinkles or sagging folds",
+     "no skin visible in this cell",
+     "unclear"
+    ],
+    "serves": "target",
+    "x_class": "",
+    "sides": false
+   },
+   {
+    "id": "q6",
+    "kind": "per-cell",
+    "of": "q2",
+    "question": "How is the skin surface in this cell?",
+    "options": [
+     "smooth, with no visible lines",
+     "fine lines",
+     "deep wrinkles or sagging folds",
+     "no skin visible in this cell",
+     "unclear"
+    ],
+    "serves": "target",
+    "x_class": "",
+    "sides": false
+   },
+   {
+    "id": "q7",
+    "kind": "whole",
+    "of": "",
+    "question": "Comparing skin on usually uncovered body sites with skin on usually covered body sites in the picture, which has deeper and more numerous wrinkles or more sagging?",
+    "options": [
+     "the uncovered-site skin",
+     "the covered-site skin",
+     "both look alike",
+     "only one of the two kinds of skin is visible",
+     "unclear"
+    ],
+    "serves": "target",
+    "x_class": "",
+    "sides": false
+   },
+   {
+    "id": "q8",
+    "kind": "whole",
+    "of": "",
+    "question": "Toward which side of the picture is the skin more deeply wrinkled or more sagging?",
+    "options": [
+     "left",
+     "right",
+     "top",
+     "bottom",
+     "the same all round",
+     "unclear"
+    ],
+    "serves": "target",
+    "x_class": "",
+    "sides": true
+   },
+   {
+    "id": "q9",
+    "kind": "whole",
+    "of": "",
+    "question": "Taking all the visible skin together, what is the deepest surface texture anywhere in the picture?",
+    "options": [
+     "smooth everywhere, with no visible lines",
+     "fine lines",
+     "deep wrinkles or sagging folds",
+     "unclear"
+    ],
+    "serves": "target",
+    "x_class": "",
+    "sides": false
+   },
+   {
+    "id": "q10",
+    "kind": "whole",
+    "of": "",
+    "question": "How is the skin lit?",
+    "options": [
+     "evenly from the front, with few shadows on the skin",
+     "from one side, with raking light and shadows on one side",
+     "from above, with shadows below folds",
+     "unclear"
+    ],
+    "serves": "other-cause",
+    "x_class": "",
+    "sides": false
+   },
+   {
+    "id": "q11",
+    "kind": "whole",
+    "of": "",
+    "question": "Are there visible makeup, scars, rashes, swelling, or pressure marks from clothing or bedding on the skin, and where?",
+    "options": [
+     "none visible",
+     "on the uncovered-site skin only",
+     "on the covered-site skin only",
+     "on both",
+     "unclear"
+    ],
+    "serves": "other-cause",
+    "x_class": "",
+    "sides": false
+   },
+   {
+    "id": "q12",
+    "kind": "whole",
+    "of": "",
+    "question": "Does the picture look retouched or softened, with skin texture blurred or airbrushed?",
+    "options": [
+     "no, skin pores and texture are sharp",
+     "yes, on part of the skin",
+     "yes, on all the skin",
+     "unclear"
+    ],
+    "serves": "other-cause",
+    "x_class": "",
+    "sides": false
+   },
+   {
+    "id": "q13",
+    "kind": "whole",
+    "of": "",
+    "question": "Besides wrinkles, which other marks show on the skin, and where?",
+    "options": [
+     "brown spots or uneven colour, mostly on uncovered-site skin",
+     "brown spots or uneven colour, mostly on covered-site skin",
+     "brown spots or uneven colour spread evenly",
+     "no such marks",
+     "unclear"
+    ],
+    "serves": "paired",
+    "x_class": "",
+    "sides": false
+   },
+   {
+    "id": "q14",
+    "kind": "whole",
+    "of": "",
+    "question": "What lies directly against the edges of the visible skin areas?",
+    "options": [
+     "clothing",
+     "hair",
+     "background or scenery",
+     "another person",
+     "a mix of these",
+     "unclear"
+    ],
+    "serves": "adjacent",
+    "x_class": "",
+    "sides": false
+   },
+   {
+    "id": "q15",
+    "kind": "locate",
+    "of": "",
+    "question": "Which cells contain the single most clearly visible, deepest crease or fold in the skin, with its shadow?",
+    "options": [],
+    "serves": "exemplar",
+    "x_class": "",
+    "sides": false
+   }
+  ],
+  "menu": [
+   {
+    "id": "m1",
+    "subtype": "none",
+    "form": "monotonic-increasing",
+    "x_star": "",
+    "null": "",
+    "is_real": true,
+    "hits": [],
+    "target_present": true,
+    "predicted": [
+     {
+      "q": "q7",
+      "allowed": [
+       "the uncovered-site skin"
+      ]
+     },
+     {
+      "q": "q8",
+      "allowed": [
+       "high-x side"
+      ]
+     },
+     {
+      "q": "q9",
+      "allowed": [
+       "fine lines",
+       "deep wrinkles or sagging folds"
+      ]
+     }
+    ],
+    "look": [
+     {
+      "q": "q7",
+      "answers": [
+       "the uncovered-site skin"
+      ]
+     },
+     {
+      "q": "q8",
+      "answers": [
+       "high-x side"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "m2",
+    "subtype": "reverse",
+    "form": "monotonic-decreasing",
+    "x_star": "",
+    "null": "",
+    "is_real": false,
+    "hits": [
+     {
+      "case": "mechanism",
+      "what": "covered skin creased by tight clothing, posture or bedding looks more wrinkled than exposed skin",
+      "cause": "pressure or folding of the covered skin by clothing, posture or sleeping on one side",
+      "excluded_by": "the covered skin is shown stretched flat, with no clothing or bedding marks"
+     },
+     {
+      "case": "mechanism",
+      "what": "covered skin made loose and folded by large weight loss or pregnancy",
+      "cause": "large weight loss or past pregnancy stretching the covered skin",
+      "excluded_by": "the subject has kept a stable body weight and has had no pregnancy"
+     },
+     {
+      "case": "mechanism",
+      "what": "wrinkles on the exposed skin smoothed by cosmetic treatment or makeup",
+      "cause": "fillers, botulinum toxin, makeup or retouching applied to the exposed skin",
+      "excluded_by": "the skin is untreated, without makeup, and the photograph is unretouched"
+     },
+     {
+      "case": "mechanism",
+      "what": "texture made to look stronger on the less exposed side by raking light",
+      "cause": "light falling obliquely across only that side",
+      "excluded_by": "even frontal lighting on the whole subject"
+     },
+     {
+      "case": "mechanism",
+      "what": "a younger person appears more wrinkled than an older one",
+      "cause": "a progeroid genetic syndrome in the younger person",
+      "excluded_by": "all the people shown are stated to be healthy"
+     }
+    ],
+    "target_present": true,
+    "predicted": [
+     {
+      "q": "q7",
+      "allowed": [
+       "the covered-site skin"
+      ]
+     },
+     {
+      "q": "q8",
+      "allowed": [
+       "low-x side"
+      ]
+     },
+     {
+      "q": "q9",
+      "allowed": [
+       "fine lines",
+       "deep wrinkles or sagging folds"
+      ]
+     }
+    ],
+    "look": []
+   },
+   {
+    "id": "m3",
+    "subtype": "flatten",
+    "form": "constant",
+    "x_star": "",
+    "null": "",
+    "is_real": false,
+    "hits": [
+     {
+      "case": "mechanism",
+      "what": "too little time has passed for exposed and covered skin to differ visibly",
+      "cause": "the subject is young, or the extra exposure lasted only a short time",
+      "excluded_by": "an elderly subject with decades of greater exposure on one region"
+     },
+     {
+      "case": "mechanism",
+      "what": "the exposed skin was in fact shielded as much as the covered skin",
+      "cause": "lifelong sun avoidance or sunscreen use",
+      "excluded_by": "the subject is stated to have spent decades working outdoors unprotected"
+     },
+     {
+      "case": "mechanism",
+      "what": "flat lighting or retouching hides the texture of all the skin alike",
+      "cause": "frontal flash lighting or softening of the image",
+      "excluded_by": "an unretouched photograph in oblique light that shows skin texture on both regions"
+     },
+     {
+      "case": "e3",
+      "what": "damage repaired or in non-coding DNA leaves exposed skin no more degenerated",
+      "cause": "the damage is repaired, or falls in DNA that does not control gene expression, before it disturbs the cells",
+      "excluded_by": "the exposed skin has had decades of repeated heavy sun exposure, more than repair keeps up with"
+     },
+     {
+      "case": "e4",
+      "what": "damaged skin keeps regenerating from intact stem cells",
+      "cause": "the damage hits mainly short-lived differentiated cells, which are replaced from undamaged stem cells",
+      "excluded_by": "the exposed skin has had decades of chronic sun exposure reaching its deeper layers"
+     },
+     {
+      "case": "e5",
+      "what": "oxidative damage cleared before visible degeneration",
+      "cause": "the damage is repaired or cleared before it produces visible degeneration",
+      "excluded_by": "the exposed skin has had decades of repeated heavy sun exposure, more than repair keeps up with"
+     }
+    ],
+    "target_present": true,
+    "predicted": [
+     {
+      "q": "q7",
+      "allowed": [
+       "both look alike"
+      ]
+     },
+     {
+      "q": "q8",
+      "allowed": [
+       "the same all round"
+      ]
+     },
+     {
+      "q": "q9",
+      "allowed": [
+       "fine lines",
+       "deep wrinkles or sagging folds"
+      ]
+     }
+    ],
+    "look": []
+   },
+   {
+    "id": "m4",
+    "subtype": "switch-off",
+    "form": "constant",
+    "x_star": "",
+    "null": "none, with skin smooth",
+    "is_real": false,
+    "hits": [
+     {
+      "case": "mechanism",
+      "what": "smooth skin everywhere on a person with little accumulated damage",
+      "cause": "the subject is a child or young adult",
+      "excluded_by": "an elderly subject with decades of sun exposure"
+     },
+     {
+      "case": "mechanism",
+      "what": "all skin made smooth artificially",
+      "cause": "cosmetic fillers, makeup or image retouching over all the skin",
+      "excluded_by": "the skin is untreated, without makeup, and the photograph is unretouched"
+     },
+     {
+      "case": "e4",
+      "what": "heavily damaged skin fully regenerated from intact stem cells",
+      "cause": "the damage hits mainly short-lived differentiated cells, which are replaced from undamaged stem cells",
+      "excluded_by": "the exposed skin has had decades of chronic sun exposure reaching its deeper layers"
+     },
+     {
+      "case": "e3",
+      "what": "damage repaired before it disturbs cells, leaving smooth skin",
+      "cause": "the damage is repaired, or falls in DNA that does not control gene expression, before it disturbs the cells",
+      "excluded_by": "the exposed skin has had decades of repeated heavy sun exposure, more than repair keeps up with"
+     }
+    ],
+    "target_present": true,
+    "predicted": [
+     {
+      "q": "q7",
+      "allowed": [
+       "both look alike"
+      ]
+     },
+     {
+      "q": "q8",
+      "allowed": [
+       "the same all round"
+      ]
+     },
+     {
+      "q": "q9",
+      "allowed": [
+       "smooth everywhere, with no visible lines"
+      ]
+     }
+    ],
+    "look": []
+   }
+  ],
+  "routes": [
+   {
+    "id": "r1",
+    "source": "upstream",
+    "how": "The body site shows how much sunlight the skin usually gets. The face, neck, backs of the hands and forearms are usually bare, while the upper inner arm, chest, abdomen and skin under straps are usually covered. Sunlight is a direct cause of DNA damage in skin.",
+    "known_without_y": "Which body sites people normally leave uncovered is everyday knowledge, and anyone at the scene can see the person's clothing.",
+    "statement_kind": "",
+    "axis": ""
+   },
+   {
+    "id": "r2",
+    "source": "upstream",
+    "how": "Tan lines and clothing edges mark where sunlight reached the skin and where it was blocked. The darker side of a tan line is the side that received more ultraviolet light.",
+    "known_without_y": "The tan line and the clothing edge are seen directly. They come from pigment and fabric, not from wrinkling.",
+    "statement_kind": "",
+    "axis": ""
+   },
+   {
+    "id": "r3",
+    "source": "context",
+    "how": "The scene states which side of the subject usually faced the sun for years, for example the side next to a vehicle window during decades of driving. That side received more ultraviolet light.",
+    "known_without_y": "The subject and the people around them know their working habits, such as which side sat next to the window or faced the sun.",
+    "statement_kind": "which side of the subject faced a window or the open sun during years of daily work",
+    "axis": "across the face or body from the side that faced the light to the side that was shaded; the stated window or sun side tells which end is which"
+   },
+   {
+    "id": "r4",
+    "source": "context",
+    "how": "The scene states each person's age, or how many years each spent working outdoors. More years mean more accumulated DNA damage.",
+    "known_without_y": "Ages and working histories are known from birth records and the people themselves, without looking at their skin.",
+    "statement_kind": "the stated ages of the people shown, or how many years each worked outdoors",
+    "axis": "from person to person across the picture; the stated ages or outdoor years tell which person is at the high end"
+   }
+  ],
+  "values_needed": {
+   "values": "One ordered pair: one skin region or person with more accumulated sun exposure or years, and one with less, both visible in the same photograph.",
+   "threshold": ""
+  },
+  "derived": {
+   "menu": {
+    "m1": {
+     "eligible": true,
+     "needs_exclusion": 0,
+     "why": "the real law"
+    },
+    "m2": {
+     "eligible": true,
+     "needs_exclusion": 5,
+     "why": "real cases make the same picture: drawn only with one context sentence ruling out each cause: covered skin creased by tight clothing, posture or bedding looks more wrinkled than exposed skin (pressure or folding of the covered skin by clothing, posture or sleeping on one side); covered skin made loose and folded by large weight loss or pregnancy (large weight loss or past pregnancy stretching the covered skin); wrinkles on the exposed skin smoothed by cosmetic treatment or makeup (fillers, botulinum toxin, makeup or retouching applied to the exposed skin); texture made to look stronger on the less exposed side by raking light (light falling obliquely across only that side); a younger person appears more wrinkled than an older one (a progeroid genetic syndrome in the younger person)"
+    },
+    "m3": {
+     "eligible": true,
+     "needs_exclusion": 6,
+     "why": "real cases make the same picture: drawn only with one context sentence ruling out each cause: too little time has passed for exposed and covered skin to differ visibly (the subject is young, or the extra exposure lasted only a short time); the exposed skin was in fact shielded as much as the covered skin (lifelong sun avoidance or sunscreen use); flat lighting or retouching hides the texture of all the skin alike (frontal flash lighting or softening of the image); damage repaired or in non-coding DNA leaves exposed skin no more degenerated (the damage is repaired, or falls in DNA that does not control gene expression, before it disturbs the cells); damaged skin keeps regenerating from intact stem cells (the damage hits mainly short-lived differentiated cells, which are replaced from undamaged stem cells); oxidative damage cleared before visible degeneration (the damage is repaired or cleared before it produces visible degeneration)"
+    },
+    "m4": {
+     "eligible": true,
+     "needs_exclusion": 4,
+     "why": "real cases make the same picture: drawn only with one context sentence ruling out each cause: smooth skin everywhere on a person with little accumulated damage (the subject is a child or young adult); all skin made smooth artificially (cosmetic fillers, makeup or image retouching over all the skin); heavily damaged skin fully regenerated from intact stem cells (the damage hits mainly short-lived differentiated cells, which are replaced from undamaged stem cells); damage repaired before it disturbs cells, leaving smooth skin (the damage is repaired, or falls in DNA that does not control gene expression, before it disturbs the cells)"
+    }
+   },
+   "death": ""
+  }
+ },
+ "modification": {
+  "class": "relation"
+ },
+ "candidates": [
+  {
+   "id": "c1",
+   "menu_id": "m1",
+   "seat": 1,
+   "subtype": "none",
+   "form": "monotonic-increasing",
+   "x_star": "",
+   "is_real": true,
+   "role": "gold",
+   "reason": "This is the real law: the face skin, usually left bare, is deeply wrinkled, while the chest skin, usually covered, is smooth (q7, q9).",
+   "constant": "",
+   "pivot": "",
+   "refs": [
+    "q7",
+    "q5@E3",
+    "q6@E5"
+   ],
+   "x_star_values": [],
+   "blocked_by": [],
+   "demoted_at_change_lists": "",
+   "status": "candidate",
+   "changes": []
+  },
+  {
+   "id": "c2",
+   "menu_id": "m2",
+   "seat": 2,
+   "subtype": "reverse",
+   "form": "monotonic-decreasing",
+   "x_star": "",
+   "is_real": false,
+   "role": "gold",
+   "reason": "In a reversed picture the chest would be deeply wrinkled and the face smooth, which differs from the real picture on q7 and q8. Context sentences rule out each of the five other causes.",
+   "constant": "",
+   "pivot": "",
+   "refs": [
+    "q1",
+    "q2",
+    "q11",
+    "q12"
+   ],
+   "x_star_values": [],
+   "blocked_by": [
+    "k3",
+    "k4",
+    "k3",
+    "k5",
+    "k1"
+   ],
+   "demoted_at_change_lists": "",
+   "status": "candidate",
+   "changes": [
+    {
+     "fact": "q4",
+     "to": "D4, E4, D5, E5",
+     "appearance": "Deep horizontal and diagonal creases with dark shadowed lines cross the bare chest skin in the open shirt front. Loose skin hangs in sagging folds below the collarbones and over the breastbone. The grey chest hair lies across the creases.",
+     "like": "q15"
+    },
+    {
+     "fact": "q7",
+     "to": "the covered-site skin",
+     "appearance": "The bare chest inside the open shirt carries deep creases and sagging folds. The face and neck skin is taut and even, with no creases.",
+     "like": "q15"
+    },
+    {
+     "fact": "q9",
+     "to": "deep wrinkles or sagging folds",
+     "appearance": "Deep shadowed creases and sagging folds are visible on the chest skin in D4, E4, D5 and E5.",
+     "like": "q15"
+    },
+    {
+     "fact": "q5@D2",
+     "to": "smooth, with no visible lines",
+     "appearance": "The forehead and brow skin below the cap brim is taut and even, with no lines across it. Skin pores are visible.",
+     "like": ""
+    },
+    {
+     "fact": "q5@E2",
+     "to": "smooth, with no visible lines",
+     "appearance": "The forehead and temple skin below the cap is taut and even, with no lines. Skin pores are visible.",
+     "like": ""
+    },
+    {
+     "fact": "q5@D3",
+     "to": "smooth, with no visible lines",
+     "appearance": "The cheek, the skin around the eye and the skin beside the smiling mouth are taut and even. The cheek is rounded by the smile and has no creases at the eye corner or the cheek. Skin pores are visible.",
+     "like": ""
+    },
+    {
+     "fact": "q5@E3",
+     "to": "smooth, with no visible lines",
+     "appearance": "The cheek, the skin beside the eye and the skin beside the mouth and nose are taut and even, with no creases. Skin pores are visible.",
+     "like": ""
+    },
+    {
+     "fact": "q6@E5",
+     "to": "deep wrinkles or sagging folds",
+     "appearance": "The lower chest skin behind the grey chest hair is gathered into deep shadowed horizontal creases and loose hanging folds.",
+     "like": "q15"
+    },
+    {
+     "fact": "q13",
+     "to": "brown spots or uneven colour, mostly on covered-site skin",
+     "appearance": "Scattered brown spots and blotchy uneven colour lie on the bare chest skin. The face skin has an even tone.",
+     "like": ""
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "menu_id": "m3",
+   "seat": 3,
+   "subtype": "flatten",
+   "form": "constant",
+   "x_star": "",
+   "is_real": false,
+   "role": "gold",
+   "reason": "A flattened picture would show the same fine lines on face and chest. That differs from the real picture (deep wrinkles on the face only) and from the switch-off picture (smooth everywhere), and context sentences rule out each of the six other causes.",
+   "constant": "fine lines, midway between the deeply wrinkled face skin and the smooth chest skin",
+   "pivot": "",
+   "refs": [
+    "q5@E3",
+    "q5@D3",
+    "q6@E5"
+   ],
+   "x_star_values": [],
+   "blocked_by": [
+    "k2",
+    "k2",
+    "k5",
+    "k2",
+    "k2",
+    "k2"
+   ],
+   "demoted_at_change_lists": "",
+   "status": "candidate",
+   "changes": [
+    {
+     "fact": "q4",
+     "to": "D2, E2, D3, E3, D4, E4, D5, E5",
+     "appearance": "Faint, thin, shallow lines cross the skin of the forehead, around the eyes, beside the mouth, on the neck and on the bare chest. None of them forms a shadowed furrow or a hanging fold.",
+     "like": ""
+    },
+    {
+     "fact": "q7",
+     "to": "both look alike",
+     "appearance": "The face skin and the bare chest skin carry the same faint, thin, shallow lines.",
+     "like": ""
+    },
+    {
+     "fact": "q9",
+     "to": "fine lines",
+     "appearance": "The deepest texture anywhere on the skin is faint, thin, shallow lines, with no shadowed furrows or sagging folds.",
+     "like": ""
+    },
+    {
+     "fact": "q5@D2",
+     "to": "fine lines",
+     "appearance": "A few faint, thin horizontal lines cross the forehead and brow skin below the cap brim.",
+     "like": ""
+    },
+    {
+     "fact": "q5@E2",
+     "to": "fine lines",
+     "appearance": "A few faint, thin lines cross the forehead and temple skin below the cap.",
+     "like": ""
+    },
+    {
+     "fact": "q5@D3",
+     "to": "fine lines",
+     "appearance": "Faint, thin lines fan out from the eye corner and run beside the smiling mouth. The cheek skin is otherwise firm.",
+     "like": ""
+    },
+    {
+     "fact": "q5@E3",
+     "to": "fine lines",
+     "appearance": "Faint, thin lines lie beside the eye and beside the nose and mouth. The cheek skin is otherwise firm.",
+     "like": ""
+    },
+    {
+     "fact": "q6@E5",
+     "to": "fine lines",
+     "appearance": "Faint, thin horizontal lines cross the chest skin behind the grey chest hair.",
+     "like": ""
+    },
+    {
+     "fact": "q13",
+     "to": "brown spots or uneven colour spread evenly",
+     "appearance": "A light scatter of small brown spots and blotchy colour lies evenly over the face, the neck and the bare chest skin.",
+     "like": ""
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "menu_id": "m4",
+   "seat": 4,
+   "subtype": "switch-off",
+   "form": "constant",
+   "x_star": "",
+   "is_real": false,
+   "role": "gold",
+   "reason": "A switched-off picture would show smooth skin on both face and chest. That differs from the real picture on q7 and q9 and from the flattened picture on q9, and context sentences rule out each of the four other causes.",
+   "constant": "none, with skin smooth",
+   "pivot": "",
+   "refs": [
+    "q9",
+    "q6@E5"
+   ],
+   "x_star_values": [],
+   "blocked_by": [
+    "k1",
+    "k3",
+    "k2",
+    "k2"
+   ],
+   "demoted_at_change_lists": "",
+   "status": "candidate",
+   "changes": [
+    {
+     "fact": "q7",
+     "to": "both look alike",
+     "appearance": "The face skin and the bare chest skin are both taut and even, with no lines or folds.",
+     "like": ""
+    },
+    {
+     "fact": "q9",
+     "to": "smooth everywhere, with no visible lines",
+     "appearance": "All visible skin on the face, the neck and the bare chest is taut and even, with no lines, creases or folds. Skin pores are visible.",
+     "like": ""
+    },
+    {
+     "fact": "q5@D2",
+     "to": "smooth, with no visible lines",
+     "appearance": "The forehead and brow skin below the cap brim is taut and even, with no lines across it. Skin pores are visible.",
+     "like": ""
+    },
+    {
+     "fact": "q5@E2",
+     "to": "smooth, with no visible lines",
+     "appearance": "The forehead and temple skin below the cap is taut and even, with no lines. Skin pores are visible.",
+     "like": ""
+    },
+    {
+     "fact": "q5@D3",
+     "to": "smooth, with no visible lines",
+     "appearance": "The cheek, the skin around the eye and the skin beside the smiling mouth are taut and even. The cheek is rounded by the smile and has no creases at the eye corner or the cheek. Skin pores are visible.",
+     "like": ""
+    },
+    {
+     "fact": "q5@E3",
+     "to": "smooth, with no visible lines",
+     "appearance": "The cheek, the skin beside the eye and the skin beside the mouth and nose are taut and even, with no creases. Skin pores are visible.",
+     "like": ""
+    },
+    {
+     "fact": "q6@E5",
+     "to": "smooth, with no visible lines",
+     "appearance": "",
+     "like": ""
+    },
+    {
+     "fact": "q13",
+     "to": "no such marks",
+     "appearance": "The face, the neck and the chest skin each have an even tone, with no brown spots or blotches.",
+     "like": ""
+    }
+   ]
+  }
+ ],
+ "context": [
+  {
+   "id": "k1",
+   "text": "He is a healthy elderly man.",
+   "source": "stipulation",
+   "sentences": [],
+   "refs": [],
+   "serves": [
+    "anomaly-counterfactual",
+    "form-counterfactual"
+   ]
+  },
+  {
+   "id": "k2",
+   "text": "For decades he has worked long days at an open-air fish market, his face bare to strong sun day after day without sunscreen, while his shirt has kept his chest covered.",
+   "source": "stipulation",
+   "sentences": [],
+   "refs": [
+    "q1",
+    "q2",
+    "q3"
+   ],
+   "serves": [
+    "anomaly-real",
+    "anomaly-counterfactual",
+    "form-real",
+    "form-counterfactual"
+   ]
+  },
+  {
+   "id": "k3",
+   "text": "His skin is bare and untreated, free of makeup, fillers, injections and any pressure marks from clothing, posture or bedding.",
+   "source": "stipulation",
+   "sentences": [],
+   "refs": [
+    "q11",
+    "q12"
+   ],
+   "serves": [
+    "anomaly-counterfactual",
+    "form-counterfactual"
+   ]
+  },
+  {
+   "id": "k4",
+   "text": "His body weight has stayed steady throughout his adult life.",
+   "source": "stipulation",
+   "sentences": [],
+   "refs": [],
+   "serves": [
+    "anomaly-counterfactual",
+    "form-counterfactual"
+   ]
+  },
+  {
+   "id": "k5",
+   "text": "Soft daylight from the open market around him, his only source of light, falls evenly on his face and chest alike.",
+   "source": "stipulation",
+   "sentences": [],
+   "refs": [],
+   "serves": [
+    "anomaly-counterfactual",
+    "form-counterfactual"
+   ]
+  }
+ ],
+ "context_removed_at_change_lists": [],
+ "reading": {
+  "x_route": {
+   "id": "r1",
+   "source": "upstream",
+   "how": "The body site shows how much sunlight the skin usually gets. The face, neck, backs of the hands and forearms are usually bare, while the upper inner arm, chest, abdomen and skin under straps are usually covered. Sunlight is a direct cause of DNA damage in skin.",
+   "known_without_y": "Which body sites people normally leave uncovered is everyday knowledge, and anyone at the scene can see the person's clothing.",
+   "statement_kind": "",
+   "axis": ""
+  },
+  "x_values": [
+   {
+    "value": "usually covered chest skin (less sun exposure)",
+    "refs": [
+     "q2",
+     "q6@E5"
+    ]
+   },
+   {
+    "value": "usually uncovered face skin (more sun exposure)",
+    "refs": [
+     "q1",
+     "q5@D2",
+     "q5@E2",
+     "q5@D3",
+     "q5@E3"
+    ]
+   }
+  ],
+  "threshold_basis": {
+   "sides": [],
+   "refs": [],
+   "sentences": []
+  },
+  "x_scene_fact": {
+   "context": "k2",
+   "sentences": [],
+   "refs": [
+    "q1",
+    "q2",
+    "q3"
+   ]
+  },
+  "x_high_side": "top",
+  "x_peak_side": {
+   "side": "",
+   "context": ""
+  }
+ },
+ "editing": {
+  "edit_regions": [
+   {
+    "of": "q4",
+    "cells": [
+     "D2",
+     "E2",
+     "D3",
+     "E3",
+     "D4",
+     "E4"
+    ]
+   },
+   {
+    "of": "q2",
+    "cells": [
+     "D5",
+     "E5"
+    ]
+   }
+  ],
+  "scene_invariants": [
+   "q11",
+   "q12",
+   "q14"
+  ],
+  "x_cues": [
+   "q1",
+   "q2",
+   "q3"
+  ],
+  "paired": [
+   "q13"
+  ]
+ },
+ "traces": {
+  "real_check": [],
+  "set_aside": [],
+  "candidate_decisions": {},
+  "counterfactuals": [
+   {
+    "id": "c2",
+    "steps": [
+     "Fixed conditions: the face has been bare to strong sun for decades, while the chest has stayed covered by a shirt.",
+     "So the face skin has built up a large amount of DNA damage and the chest skin a small amount.",
+     "Pivot (reversed law): the extent of degenerative change now falls as DNA damage rises. The face skin, with heavy damage, has little cell loss or failed regeneration. The chest skin, with little damage, has a lot.",
+     "Breakdown of the dermal matrix (unchanged): the face dermis keeps its collagen and elastic fibres, so it stays firm and elastic. The chest dermis loses them, so it becomes slack and inelastic.",
+     "Mechanics of folding and gravity (unchanged): the firm face skin returns flat after folding and shows no permanent creases. The slack chest skin settles into permanent creases and sagging folds.",
+     "Visible result: the face in D2, E2, D3 and E3 is smooth. The chest skin in D4, E4, D5 and E5 carries deep wrinkles and sagging folds. The brown spots and uneven colour that go with degenerated skin now sit mostly on the chest."
+    ],
+    "pivot_step": 2,
+    "changes": [
+     {
+      "fact": "q4",
+      "to": "D4, E4, D5, E5",
+      "appearance": "Deep horizontal and diagonal creases with dark shadowed lines cross the bare chest skin in the open shirt front. Loose skin hangs in sagging folds below the collarbones and over the breastbone. The grey chest hair lies across the creases.",
+      "like": "q15"
+     },
+     {
+      "fact": "q7",
+      "to": "the covered-site skin",
+      "appearance": "The bare chest inside the open shirt carries deep creases and sagging folds. The face and neck skin is taut and even, with no creases.",
+      "like": "q15"
+     },
+     {
+      "fact": "q9",
+      "to": "deep wrinkles or sagging folds",
+      "appearance": "Deep shadowed creases and sagging folds are visible on the chest skin in D4, E4, D5 and E5.",
+      "like": "q15"
+     },
+     {
+      "fact": "q5@D2",
+      "to": "smooth, with no visible lines",
+      "appearance": "The forehead and brow skin below the cap brim is taut and even, with no lines across it. Skin pores are visible.",
+      "like": ""
+     },
+     {
+      "fact": "q5@E2",
+      "to": "smooth, with no visible lines",
+      "appearance": "The forehead and temple skin below the cap is taut and even, with no lines. Skin pores are visible.",
+      "like": ""
+     },
+     {
+      "fact": "q5@D3",
+      "to": "smooth, with no visible lines",
+      "appearance": "The cheek, the skin around the eye and the skin beside the smiling mouth are taut and even. The cheek is rounded by the smile and has no creases at the eye corner or the cheek. Skin pores are visible.",
+      "like": ""
+     },
+     {
+      "fact": "q5@E3",
+      "to": "smooth, with no visible lines",
+      "appearance": "The cheek, the skin beside the eye and the skin beside the mouth and nose are taut and even, with no creases. Skin pores are visible.",
+      "like": ""
+     },
+     {
+      "fact": "q6@E5",
+      "to": "deep wrinkles or sagging folds",
+      "appearance": "The lower chest skin behind the grey chest hair is gathered into deep shadowed horizontal creases and loose hanging folds.",
+      "like": "q15"
+     },
+     {
+      "fact": "q13",
+      "to": "brown spots or uneven colour, mostly on covered-site skin",
+      "appearance": "Scattered brown spots and blotchy uneven colour lie on the bare chest skin. The face skin has an even tone.",
+      "like": ""
+     }
+    ],
+    "derivable": true,
+    "reason": "With the reversed law taken as given and the dermal and mechanical steps working as they really do, the heavily damaged face stays firm and smooth and the little-damaged chest wrinkles and sags, which gives one definite picture."
+   },
+   {
+    "id": "c3",
+    "steps": [
+     "Fixed conditions: the face has been bare to strong sun for decades, while the chest has stayed covered by a shirt.",
+     "So the face skin has built up a large amount of DNA damage and the chest skin a small amount.",
+     "Pivot (flattened law): the extent of degenerative change takes one middling value at every level of DNA damage, the same on the face and the chest.",
+     "Breakdown of the dermal matrix (unchanged): face and chest dermis lose the same moderate share of collagen and elastic fibres, so both keep moderate elasticity.",
+     "Mechanics of folding and gravity (unchanged): moderately elastic skin keeps only shallow permanent creases and does not sag.",
+     "Visible result: the face in D2, E2, D3 and E3 and the chest in D4, E4, D5 and E5 all show the same fine lines. The brown spots and uneven colour that go with degenerated skin are spread evenly over both."
+    ],
+    "pivot_step": 2,
+    "changes": [
+     {
+      "fact": "q4",
+      "to": "D2, E2, D3, E3, D4, E4, D5, E5",
+      "appearance": "Faint, thin, shallow lines cross the skin of the forehead, around the eyes, beside the mouth, on the neck and on the bare chest. None of them forms a shadowed furrow or a hanging fold.",
+      "like": ""
+     },
+     {
+      "fact": "q7",
+      "to": "both look alike",
+      "appearance": "The face skin and the bare chest skin carry the same faint, thin, shallow lines.",
+      "like": ""
+     },
+     {
+      "fact": "q9",
+      "to": "fine lines",
+      "appearance": "The deepest texture anywhere on the skin is faint, thin, shallow lines, with no shadowed furrows or sagging folds.",
+      "like": ""
+     },
+     {
+      "fact": "q5@D2",
+      "to": "fine lines",
+      "appearance": "A few faint, thin horizontal lines cross the forehead and brow skin below the cap brim.",
+      "like": ""
+     },
+     {
+      "fact": "q5@E2",
+      "to": "fine lines",
+      "appearance": "A few faint, thin lines cross the forehead and temple skin below the cap.",
+      "like": ""
+     },
+     {
+      "fact": "q5@D3",
+      "to": "fine lines",
+      "appearance": "Faint, thin lines fan out from the eye corner and run beside the smiling mouth. The cheek skin is otherwise firm.",
+      "like": ""
+     },
+     {
+      "fact": "q5@E3",
+      "to": "fine lines",
+      "appearance": "Faint, thin lines lie beside the eye and beside the nose and mouth. The cheek skin is otherwise firm.",
+      "like": ""
+     },
+     {
+      "fact": "q6@E5",
+      "to": "fine lines",
+      "appearance": "Faint, thin horizontal lines cross the chest skin behind the grey chest hair.",
+      "like": ""
+     },
+     {
+      "fact": "q13",
+      "to": "brown spots or uneven colour spread evenly",
+      "appearance": "A light scatter of small brown spots and blotchy colour lies evenly over the face, the neck and the bare chest skin.",
+      "like": ""
+     }
+    ],
+    "derivable": true,
+    "reason": "With degenerative change held at one middling level everywhere and the dermal and mechanical steps unchanged, face and chest both show the same fine lines, which gives one definite picture."
+   },
+   {
+    "id": "c4",
+    "steps": [
+     "Fixed conditions: the face has been bare to strong sun for decades, while the chest has stayed covered by a shirt.",
+     "So the face skin has built up a large amount of DNA damage and the chest skin a small amount.",
+     "Pivot (switched-off law): there is no degenerative change at any level of DNA damage, so no tissue has cell loss or failed regeneration.",
+     "Breakdown of the dermal matrix (unchanged): face and chest dermis both keep their full collagen and elastic fibres, so both stay firm and elastic.",
+     "Mechanics of folding and gravity (unchanged): fully elastic skin springs back after folding and keeps no permanent creases or sagging folds.",
+     "Visible result: all visible skin on the face, neck and chest is smooth. The brown spots and uneven colour that go with degenerated skin are absent."
+    ],
+    "pivot_step": 2,
+    "changes": [
+     {
+      "fact": "q7",
+      "to": "both look alike",
+      "appearance": "The face skin and the bare chest skin are both taut and even, with no lines or folds.",
+      "like": ""
+     },
+     {
+      "fact": "q9",
+      "to": "smooth everywhere, with no visible lines",
+      "appearance": "All visible skin on the face, the neck and the bare chest is taut and even, with no lines, creases or folds. Skin pores are visible.",
+      "like": ""
+     },
+     {
+      "fact": "q5@D2",
+      "to": "smooth, with no visible lines",
+      "appearance": "The forehead and brow skin below the cap brim is taut and even, with no lines across it. Skin pores are visible.",
+      "like": ""
+     },
+     {
+      "fact": "q5@E2",
+      "to": "smooth, with no visible lines",
+      "appearance": "The forehead and temple skin below the cap is taut and even, with no lines. Skin pores are visible.",
+      "like": ""
+     },
+     {
+      "fact": "q5@D3",
+      "to": "smooth, with no visible lines",
+      "appearance": "The cheek, the skin around the eye and the skin beside the smiling mouth are taut and even. The cheek is rounded by the smile and has no creases at the eye corner or the cheek. Skin pores are visible.",
+      "like": ""
+     },
+     {
+      "fact": "q5@E3",
+      "to": "smooth, with no visible lines",
+      "appearance": "The cheek, the skin beside the eye and the skin beside the mouth and nose are taut and even, with no creases. Skin pores are visible.",
+      "like": ""
+     },
+     {
+      "fact": "q6@E5",
+      "to": "smooth, with no visible lines",
+      "appearance": "",
+      "like": ""
+     },
+     {
+      "fact": "q13",
+      "to": "no such marks",
+      "appearance": "The face, the neck and the chest skin each have an even tone, with no brown spots or blotches.",
+      "like": ""
+     }
+    ],
+    "derivable": true,
+    "reason": "With degenerative change switched off at every level of DNA damage and the dermal and mechanical steps unchanged, all skin stays elastic and smooth, which gives one definite picture."
+   }
+  ]
+ },
+ "attributes": {
+  "law_form": "monotonic-increasing",
+  "x_type": "continuous",
+  "x_source": "upstream",
+  "chain_length": 2,
+  "modification_subtype": [
+   "flatten",
+   "reverse",
+   "switch-off"
+  ],
+  "gold_world_count": 3,
+  "edit_region_count": 2,
+  "scene_type": ""
+ },
+ "validation": {
+  "check_errors": {
+   "phenomenon": [],
+   "design": [],
+   "change_lists": []
+  },
+  "calls": {
+   "expect": {
+    "models": [
+     "claude-opus-5-5"
+    ],
+    "efforts": [
+     "medium"
+    ],
+    "prompt_version": "v3.3 (2026-10-02; criterion 1 as screening now states it: one exposure, no long exposures or composites; confusables are things that are not the phenomenon, since a poor view of the phenomenon is judged by criterion 2)",
+    "calls": 1,
+    "tokens": {
+     "input": 2,
+     "cache_write_5m": 12814,
+     "cache_write_1h": 0,
+     "cache_read": 2407,
+     "output": 2385,
+     "thinking": 706
+    },
+    "cost_usd": 0.1123
+   },
+   "explain": {
+    "models": [
+     "claude-opus-5-5"
+    ],
+    "efforts": [
+     "medium"
+    ],
+    "prompt_version": "v1.0 (2026-10-04; first version)",
+    "calls": 1,
+    "tokens": {
+     "input": 2,
+     "cache_write_5m": 1929,
+     "cache_write_1h": 0,
+     "cache_read": 0,
+     "output": 497,
+     "thinking": 174
+    },
+    "cost_usd": 0.0196
+   },
+   "phenomenon": {
+    "models": [
+     "claude-opus-5-5"
+    ],
+    "efforts": [
+     "high"
+    ],
+    "prompt_version": "v2.10 (2026-10-02; after a cold review of the final prompts: every gate the System did not yet state is stated — the x phrase keeps the words of the given x, the real entry's subtype is none, two entries may not allow the same answers, a look leaves some option out, a per-cell question names an earlier locate question, no question names the law; each subtype's form is given; what makes a form drawable is stated where values_needed relies on it; the switch-off example no longer gives the answer of a validation phenomenon; a binary x's question about a value the photograph lacks is left out however it is read; the law's name is checked in question text only, as code always did)",
+    "calls": 1,
+    "tokens": {
+     "input": 2,
+     "cache_write_5m": 12580,
+     "cache_write_1h": 0,
+     "cache_read": 9664,
+     "output": 15163,
+     "thinking": 8598
+    },
+    "cost_usd": 0.3681
+   },
+   "read:claude": {
+    "models": [
+     "claude-sonnet-5-5"
+    ],
+    "efforts": [
+     "medium"
+    ],
+    "prompt_version": "v2.1 (2026-10-05; two readers from two model families: an answer is",
+    "calls": 2,
+    "tokens": {
+     "input": 4,
+     "cache_write_5m": 16449,
+     "cache_write_1h": 0,
+     "cache_read": 1896,
+     "output": 1248,
+     "thinking": 437
+    },
+    "cost_usd": 0.054
+   },
+   "read:gpt": {
+    "models": [
+     "gpt-6-luna"
+    ],
+    "efforts": [
+     "max"
+    ],
+    "prompt_version": "v2.1 (2026-10-05; two readers from two model families: an answer is",
+    "calls": 2,
+    "tokens": {
+     "input": 14679,
+     "cache_write_5m": 0,
+     "cache_write_1h": 0,
+     "cache_read": 9728,
+     "output": 12122,
+     "thinking": 11611,
+     "total": 36529
+    },
+    "cost_usd": 0.0
+   },
+   "reason": {
+    "models": [
+     "claude-opus-5-5"
+    ],
+    "efforts": [
+     "high"
+    ],
+    "prompt_version": "v6.7 (2026-10-06; header only: the call runs after the photo gate, on the picked photo only; the code checks before it run in the design pre-check, after the sketch)",
+    "calls": 2,
+    "tokens": {
+     "input": 4,
+     "cache_write_5m": 16706,
+     "cache_write_1h": 0,
+     "cache_read": 4616,
+     "output": 14089,
+     "thinking": 4064
+    },
+    "cost_usd": 0.3662
+   },
+   "screen": {
+    "models": [
+     "claude-sonnet-5-5"
+    ],
+    "efforts": [
+     "low"
+    ],
+    "prompt_version": "v2.11 (2026-10-09; for a context route the screener no longer judges whether the benchmark's question could state a value for a place without contradicting the picture, and the rule that places looking alike in a visible x hold one value goes with that judgement. On a card that needs two or more values it lists, in context_places, the places in the picture where the phenomenon is present and that are told apart along the route's axis (or are separate samples or sides), and code counts each place as a value, added to the values read from the picture (one of each makes two, since most photographs show few values of x directly), on whichever side of a threshold the values read leave empty, since the question states the values; a card that needs one value and has a context route is not asked about x at all, and code scores criterion 3 at 2. Values by a visible, upstream or source route are listed as before. That judgement depended on the model family: of 388 labelled photographs, those with a value listed by a context route were 94 to 111 in four Claude Sonnet passes, but 14 and 50 for GPT-6 Luna at medium and high effort, which so docked photographs and lost phenomena, and 157 of 321 for GPT-6.1-Sol (Claude 67 to 89 on the same photographs), which listed them even for parts of the scene outside the frame. Whether places can be told apart in the picture is a question about the picture alone)",
+    "calls": 65,
+    "tokens": {
+     "input": 130,
+     "cache_write_5m": 235238,
+     "cache_write_1h": 0,
+     "cache_read": 247325,
+     "output": 45816,
+     "thinking": 0
+    },
+    "cost_usd": 1.0962
+   },
+   "design": {
+    "models": [
+     "claude-opus-5-5"
+    ],
+    "efforts": [
+     "high"
+    ],
+    "prompt_version": "v3.8 (2026-10-06; a real form that is a single peak or valley is shown by an ordered pair of values of x that lie on one side of its turn: the sketch states that side in a context sentence and names the side and the sentence in x.peak_side, which code checks; three values are needed only when every counterfactual that may be drawn is a peak or valley. Header: code checks the sketch before the gate, and forward reasoning runs after the pick)",
+    "calls": 1,
+    "tokens": {
+     "input": 2,
+     "cache_write_5m": 12045,
+     "cache_write_1h": 0,
+     "cache_read": 5996,
+     "output": 6507,
+     "thinking": 4647
+    },
+    "cost_usd": 0.1916
+   },
+   "sources:claude": {
+    "models": [
+     "claude-sonnet-5-5"
+    ],
+    "efforts": [
+     "medium"
+    ],
+    "prompt_version": "v1.2 (2026-10-05; two readers: a label is used only when both give it)",
+    "calls": 1,
+    "tokens": {
+     "input": 2,
+     "cache_write_5m": 668,
+     "cache_write_1h": 0,
+     "cache_read": 1049,
+     "output": 66,
+     "thinking": 0
+    },
+    "cost_usd": 0.0025
+   },
+   "sources:gpt": {
+    "models": [
+     "gpt-6-luna"
+    ],
+    "efforts": [
+     "max"
+    ],
+    "prompt_version": "v1.2 (2026-10-05; two readers: a label is used only when both give it)",
+    "calls": 1,
+    "tokens": {
+     "input": 466,
+     "cache_write_5m": 0,
+     "cache_write_1h": 0,
+     "cache_read": 4864,
+     "output": 295,
+     "thinking": 266,
+     "total": 5625
+    },
+    "cost_usd": 0.0
+   },
+   "translate": {
+    "models": [
+     "gpt-6-luna"
+    ],
+    "efforts": [
+     "medium"
+    ],
+    "prompt_version": "v1.4 (2026-10-06; the payload also carries, for each photograph shown, every context sentence its sketch wrote, which the form lists under the photograph; the instructions to the model are unchanged)",
+    "calls": 1,
+    "tokens": {
+     "input": 6489,
+     "cache_write_5m": 0,
+     "cache_write_1h": 0,
+     "cache_read": 0,
+     "output": 1345,
+     "thinking": 0,
+     "total": 7834
+    },
+    "cost_usd": 0.0
+   }
+  },
+  "cost_usd": 2.2105
+ },
+ "card_version": "two-layer"
+}

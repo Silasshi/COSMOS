@@ -1,0 +1,19 @@
+Assume that the image faithfully shows a scene. The world it shows either follows all scientific laws as they operate in the real world or differs from the real world in exactly one scientific law, while all other laws operate as they do in the real world. The context specifies the conditions of the scene, and any conditions not specified should be assumed to be ordinary for such a scene in the real world.
+
+Context:
+- A beam of sunlight enters the prism from the left of the picture.
+- The room around the prism is dark, and the beam is its only light.
+- The card behind the prism is plain white.
+
+Question: Taking the image and the context above as true, does the scene shown in the image need a law to differ from its real-world form, and if so, which one? Under the conditions the context specifies, the scene is consistent with real-world laws only if those laws would be expected to produce it and not merely permit it.
+
+Options:
+A. How the reflectance of the glass depends on the angle of the light.
+B. How the absorbance of the glass depends on the path length of the light.
+C. How the refractive index of the glass depends on the wavelength of the light.
+D. No law needs to differ: the scene is consistent with every law in its real-world form.
+E. A law not listed here needs to differ.
+
+Respond in exactly this format, and nothing else:
+<response><answer>...</answer><explanation>...</explanation></response>
+Put only the letter of the chosen option inside <answer>, and three to five sentences explaining it inside <explanation>.

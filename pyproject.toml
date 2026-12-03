@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cosmos"
+version = "0.1.0"
+description = "Construction and evaluation code for COSMOS"
+license = "Apache-2.0"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "pyyaml>=6",
+    "httpx>=0.28",
+    "pillow>=12",
+    "anthropic>=1.15",
+    "datasets>=4",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=9"]
+
+[project.scripts]
+cosmos = "cosmos.cli:main"
+cosmos-deduce = "construction.b_deduction.cli:main"
+cosmos-generate = "construction.c_generation.cli:main"
+cosmos-questions = "construction.d_questions.cli:main"
+cosmos-review = "construction.human_review.cli:main"
+cosmos-eval = "evaluation.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["cosmos*", "construction*", "evaluation*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

@@ -1,0 +1,18 @@
+{
+ "payload": {
+  "versions": [
+   {
+    "id": "c1",
+    "en": "longer wavelength, water bends light less → white daylight in the raindrops: red longest wave, blue shortest → red along the outer edge of the bow, blue along the inner edge"
+   },
+   {
+    "id": "c2",
+    "en": "longer wavelength, water bends light more → white daylight in the raindrops: red longest wave, blue shortest → bow on the same path, colour order flipped: blue-violet along the outer upper-right edge, red-orange along the inner lower-left edge, separate bands still visible"
+   },
+   {
+    "id": "c3",
+    "en": "every wavelength, water bends light the same → white daylight in the raindrops: red longest wave, blue shortest → one white arc, no colour bands, along the green band's path from the top, curving through the middle, down to the treetops at lower left"
+   }
+  ]
+ }
+}

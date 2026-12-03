@@ -1,0 +1,144 @@
+{
+ "phen_id": "phen-03486",
+ "card_sha256": "68ab780b73c1a33e6096d867798f7de30fc525958c5ed1b4025603a41d3e757b",
+ "prompt_file": "prompts/construction/c_generation/prompt04-editing-instruction.md",
+ "prompt_version": "v3.2",
+ "prompt_file_sha256": "41b7d34c5743eba1786cdd996cee58b67beb22dd4f2e13af80a9d77871237714",
+ "writer": {
+  "model": "claude-opus-5-5",
+  "effort": "high"
+ },
+ "frame": [
+  "q1",
+  "q5",
+  "q6",
+  "q7"
+ ],
+ "check_errors": [],
+ "written": "20261107T022921Z",
+ "payload": {
+  "versions": [
+   {
+    "id": "c1",
+    "sentences": [
+     {
+      "fact": "q1",
+      "text": "A bright coloured arc enters at the top edge in the upper left of the picture and curves down through the centre to the treetops just right of centre, about halfway down the picture."
+     },
+     {
+      "fact": "q5",
+      "text": "A red-orange band runs along the outer, upper-right edge of the arc for its whole length."
+     },
+     {
+      "fact": "q6",
+      "text": "A blue-violet band runs along the inner, lower-left edge of the arc for its whole length."
+     },
+     {
+      "fact": "q7",
+      "text": "Across its width the arc shows a sequence of distinct colour bands, from red-orange on the upper-right edge to blue-violet on the lower-left edge."
+     }
+    ],
+    "review_line": "This version should look the same as the photograph; compare the order of colours across the arc, with red-orange on the outer upper-right edge and blue-violet on the inner lower-left edge."
+   },
+   {
+    "id": "c2",
+    "sentences": [
+     {
+      "fact": "q1",
+      "text": "The coloured bow enters through the top edge of the picture left of centre, sweeps down in a curve through the upper part of the left half and on through the middle, and comes down onto the treetops beside the antenna mast, its foot spanning the centre and the area just right of centre, slightly below halfway down the picture."
+     },
+     {
+      "fact": "q5",
+      "text": "A distinct blue-violet band forms the whole outer, upper-right edge of the bow as its outermost colour, bordering the rain cloud on that side along the bow's full length."
+     },
+     {
+      "fact": "q5",
+      "text": "This blue-violet band starts at the top edge of the picture left of centre, curves down through the centre about a third of the way down the picture and through the area right of centre just above halfway down, and ends where the bow meets the treetops just right of centre, slightly below halfway down."
+     },
+     {
+      "fact": "q6",
+      "text": "A distinct, well-saturated red-orange band forms the whole inner, lower-left edge of the bow as its innermost colour, and it runs the full length of the bow with the same breadth and strength as the blue-violet band."
+     },
+     {
+      "fact": "q6",
+      "text": "At its upper end this red-orange band starts right at the top edge of the picture, about a fifth of the way across from the left."
+     },
+     {
+      "fact": "q6",
+      "text": "From there the red-orange band curves down through the upper part of the left half of the picture and on into the centre, just above halfway down."
+     },
+     {
+      "fact": "q6",
+      "text": "At its lower end the red-orange band reaches the bow's foot on the treetops in the centre of the picture, slightly below halfway down, beside the antenna mast, as broad and as vivid there as at the top edge."
+     },
+     {
+      "fact": "q7",
+      "text": "Across its width the bow is a sequence of distinct colour bands lying side by side, in this order from its lower-left edge to its upper-right edge: red-orange, yellow, green and blue-violet, with every band running continuously along the full length of the bow from the top edge of the picture down to the treetops."
+     },
+     {
+      "fact": "q13",
+      "text": "Behind the bow, the falling rain from the blue-grey rain cloud shows as a smooth, even veil blended softly into the cloud."
+     },
+     {
+      "fact": "q12",
+      "text": "The clouds and the landscape are lit by plain white, neutral daylight of moderate brightness."
+     }
+    ],
+    "review_line": "The arc should have its colours in reverse order: blue-violet along the outer upper-right edge, green in the middle, and red-orange along the inner lower-left edge; red must not appear on the outer edge."
+   },
+   {
+    "id": "c3",
+    "sentences": [
+     {
+      "fact": "q1",
+      "text": "A single white arc band crosses the dark blue-grey rain cloud, entering at the top edge in the upper left of the picture, curving down through the centre, and ending among the bare treetops just right of the antenna mast, just right of centre about halfway down the picture."
+     },
+     {
+      "fact": "q5",
+      "text": "The outer, upper-right edge of the arc is plain neutral white, the same even white that fills the whole band."
+     },
+     {
+      "fact": "q6",
+      "text": "The inner, lower-left edge of the arc is plain neutral white, the same even white that fills the whole band."
+     },
+     {
+      "fact": "q7",
+      "text": "Across its width the arc is one even band of pure white light glowing against the dark blue-grey rain cloud."
+     }
+    ],
+    "review_line": "The arc should be a plain white band across its whole width in the same place, with no red, green, blue or violet fringes on either edge."
+   }
+  ],
+  "preserve": "The arc sits against a dark blue-grey rain cloud with falling rain, and the clouds and landscape are lit by plain white neutral daylight."
+ },
+ "variants": [
+  {
+   "candidate_id": "c1",
+   "is_real": true,
+   "subtype": "none",
+   "images": 1,
+   "review_line": "This version should look the same as the photograph; compare the order of colours across the arc, with red-orange on the outer upper-right edge and blue-violet on the inner lower-left edge.",
+   "sent": "Edit this photograph. Keep it a realistic photograph with the same light, camera angle and framing.\nReproduce this photograph exactly as it is, with every element in the same position and with the same shape, colour and lighting.",
+   "sent_sha256": "bbf64e2327f6e8da51b3c7e90084b3c82c9dfb4052945bea142558b037140a4e"
+  },
+  {
+   "candidate_id": "c2",
+   "is_real": false,
+   "subtype": "reverse",
+   "images": 1,
+   "review_line": "The arc should have its colours in reverse order: blue-violet along the outer upper-right edge, green in the middle, and red-orange along the inner lower-left edge; red must not appear on the outer edge.",
+   "sent": "Edit this photograph. Keep it a realistic photograph with the same light, camera angle and framing.\nTarget: The coloured bow enters through the top edge of the picture left of centre, sweeps down in a curve through the upper part of the left half and on through the middle, and comes down onto the treetops beside the antenna mast, its foot spanning the centre and the area just right of centre, slightly below halfway down the picture. A distinct blue-violet band forms the whole outer, upper-right edge of the bow as its outermost colour, bordering the rain cloud on that side along the bow's full length. This blue-violet band starts at the top edge of the picture left of centre, curves down through the centre about a third of the way down the picture and through the area right of centre just above halfway down, and ends where the bow meets the treetops just right of centre, slightly below halfway down. A distinct, well-saturated red-orange band forms the whole inner, lower-left edge of the bow as its innermost colour, and it runs the full length of the bow with the same breadth and strength as the blue-violet band. At its upper end this red-orange band starts right at the top edge of the picture, about a fifth of the way across from the left. From there the red-orange band curves down through the upper part of the left half of the picture and on into the centre, just above halfway down. At its lower end the red-orange band reaches the bow's foot on the treetops in the centre of the picture, slightly below halfway down, beside the antenna mast, as broad and as vivid there as at the top edge. Across its width the bow is a sequence of distinct colour bands lying side by side, in this order from its lower-left edge to its upper-right edge: red-orange, yellow, green and blue-violet, with every band running continuously along the full length of the bow from the top edge of the picture down to the treetops. Behind the bow, the falling rain from the blue-grey rain cloud shows as a smooth, even veil blended softly into the cloud. The clouds and the landscape are lit by plain white, neutral daylight of moderate brightness.\nPreserve: The arc sits against a dark blue-grey rain cloud with falling rain, and the clouds and landscape are lit by plain white neutral daylight.",
+   "sent_sha256": "0de1a64cda9165c633a3c877e91ca45beda8d2cc0c6680d793c59133b90ac6e4"
+  },
+  {
+   "candidate_id": "c3",
+   "is_real": false,
+   "subtype": "flatten",
+   "images": 1,
+   "review_line": "The arc should be a plain white band across its whole width in the same place, with no red, green, blue or violet fringes on either edge.",
+   "sent": "Edit this photograph. Keep it a realistic photograph with the same light, camera angle and framing.\nTarget: A single white arc band crosses the dark blue-grey rain cloud, entering at the top edge in the upper left of the picture, curving down through the centre, and ending among the bare treetops just right of the antenna mast, just right of centre about halfway down the picture. The outer, upper-right edge of the arc is plain neutral white, the same even white that fills the whole band. The inner, lower-left edge of the arc is plain neutral white, the same even white that fills the whole band. Across its width the arc is one even band of pure white light glowing against the dark blue-grey rain cloud.\nPreserve: The arc sits against a dark blue-grey rain cloud with falling rain, and the clouds and landscape are lit by plain white neutral daylight.",
+   "sent_sha256": "181129f160fa88ce7daa55a24cfd543113a133f319965508bcfd75db73538a87"
+  }
+ ],
+ "preserve": "The arc sits against a dark blue-grey rain cloud with falling rain, and the clouds and landscape are lit by plain white neutral daylight."
+}

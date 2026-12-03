@@ -1,0 +1,77 @@
+{
+ "phen_id": "phen-00099",
+ "form_id": "",
+ "language": "",
+ "reviewer": "",
+ "submitted": "2026-10-16T23:50:04Z",
+ "submissions": 0,
+ "snapshot": "gpt-image-2.5-sunburst-2026-09-08",
+ "variants": [
+  {
+   "candidate_id": "c1",
+   "is_real": true,
+   "verdict": "works",
+   "state": "live",
+   "image": {
+    "file": "02-editing/c1/1.png",
+    "sha256": "245aa3c9270c9f019af7f4274d3b1f72ec33124355945247e3ff579157f7f4e6",
+    "k": 1,
+    "generation_id": "req_8723ff5253b34a418e4e5586dfec24f1",
+    "served": "gpt-image-2.5-sunburst-2026-09-08"
+   }
+  },
+  {
+   "candidate_id": "c2",
+   "is_real": false,
+   "verdict": "works",
+   "state": "live",
+   "image": {
+    "file": "02-editing/c2/1.png",
+    "sha256": "540f12798a4bd07c5b91943e1b5760adf951c134e0561e9c8c8c87c9919e9863",
+    "k": 1,
+    "generation_id": "req_20aecc28a9f34132888529136042f2a3",
+    "served": "gpt-image-2.5-sunburst-2026-09-08"
+   }
+  },
+  {
+   "candidate_id": "c3",
+   "is_real": false,
+   "verdict": "works",
+   "state": "live",
+   "image": {
+    "file": "02-editing/c3/1.png",
+    "sha256": "2e63d29303f9278ac975ea1bdffb5b56aa283dc1fb9ca77c095ea8b20a648f93",
+    "k": 1,
+    "generation_id": "req_28759c9af6f74841ac9b7fe55295414c",
+    "served": "gpt-image-2.5-sunburst-2026-09-08"
+   },
+   "redrawn": {
+    "accepted_by": "the author, on the recommendations of a model review",
+    "at": "20261030T131853Z",
+    "why": "the images the model review accepted"
+   }
+  },
+  {
+   "candidate_id": "c4",
+   "is_real": false,
+   "verdict": "works",
+   "state": "live",
+   "image": {
+    "file": "02-editing/c4/1.png",
+    "sha256": "ec14ab6efe1663304f6ac09bb6df0a5fa4fc96cffb0c0a81742696cfab2bddfd",
+    "k": 1,
+    "generation_id": "req_83a659cb58d34c67bc90fa8f51489bf5",
+    "served": "gpt-image-2.5-sunburst-2026-09-08"
+   },
+   "redrawn": {
+    "accepted_by": "the author, on the recommendations of a model review",
+    "at": "20261030T131853Z",
+    "why": "the images the model review accepted"
+   }
+  }
+ ],
+ "comment": "",
+ "read": "20261016T235004Z",
+ "scene": "accepted",
+ "held": []
+}

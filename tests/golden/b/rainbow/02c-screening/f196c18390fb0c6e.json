@@ -1,0 +1,95 @@
+{
+ "candidate": {
+  "file_title": "Rainbow over Unterer Rheinweg, Basel, Switzerland julesvernex2-2.jpg",
+  "source": "local",
+  "origin": "local:rainbow-basel.licensing.json",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Rainbow_over_Unterer_Rheinweg,_Basel,_Switzerland_julesvernex2-2.jpg",
+  "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Rainbow_over_Unterer_Rheinweg%2C_Basel%2C_Switzerland_julesvernex2-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "thumb_url": "candidates/f196c18390fb0c6e.jpg",
+  "mime": "image/jpeg",
+  "width": 1920,
+  "height": 2880,
+  "sha1": "30a110d6236603cd92ce148b9cf3ad1bb51ae2f3",
+  "license": "CC-BY-SA",
+  "license_short": "CC-BY-SA-4.0",
+  "license_evidence_url": "https://commons.wikimedia.org/wiki/File:Rainbow_over_Unterer_Rheinweg,_Basel,_Switzerland_julesvernex2-2.jpg",
+  "author": "Jules Verne Times Two",
+  "title": "Rainbow over Unterer Rheinweg, Basel, Switzerland julesvernex2-2.jpg",
+  "description": "",
+  "credit": "licensing record rainbow-basel.licensing.json; verification: verified",
+  "original_image_id": "f196c18390fb0c6e3495156aa7792cda8890f7afbca25173883e18d8a7833baa",
+  "local_file": "f196c18390fb0c6e.jpg",
+  "dhash": 25797817138041079399938262122369440860964562762933752015880349350196934963398
+ },
+ "payload": {
+  "criteria": {
+   "is_phenomenon": {
+    "score": 2,
+    "evidence": "A single real photograph shows a rainbow arc descending diagonally from the top left through dark storm clouds to the buildings on the right. Its colours run from red to violet in sequence."
+   },
+   "feature_visible": {
+    "score": 2,
+    "evidence": "The band is bright, sharp and wide. Its stripes are clearly visible against the dark grey-blue sky over most of the frame, from the top left down to the rooftops."
+   },
+   "x_establishable": {
+    "score": 2,
+    "evidence": "Route r1 gives the wavelength by hue. Red/orange is on the outer (right) edge of the band and blue/violet on the inner (left) edge of the same arc."
+   }
+  },
+  "has_text": false,
+  "false_colour": false,
+  "false_colour_basis": "",
+  "content": "A bright rainbow arcs diagonally from the upper left down to the rooftops right of centre. It sits against dark storm clouds, above a riverside row of buildings and the water. Its outer, lower-right edge is red/orange, its middle is yellow and green, and its inner, upper-left edge is blue/violet.",
+  "x_values_seen": [
+   {
+    "value": "longer wavelength (red/orange)",
+    "where": "outer edge of the rainbow band, the right/lower side of the arc",
+    "route": "r1",
+    "how": "visible",
+    "side": "",
+    "basis": "red-orange hue of the band"
+   },
+   {
+    "value": "middle wavelength (green/yellow)",
+    "where": "middle of the band",
+    "route": "r1",
+    "how": "visible",
+    "side": "",
+    "basis": "green-yellow hue"
+   },
+   {
+    "value": "shorter wavelength (blue/violet)",
+    "where": "inner edge of the band, the left/upper side of the arc",
+    "route": "r1",
+    "how": "visible",
+    "side": "",
+    "basis": "blue-violet hue"
+   }
+  ],
+  "context_places": [],
+  "total": 5,
+  "reason": "A large, clear, real rainbow against dark clouds with no text, and the colour sequence is plain to read.",
+  "counterfactual_terrain": {
+   "holds": true,
+   "reason": "The rainbow is in open sky. Swapping the colour order only recolours the band, which is wide and sharp enough to carry it."
+  }
+ },
+ "check_errors": [],
+ "rejected": "",
+ "x_count": {
+  "by": "code",
+  "score": 2,
+  "values": 3,
+  "places": 0,
+  "required": 2,
+  "threshold": false,
+  "straddles": true,
+  "x_asked": true,
+  "routes": [
+   "r1"
+  ],
+  "routes_left_out": [],
+  "terrain_asked": true,
+  "total_from_model": 5
+ }
+}

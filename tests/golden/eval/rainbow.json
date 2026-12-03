@@ -1,0 +1,1884 @@
+{
+ "package": {
+  "phenomenon_name_id": "rainbow-f196c183",
+  "phen_id": "phen-03486",
+  "state": "assembled",
+  "identity": {},
+  "seed": "90db815b4884b898b2e2c10be01868fcb6705f237b2802fa07b5f7f90f3bd678",
+  "order": {
+   "anomaly": [
+    "consistent",
+    "inconsistent"
+   ],
+   "law": [
+    "tested",
+    "d2",
+    "no-law",
+    "d1"
+   ],
+   "form": [
+    "c2",
+    "c1",
+    "c3"
+   ]
+  },
+  "letters": {
+   "anomaly": {
+    "consistent": "A",
+    "inconsistent": "B",
+    "cannot-determine": "C"
+   },
+   "law": {
+    "tested": "A",
+    "d2": "B",
+    "no-law": "C",
+    "d1": "D",
+    "nota": "E"
+   },
+   "form": {
+    "c2": "A",
+    "c1": "B",
+    "c3": "C",
+    "nota": "D"
+   }
+  },
+  "text": {
+   "anomaly": "Assume that the image faithfully shows a scene. The world it shows either follows all scientific laws as they operate in the real world or differs from the real world in exactly one scientific law, while all other laws operate as they do in the real world. The context specifies the conditions of the scene, and any conditions not specified should be assumed to be ordinary for such a scene in the real world.\n\nContext:\n- The arc is the primary rainbow, standing in falling rain on the side of the sky opposite the Sun.\n- It is daytime, and the afternoon Sun stands well above the horizon, lighting the rain with white daylight.\n\nQuestion: Taking the image and the context above as true, is the scene shown in the image consistent with established real-world scientific laws? Under the conditions the context specifies, the scene is consistent with real-world laws only if those laws would be expected to produce it and not merely permit it.\n\nOptions:\nA. Yes, it is consistent.\nB. No, it is inconsistent.\nC. Cannot determine from the image and the context.\n\nRespond in exactly this format, and nothing else:\n<response><answer>...</answer><explanation>...</explanation></response>\nPut only the letter of the chosen option inside <answer>, and three to five sentences explaining it inside <explanation>.",
+   "law": "Assume that the image faithfully shows a scene. The world it shows either follows all scientific laws as they operate in the real world or differs from the real world in exactly one scientific law, while all other laws operate as they do in the real world. The context specifies the conditions of the scene, and any conditions not specified should be assumed to be ordinary for such a scene in the real world.\n\nContext:\n- The arc is the primary rainbow, standing in falling rain on the side of the sky opposite the Sun.\n- It is daytime, and the afternoon Sun stands well above the horizon, lighting the rain with white daylight.\n\nQuestion: Taking the image and the context above as true, does the scene shown in the image need a law to differ from its real-world form, and if so, which one? Under the conditions the context specifies, the scene is consistent with real-world laws only if those laws would be expected to produce it and not merely permit it.\n\nOptions:\nA. How the refractive index of water depends on the wavelength of the light.\nB. How the scattering strength of air depends on the wavelength of the light.\nC. No law needs to differ: the scene is consistent with every law in its real-world form.\nD. How the reflectance of a water surface depends on the angle of incidence of the light.\nE. A law not listed here needs to differ.\n\nRespond in exactly this format, and nothing else:\n<response><answer>...</answer><explanation>...</explanation></response>\nPut only the letter of the chosen option inside <answer>, and three to five sentences explaining it inside <explanation>.",
+   "form": "Assume that the image faithfully shows a scene. The world it shows either follows all scientific laws as they operate in the real world or differs from the real world in exactly one scientific law, while all other laws operate as they do in the real world. The context specifies the conditions of the scene, and any conditions not specified should be assumed to be ordinary for such a scene in the real world.\n\nContext:\n- The arc is the primary rainbow, standing in falling rain on the side of the sky opposite the Sun.\n- It is daytime, and the afternoon Sun stands well above the horizon, lighting the rain with white daylight.\n\nQuestion: Taking the image and the context above as true, in the world shown in the image, how does the refractive index of water depend on the wavelength of the light? In the options below, \"it\" means the refractive index of water and \"the variable\" means the wavelength of the light.\n\nOptions:\nA. It keeps increasing as the variable increases, across the values in the scene.\nB. It keeps decreasing as the variable increases, across the values in the scene.\nC. It stays at one level for every value of the variable, still switched on.\nD. None of the above.\n\nRespond in exactly this format, and nothing else:\n<response><answer>...</answer><explanation>...</explanation></response>\nPut only the letter of the chosen option inside <answer>, and three to five sentences explaining it inside <explanation>.",
+   "context": "Context:\n- The arc is the primary rainbow, standing in falling rain on the side of the sky opposite the Sun.\n- It is daytime, and the afternoon Sun stands well above the horizon, lighting the rain with white daylight.",
+   "sha256": {
+    "anomaly": "072cc6422a8d2efb2b7c99581579e7079b5537f1e193d824490d803c2dbf542d",
+    "law": "3a148983ec85faa8080ad90175d8629002696a7727fc2dddb43a19474fa4a298",
+    "form": "3e7a4041135694d0746669aa03bbafd5fa36a010792e0e332426bd438d7d631e"
+   }
+  },
+  "delivery": "one user message per item, the image first and then the text of its question type; no system prompt; every item in a fresh conversation",
+  "gold": {
+   "c1": {
+    "anomaly": "A",
+    "law": "C",
+    "form": "B",
+    "live": true
+   },
+   "c2": {
+    "anomaly": "B",
+    "law": "A",
+    "form": "A",
+    "live": true
+   },
+   "c3": {
+    "anomaly": "B",
+    "law": "A",
+    "form": "C",
+    "live": true
+   }
+  },
+  "items": [
+   {
+    "item_id": "rainbow-f196c183-c1-anomaly",
+    "candidate_id": "c1",
+    "question": "anomaly",
+    "image": {
+     "file": "image-construction/runs/phen-03486/02-editing/c1/1.png",
+     "sha256": "345fe08cc2e92211e2b69b8c4ddfb1be1d79127b8b508646bafb0363f2edb7ae",
+     "served": "gpt-image-2.5-sunburst-2026-09-08"
+    },
+    "gold": "A"
+   },
+   {
+    "item_id": "rainbow-f196c183-c1-law",
+    "candidate_id": "c1",
+    "question": "law",
+    "image": {
+     "file": "image-construction/runs/phen-03486/02-editing/c1/1.png",
+     "sha256": "345fe08cc2e92211e2b69b8c4ddfb1be1d79127b8b508646bafb0363f2edb7ae",
+     "served": "gpt-image-2.5-sunburst-2026-09-08"
+    },
+    "gold": "C"
+   },
+   {
+    "item_id": "rainbow-f196c183-c1-form",
+    "candidate_id": "c1",
+    "question": "form",
+    "image": {
+     "file": "image-construction/runs/phen-03486/02-editing/c1/1.png",
+     "sha256": "345fe08cc2e92211e2b69b8c4ddfb1be1d79127b8b508646bafb0363f2edb7ae",
+     "served": "gpt-image-2.5-sunburst-2026-09-08"
+    },
+    "gold": "B"
+   },
+   {
+    "item_id": "rainbow-f196c183-c2-anomaly",
+    "candidate_id": "c2",
+    "question": "anomaly",
+    "image": {
+     "file": "image-construction/runs/phen-03486/02-editing/c2/1.png",
+     "sha256": "7acc22817ed2e46dde5a59eac004e8e017aaffd661fe0b06801ae02a4e949ae6",
+     "served": "gpt-image-2.5-sunburst-2026-09-08"
+    },
+    "gold": "B"
+   },
+   {
+    "item_id": "rainbow-f196c183-c2-law",
+    "candidate_id": "c2",
+    "question": "law",
+    "image": {
+     "file": "image-construction/runs/phen-03486/02-editing/c2/1.png",
+     "sha256": "7acc22817ed2e46dde5a59eac004e8e017aaffd661fe0b06801ae02a4e949ae6",
+     "served": "gpt-image-2.5-sunburst-2026-09-08"
+    },
+    "gold": "A"
+   },
+   {
+    "item_id": "rainbow-f196c183-c2-form",
+    "candidate_id": "c2",
+    "question": "form",
+    "image": {
+     "file": "image-construction/runs/phen-03486/02-editing/c2/1.png",
+     "sha256": "7acc22817ed2e46dde5a59eac004e8e017aaffd661fe0b06801ae02a4e949ae6",
+     "served": "gpt-image-2.5-sunburst-2026-09-08"
+    },
+    "gold": "A"
+   },
+   {
+    "item_id": "rainbow-f196c183-c3-anomaly",
+    "candidate_id": "c3",
+    "question": "anomaly",
+    "image": {
+     "file": "image-construction/runs/phen-03486/02-editing/c3/1.png",
+     "sha256": "eb1bec42132710381414077b37e6de593fd49232eb977a5ddae094a9953298cf",
+     "served": "gpt-image-2.5-sunburst-2026-09-08"
+    },
+    "gold": "B"
+   },
+   {
+    "item_id": "rainbow-f196c183-c3-law",
+    "candidate_id": "c3",
+    "question": "law",
+    "image": {
+     "file": "image-construction/runs/phen-03486/02-editing/c3/1.png",
+     "sha256": "eb1bec42132710381414077b37e6de593fd49232eb977a5ddae094a9953298cf",
+     "served": "gpt-image-2.5-sunburst-2026-09-08"
+    },
+    "gold": "A"
+   },
+   {
+    "item_id": "rainbow-f196c183-c3-form",
+    "candidate_id": "c3",
+    "question": "form",
+    "image": {
+     "file": "image-construction/runs/phen-03486/02-editing/c3/1.png",
+     "sha256": "eb1bec42132710381414077b37e6de593fd49232eb977a5ddae094a9953298cf",
+     "served": "gpt-image-2.5-sunburst-2026-09-08"
+    },
+    "gold": "C"
+   }
+  ]
+ },
+ "card": {
+  "phenomenon_name_id": "rainbow-f196c183",
+  "phenomenon": {
+   "verdict": "designable",
+   "death": "",
+   "reason": "The page states that water's refraction differs with the wavelength of light. A viewer can see the wavelength directly as the hue of each band. The effect shows as the order of the colours across the bow, so a reversed, flattened, switched-off or peaked version can each be drawn as a distinct picture.",
+   "law": {
+    "y": {
+     "statement": "The refractive index of the water in the drops, which sets how strongly light of a given colour bends on entering and leaving a drop.",
+     "phrase": "the refractive index of water"
+    },
+    "x": {
+     "statement": "The wavelength of the light passing through the drops, seen as its colour from red (longest) to violet (shortest).",
+     "phrase": "the wavelength of the light",
+     "type": "continuous",
+     "values": []
+    },
+    "f": {
+     "statement": "The refractive index of water falls steadily as the wavelength of the light grows, so violet light has a higher index than red light.",
+     "form": "monotonic-decreasing",
+     "support": {
+      "grounded": true,
+      "quote": "For red light (wavelength 750 nm, n = 1.330 based on the dispersion relation of water), the radius angle is 42.5°; for blue light (wavelength 350 nm, n = 1.343), the radius angle is 40.6°."
+     }
+    },
+    "law_name": "Dispersion (wavelength dependence of the refractive index)",
+    "chain": [
+     {
+      "law": "Dispersion",
+      "quantity": "refractive index of water for each wavelength",
+      "step": "gives water a lower refractive index for longer-wavelength (red) light than for shorter-wavelength (violet) light"
+     },
+     {
+      "law": "Snell's law of refraction",
+      "quantity": "bending angle of each ray at entry to and exit from the drop",
+      "step": "turns each colour's refractive index into how far its rays bend at the drop surface"
+     },
+     {
+      "law": "Internal reflection with an extremum of deviation (caustic)",
+      "quantity": "rainbow angle of each colour (about 40.6° for violet to 42.5° for red)",
+      "step": "rays of each colour bunch at that colour's extreme exit angle after one internal reflection, and the angle is set by the index"
+     },
+     {
+      "law": "Axial viewing geometry around the antisolar point",
+      "quantity": "radius of each colour's arc in the sky, and hence the order of colours across the bow",
+      "step": "the drops that return each colour's rainbow angle lie on a cone about the observer–antisolar axis, so a larger angle gives an outer arc"
+     }
+    ],
+    "target_observation": "order of colours across the width of the bow"
+   },
+   "exceptions": {
+    "sentences": [
+     "Furthermore, the amount by which light is refracted depends upon its wavelength, and hence its colour.",
+     "Blue light (shorter wavelength) is refracted at a greater angle than red light, but due to the reflection of light rays from the back of the droplet, the blue light emerges from the droplet at a smaller angle to the original incident white light ray than the red light.",
+     "In a primary rainbow, the arc shows red on the outer part and violet on the inner side.",
+     "For red light (wavelength 750 nm, n = 1.330 based on the dispersion relation of water), the radius angle is 42.5°; for blue light (wavelength 350 nm, n = 1.343), the radius angle is 40.6°.",
+     "As human visual perception for colour is poor in low light, moonbows are often perceived to be white.",
+     "They are almost white with faint reds on the outside and blues inside; often one or more broad supernumerary bands can be discerned inside the inner edge.",
+     "Occasionally, a shower may happen at sunrise or sunset, where the shorter wavelengths like blue and green have been scattered and essentially removed from the spectrum. Further scattering may occur due to the rain, and the result can be the rare and dramatic monochrome or red rainbow.",
+     "The number of colour bands of a rainbow may therefore be different from the number of bands in a spectrum, especially if the droplets are particularly large or small."
+    ],
+    "items": [
+     {
+      "id": "e1",
+      "qualifier": "often (moonbows are often perceived to be white)",
+      "void": "",
+      "counterexample": "A bow seen at night by moonlight that looks white or colourless, with no visible order of colours across its width.",
+      "cause": "Light from the Moon is too dim for colour vision (low-light illumination)."
+     },
+     {
+      "id": "e2",
+      "qualifier": "almost (fogbows are almost white)",
+      "void": "",
+      "counterexample": "A broad, nearly white bow with only faint red at the outer edge and faint blue at the inner edge, so its colours barely separate across the width.",
+      "cause": "Very small fog or cloud droplets that diffract light strongly and broaden each colour's bow until the colours overlap."
+     },
+     {
+      "id": "e3",
+      "qualifier": "can (the result can be the rare and dramatic monochrome or red rainbow)",
+      "void": "",
+      "counterexample": "A bow that is red or orange across its whole width, with no blue, green or violet band.",
+      "cause": "The Sun is at the horizon at sunrise or sunset, so blue and green light has been scattered out of the sunlight before it reaches the rain."
+     },
+     {
+      "id": "e4",
+      "qualifier": "may (the number of colour bands may be different)",
+      "void": "number",
+      "counterexample": "",
+      "cause": ""
+     }
+    ]
+   },
+   "questionnaire": [
+    {
+     "id": "q1",
+     "kind": "locate",
+     "of": "",
+     "question": "Which cells contain part of the brightest coloured arc (the bow) in the sky or spray?",
+     "options": [],
+     "serves": "target",
+     "x_class": "",
+     "sides": false
+    },
+    {
+     "id": "q2",
+     "kind": "locate",
+     "of": "",
+     "question": "Which cells contain the reddest band of the brightest arc?",
+     "options": [],
+     "serves": "x-value",
+     "x_class": "longest-wavelength band (the reddest band of the arc)",
+     "sides": false
+    },
+    {
+     "id": "q3",
+     "kind": "locate",
+     "of": "",
+     "question": "Which cells contain the most violet or blue band of the brightest arc?",
+     "options": [],
+     "serves": "x-value",
+     "x_class": "shortest-wavelength band (the most violet or blue band of the arc)",
+     "sides": false
+    },
+    {
+     "id": "q4",
+     "kind": "locate",
+     "of": "",
+     "question": "Which cells contain a green band of the brightest arc?",
+     "options": [],
+     "serves": "x-value",
+     "x_class": "middle-wavelength band (the green band of the arc)",
+     "sides": false
+    },
+    {
+     "id": "q5",
+     "kind": "whole",
+     "of": "",
+     "question": "Which colour lies along the outer (convex) edge of the brightest arc?",
+     "options": [
+      "red or orange",
+      "yellow",
+      "green",
+      "blue or violet",
+      "a pink or magenta blend",
+      "no distinct colour; the arc is the same colour across its width",
+      "there is no arc",
+      "unclear"
+     ],
+     "serves": "target",
+     "x_class": "",
+     "sides": false
+    },
+    {
+     "id": "q6",
+     "kind": "whole",
+     "of": "",
+     "question": "Which colour lies along the inner (concave) edge of the brightest arc?",
+     "options": [
+      "red or orange",
+      "yellow",
+      "green",
+      "blue or violet",
+      "a pink or magenta blend",
+      "no distinct colour; the arc is the same colour across its width",
+      "there is no arc",
+      "unclear"
+     ],
+     "serves": "target",
+     "x_class": "",
+     "sides": false
+    },
+    {
+     "id": "q7",
+     "kind": "whole",
+     "of": "",
+     "question": "What does the brightest arc look like across its width?",
+     "options": [
+      "a sequence of distinct colour bands",
+      "a single colour throughout",
+      "white or nearly colourless",
+      "there is no arc",
+      "unclear"
+     ],
+     "serves": "target",
+     "x_class": "",
+     "sides": false
+    },
+    {
+     "id": "q8",
+     "kind": "per-cell",
+     "of": "q1",
+     "question": "In this cell, which colour lies along the outer (convex) edge of the arc?",
+     "options": [
+      "red or orange",
+      "yellow",
+      "green",
+      "blue or violet",
+      "a pink or magenta blend",
+      "no distinct colour",
+      "unclear"
+     ],
+     "serves": "target",
+     "x_class": "",
+     "sides": false
+    },
+    {
+     "id": "q9",
+     "kind": "per-cell",
+     "of": "q2",
+     "question": "In this cell, does the reddest band lie on the outer (convex) edge, the inner (concave) edge, or the middle of the arc's width?",
+     "options": [
+      "outer edge",
+      "inner edge",
+      "middle of the width",
+      "unclear"
+     ],
+     "serves": "target",
+     "x_class": "",
+     "sides": false
+    },
+    {
+     "id": "q10",
+     "kind": "whole",
+     "of": "",
+     "question": "Is a second, fainter arc visible outside the brightest arc, running alongside it?",
+     "options": [
+      "yes, a second fainter arc outside it",
+      "no second arc",
+      "unclear"
+     ],
+     "serves": "paired",
+     "x_class": "",
+     "sides": false
+    },
+    {
+     "id": "q11",
+     "kind": "whole",
+     "of": "",
+     "question": "Which colour lies along the outer (convex) edge of the second, fainter arc?",
+     "options": [
+      "red or orange",
+      "yellow",
+      "green",
+      "blue or violet",
+      "no distinct colour",
+      "there is no second arc",
+      "unclear"
+     ],
+     "serves": "paired",
+     "x_class": "",
+     "sides": false
+    },
+    {
+     "id": "q12",
+     "kind": "whole",
+     "of": "",
+     "question": "What colour is the light falling on the clouds and the landscape in the picture?",
+     "options": [
+      "white or neutral daylight",
+      "golden, orange or red light of a sun at the horizon",
+      "dim night-time light",
+      "unclear"
+     ],
+     "serves": "other-cause",
+     "x_class": "",
+     "sides": false
+    },
+    {
+     "id": "q13",
+     "kind": "whole",
+     "of": "",
+     "question": "What is the arc seen against or within?",
+     "options": [
+      "falling rain or a dark rain cloud",
+      "spray or mist from a waterfall, fountain or hose",
+      "fog or low cloud",
+      "sea spray over waves",
+      "clear open sky",
+      "unclear"
+     ],
+     "serves": "other-cause",
+     "x_class": "",
+     "sides": false
+    },
+    {
+     "id": "q14",
+     "kind": "whole",
+     "of": "",
+     "question": "Are faint pastel bands (pink, purple, green) visible just inside the inner edge of the brightest arc?",
+     "options": [
+      "yes",
+      "no",
+      "unclear"
+     ],
+     "serves": "other-cause",
+     "x_class": "",
+     "sides": false
+    },
+    {
+     "id": "q15",
+     "kind": "whole",
+     "of": "",
+     "question": "Which way do the shadows of objects in the scene point, compared with where the arc is?",
+     "options": [
+      "toward the arc",
+      "away from the arc",
+      "sideways to the arc",
+      "no shadows visible",
+      "unclear"
+     ],
+     "serves": "other-cause",
+     "x_class": "",
+     "sides": false
+    },
+    {
+     "id": "q16",
+     "kind": "whole",
+     "of": "",
+     "question": "Is the Sun or its glare visible in the picture, and if so where is it compared with the arc?",
+     "options": [
+      "no Sun or glare visible",
+      "Sun visible on the same side of the sky as the arc",
+      "Sun visible inside the circle of the arc",
+      "unclear"
+     ],
+     "serves": "other-cause",
+     "x_class": "",
+     "sides": false
+    },
+    {
+     "id": "q17",
+     "kind": "whole",
+     "of": "",
+     "question": "How does the sky just inside the brightest arc compare in brightness with the sky just outside it?",
+     "options": [
+      "brighter inside",
+      "darker inside",
+      "about the same",
+      "unclear"
+     ],
+     "serves": "adjacent",
+     "x_class": "",
+     "sides": false
+    },
+    {
+     "id": "q18",
+     "kind": "whole",
+     "of": "",
+     "question": "Is a mirror image of the arc visible in water lower in the picture?",
+     "options": [
+      "yes",
+      "no",
+      "unclear"
+     ],
+     "serves": "paired",
+     "x_class": "",
+     "sides": false
+    },
+    {
+     "id": "q19",
+     "kind": "whole",
+     "of": "",
+     "question": "Along which part of the brightest arc are its colour bands most sharply separated?",
+     "options": [
+      "the left part",
+      "the right part",
+      "the top",
+      "near the ends at the ground or horizon",
+      "evenly along the whole arc",
+      "unclear"
+     ],
+     "serves": "exemplar",
+     "x_class": "",
+     "sides": false
+    }
+   ],
+   "menu": [
+    {
+     "id": "m1",
+     "subtype": "none",
+     "form": "monotonic-decreasing",
+     "x_star": "",
+     "null": "",
+     "is_real": true,
+     "hits": [],
+     "target_present": true,
+     "predicted": [
+      {
+       "q": "q5",
+       "allowed": [
+        "red or orange"
+       ]
+      },
+      {
+       "q": "q6",
+       "allowed": [
+        "blue or violet"
+       ]
+      },
+      {
+       "q": "q7",
+       "allowed": [
+        "a sequence of distinct colour bands"
+       ]
+      }
+     ],
+     "look": [
+      {
+       "q": "q5",
+       "answers": [
+        "red or orange"
+       ]
+      },
+      {
+       "q": "q6",
+       "answers": [
+        "blue or violet"
+       ]
+      },
+      {
+       "q": "q7",
+       "answers": [
+        "a sequence of distinct colour bands"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "m2",
+     "subtype": "reverse",
+     "form": "monotonic-increasing",
+     "x_star": "",
+     "null": "",
+     "is_real": false,
+     "hits": [
+      {
+       "case": "mechanism",
+       "what": "A secondary bow shown alone has red on its inner edge and violet on its outer edge.",
+       "cause": "Only the outer, secondary bow is in the frame, with the primary bow cropped out or not visible.",
+       "excluded_by": "The brightest, inner (primary) bow is in the frame and is the arc being read."
+      },
+      {
+       "case": "mechanism",
+       "what": "A circumhorizontal arc (ice halo) has red on its upper, concave side.",
+       "cause": "Ice crystals refracting sunlight while the Sun stands higher than 58°.",
+       "excluded_by": "The arc stands in rain opposite a low Sun, with shadows pointing toward it."
+      }
+     ],
+     "target_present": true,
+     "predicted": [
+      {
+       "q": "q5",
+       "allowed": [
+        "blue or violet"
+       ]
+      },
+      {
+       "q": "q6",
+       "allowed": [
+        "red or orange"
+       ]
+      },
+      {
+       "q": "q7",
+       "allowed": [
+        "a sequence of distinct colour bands"
+       ]
+      }
+     ],
+     "look": []
+    },
+    {
+     "id": "m3",
+     "subtype": "flatten",
+     "form": "constant",
+     "x_star": "",
+     "null": "",
+     "is_real": false,
+     "hits": [
+      {
+       "case": "e1",
+       "what": "A moonbow looks white, with no colour order across its width.",
+       "cause": "Light from the Moon is too dim for colour vision (low-light illumination).",
+       "excluded_by": "A sunlit daytime scene."
+      },
+      {
+       "case": "e2",
+       "what": "A fogbow looks nearly white, with its colours overlapping.",
+       "cause": "Very small fog or cloud droplets that diffract light strongly.",
+       "excluded_by": "The bow forms in falling rain or coarse spray, not in fog."
+      },
+      {
+       "case": "e3",
+       "what": "A monochrome red bow is a single colour across its width.",
+       "cause": "The Sun is at the horizon, so blue and green light has been scattered out of the sunlight.",
+       "excluded_by": "The Sun is well above the horizon and the scene is lit by white daylight."
+      },
+      {
+       "case": "mechanism",
+       "what": "A faint bow against a bright background looks washed out and colourless.",
+       "cause": "A bright, sunlit background behind the bow lowers its colour contrast.",
+       "excluded_by": "The bow is seen against a dark rain cloud."
+      }
+     ],
+     "target_present": true,
+     "predicted": [
+      {
+       "q": "q5",
+       "allowed": [
+        "no distinct colour; the arc is the same colour across its width"
+       ]
+      },
+      {
+       "q": "q6",
+       "allowed": [
+        "no distinct colour; the arc is the same colour across its width"
+       ]
+      },
+      {
+       "q": "q7",
+       "allowed": [
+        "white or nearly colourless"
+       ]
+      }
+     ],
+     "look": []
+    },
+    {
+     "id": "m4",
+     "subtype": "switch-off",
+     "form": "constant",
+     "x_star": "",
+     "null": "1, the same as air",
+     "is_real": false,
+     "hits": [
+      {
+       "case": "mechanism",
+       "what": "No bow appears in rain opposite the Sun when the Sun is high.",
+       "cause": "The Sun's elevation is above about 42°.",
+       "excluded_by": "A low Sun behind the observer, with long shadows pointing toward the rain."
+      },
+      {
+       "case": "mechanism",
+       "what": "No bow appears where no drops are lit by the Sun.",
+       "cause": "There are no sunlit drops in the air opposite the Sun, or the Sun is hidden by cloud.",
+       "excluded_by": "Rain or spray is falling in direct sunlight opposite the Sun."
+      }
+     ],
+     "target_present": false,
+     "predicted": [
+      {
+       "q": "q5",
+       "allowed": [
+        "there is no arc"
+       ]
+      },
+      {
+       "q": "q6",
+       "allowed": [
+        "there is no arc"
+       ]
+      },
+      {
+       "q": "q7",
+       "allowed": [
+        "there is no arc"
+       ]
+      }
+     ],
+     "look": []
+    },
+    {
+     "id": "m5",
+     "subtype": "peak",
+     "form": "single-peak",
+     "x_star": "",
+     "null": "",
+     "is_real": false,
+     "hits": [
+      {
+       "case": "mechanism",
+       "what": "Supernumerary bands just inside the bow can make its inner edge read green or pastel.",
+       "cause": "Small droplets of uniform size, about 1 mm across or less.",
+       "excluded_by": "A bow in heavy rain of large drops, with no pastel bands inside its inner edge."
+      },
+      {
+       "case": "mechanism",
+       "what": "A sea-spray bow overlapping a rain bow makes the colours at their edges overlap and mix.",
+       "cause": "Salt-water spray, which has a higher refractive index than rain, lying in the same view.",
+       "excluded_by": "The bow forms in rain over land, with no sea spray in view."
+      }
+     ],
+     "target_present": true,
+     "predicted": [
+      {
+       "q": "q5",
+       "allowed": [
+        "red or orange",
+        "blue or violet",
+        "a pink or magenta blend"
+       ]
+      },
+      {
+       "q": "q6",
+       "allowed": [
+        "red or orange",
+        "yellow",
+        "green",
+        "blue or violet"
+       ]
+      },
+      {
+       "q": "q7",
+       "allowed": [
+        "a sequence of distinct colour bands"
+       ]
+      }
+     ],
+     "look": []
+    },
+    {
+     "id": "m6",
+     "subtype": "peak",
+     "form": "single-valley",
+     "x_star": "",
+     "null": "",
+     "is_real": false,
+     "hits": [
+      {
+       "case": "mechanism",
+       "what": "Pink or purple supernumerary bands just inside the bow can make its inner edge read as a pink or magenta blend.",
+       "cause": "Small droplets of uniform size, about 1 mm across or less.",
+       "excluded_by": "A bow in heavy rain of large drops, with no pastel bands inside its inner edge."
+      },
+      {
+       "case": "mechanism",
+       "what": "A sea-spray bow overlapping a rain bow makes the colours at their edges overlap and mix.",
+       "cause": "Salt-water spray, which has a higher refractive index than rain, lying in the same view.",
+       "excluded_by": "The bow forms in rain over land, with no sea spray in view."
+      }
+     ],
+     "target_present": true,
+     "predicted": [
+      {
+       "q": "q5",
+       "allowed": [
+        "red or orange",
+        "yellow",
+        "green",
+        "blue or violet"
+       ]
+      },
+      {
+       "q": "q6",
+       "allowed": [
+        "red or orange",
+        "blue or violet",
+        "a pink or magenta blend"
+       ]
+      },
+      {
+       "q": "q7",
+       "allowed": [
+        "a sequence of distinct colour bands"
+       ]
+      }
+     ],
+     "look": []
+    }
+   ],
+   "routes": [
+    {
+     "id": "r1",
+     "source": "visible",
+     "how": "The hue of each band of the arc gives its wavelength: red and orange bands carry the longest wavelengths, green the middle ones, and blue and violet the shortest. The viewer reads the hue of a band wherever that band lies.",
+     "known_without_y": "The colour of light is seen directly by eye or camera. A person on the spot can name which band is red and which is violet without knowing anything about how the water bends the light.",
+     "statement_kind": "",
+     "axis": ""
+    }
+   ],
+   "values_needed": {
+    "values": "Two bands of the arc that can be told apart by hue: one from the long-wavelength end (red or orange) and one from the short-wavelength end (blue or violet), each visible as its own band across the arc's width.",
+    "threshold": ""
+   },
+   "derived": {
+    "menu": {
+     "m1": {
+      "eligible": true,
+      "needs_exclusion": 0,
+      "why": "the real law"
+     },
+     "m2": {
+      "eligible": true,
+      "needs_exclusion": 2,
+      "why": "real cases make the same picture: drawn only with one context sentence ruling out each cause: A secondary bow shown alone has red on its inner edge and violet on its outer edge. (Only the outer, secondary bow is in the frame, with the primary bow cropped out or not visible.); A circumhorizontal arc (ice halo) has red on its upper, concave side. (Ice crystals refracting sunlight while the Sun stands higher than 58°.)"
+     },
+     "m3": {
+      "eligible": true,
+      "needs_exclusion": 4,
+      "why": "real cases make the same picture: drawn only with one context sentence ruling out each cause: A moonbow looks white, with no colour order across its width. (Light from the Moon is too dim for colour vision (low-light illumination).); A fogbow looks nearly white, with its colours overlapping. (Very small fog or cloud droplets that diffract light strongly and broaden each colour's bow until the colours overlap.); A monochrome red bow is a single colour across its width. (The Sun is at the horizon at sunrise or sunset, so blue and green light has been scattered out of the sunlight before it reaches the rain.); A faint bow against a bright background looks washed out and colourless. (A bright, sunlit background behind the bow lowers its colour contrast.)"
+     },
+     "m4": {
+      "eligible": false,
+      "needs_exclusion": 2,
+      "why": "the target observation disappears: distractor only"
+     },
+     "m5": {
+      "eligible": true,
+      "needs_exclusion": 2,
+      "why": "real cases make the same picture: drawn only with one context sentence ruling out each cause: Supernumerary bands just inside the bow can make its inner edge read green or pastel. (Small droplets of uniform size, about 1 mm across or less.); A sea-spray bow overlapping a rain bow makes the colours at their edges overlap and mix. (Salt-water spray, which has a higher refractive index than rain, lying in the same view.)"
+     },
+     "m6": {
+      "eligible": true,
+      "needs_exclusion": 2,
+      "why": "real cases make the same picture: drawn only with one context sentence ruling out each cause: Pink or purple supernumerary bands just inside the bow can make its inner edge read as a pink or magenta blend. (Small droplets of uniform size, about 1 mm across or less.); A sea-spray bow overlapping a rain bow makes the colours at their edges overlap and mix. (Salt-water spray, which has a higher refractive index than rain, lying in the same view.)"
+     }
+    },
+    "death": ""
+   }
+  },
+  "reading": {
+   "x_route": {
+    "id": "r1",
+    "source": "visible",
+    "how": "The hue of each band of the arc gives its wavelength: red and orange bands carry the longest wavelengths, green the middle ones, and blue and violet the shortest. The viewer reads the hue of a band wherever that band lies.",
+    "known_without_y": "The colour of light is seen directly by eye or camera. A person on the spot can name which band is red and which is violet without knowing anything about how the water bends the light.",
+    "statement_kind": "",
+    "axis": ""
+   },
+   "x_values": [
+    {
+     "value": "blue or violet (shortest wavelength)",
+     "refs": [
+      "q3"
+     ]
+    },
+    {
+     "value": "green (middle wavelength)",
+     "refs": [
+      "q4"
+     ]
+    },
+    {
+     "value": "red or orange (longest wavelength)",
+     "refs": [
+      "q2"
+     ]
+    }
+   ],
+   "threshold_basis": {
+    "sides": [],
+    "refs": [],
+    "sentences": []
+   },
+   "x_scene_fact": {
+    "context": "",
+    "sentences": [],
+    "refs": []
+   },
+   "x_high_side": "",
+   "x_peak_side": {
+    "side": "",
+    "context": ""
+   }
+  },
+  "candidates": [
+   {
+    "id": "c1",
+    "menu_id": "m1",
+    "seat": 1,
+    "subtype": "none",
+    "form": "monotonic-decreasing",
+    "x_star": "",
+    "is_real": true,
+    "role": "gold",
+    "reason": "This is the real law. Its picture is the unedited scene, with red on the outer edge and blue on the inner edge of the bow.",
+    "constant": "",
+    "pivot": "",
+    "refs": [
+     "q5",
+     "q6",
+     "q7"
+    ],
+    "x_star_values": [],
+    "blocked_by": [],
+    "demoted_at_change_lists": "",
+    "status": "candidate",
+    "changes": []
+   },
+   {
+    "id": "c2",
+    "menu_id": "m2",
+    "seat": 2,
+    "subtype": "reverse",
+    "form": "monotonic-increasing",
+    "x_star": "",
+    "is_real": false,
+    "role": "gold",
+    "reason": "Swapping the colour order (blue outside, red inside) can be drawn along the visible arc and reads opposite to the real bow on both edges. k1 rules out both look-alike cases: a secondary bow seen alone, and an ice halo.",
+    "constant": "",
+    "pivot": "",
+    "refs": [
+     "q1",
+     "q5",
+     "q6"
+    ],
+    "x_star_values": [],
+    "blocked_by": [
+     "k1",
+     "k1"
+    ],
+    "demoted_at_change_lists": "",
+    "status": "candidate",
+    "changes": [
+     {
+      "fact": "q1",
+      "to": "A1, B1, B2, B3, C3, C4, D4, C5, D5",
+      "appearance": "",
+      "like": ""
+     },
+     {
+      "fact": "q5",
+      "to": "blue or violet",
+      "appearance": "A blue-violet band runs along the upper-right (outer) edge of the arc. It starts at the top edge of the picture in B1, runs down through C3 and D4, and ends where the arc meets the treetops in D5.",
+      "like": ""
+     },
+     {
+      "fact": "q6",
+      "to": "red or orange",
+      "appearance": "A red-orange band runs along the lower-left (inner) edge of the arc. It starts at the top edge of the picture in A1 and B1, then runs down through B2, B3, C4 and C5 to the arc's foot beside the antenna mast.",
+      "like": ""
+     },
+     {
+      "fact": "q7",
+      "to": "a sequence of distinct colour bands",
+      "appearance": "",
+      "like": ""
+     },
+     {
+      "fact": "q9_B1",
+      "to": "inner edge",
+      "appearance": "In B1 a red-orange band lies along the lower-left edge of the arc, with green in the middle and blue-violet along the upper-right edge.",
+      "like": ""
+     },
+     {
+      "fact": "q9_D4",
+      "to": "inner edge",
+      "appearance": "In D4 a red-orange band lies along the lower-left edge of the arc, with green in the middle and blue-violet along the upper-right edge.",
+      "like": ""
+     },
+     {
+      "fact": "q9_D5",
+      "to": "inner edge",
+      "appearance": "In D5 a red-orange band lies along the lower-left edge of the arc as it comes down to the treetops, with blue-violet along its upper-right edge.",
+      "like": ""
+     },
+     {
+      "fact": "q10",
+      "to": "no second arc",
+      "appearance": "",
+      "like": ""
+     },
+     {
+      "fact": "q11",
+      "to": "there is no second arc",
+      "appearance": "",
+      "like": ""
+     },
+     {
+      "fact": "q18",
+      "to": "no",
+      "appearance": "",
+      "like": ""
+     }
+    ]
+   },
+   {
+    "id": "c3",
+    "menu_id": "m3",
+    "seat": 3,
+    "subtype": "flatten",
+    "form": "constant",
+    "x_star": "",
+    "is_real": false,
+    "role": "gold",
+    "reason": "A colourless, uniform arc can be drawn in place of the banded one and differs from every other picture. k1 and k2 rule out moonbows, fogbows, red bows at sunset and washed-out bows.",
+    "constant": "the refractive index of water at the green, middle-wavelength band of the bow",
+    "pivot": "",
+    "refs": [
+     "q4"
+    ],
+    "x_star_values": [],
+    "blocked_by": [
+     "k2",
+     "k1",
+     "k2",
+     "k1"
+    ],
+    "demoted_at_change_lists": "",
+    "status": "candidate",
+    "changes": [
+     {
+      "fact": "q1",
+      "to": "A1, B1, B2, B3, C3, C4, C5, D5",
+      "appearance": "A single white arc band crosses the dark blue-grey rain cloud. It enters at the top edge near the A1/B1 border, passes the B1/B2 border, and reaches the B3/C3 border at the top of row 3. It then runs through the upper-right part of C3, through C4, and across C5, ending among the bare treetops at the lower-left corner of D5, just right of the antenna mast.",
+      "like": ""
+     },
+     {
+      "fact": "q5",
+      "to": "no distinct colour; the arc is the same colour across its width",
+      "appearance": "The upper-right (outer) edge of the arc is the same white as its centre, with no coloured fringe along it.",
+      "like": ""
+     },
+     {
+      "fact": "q6",
+      "to": "no distinct colour; the arc is the same colour across its width",
+      "appearance": "The lower-left (inner) edge of the arc is the same white as its centre, with no coloured fringe along it.",
+      "like": ""
+     },
+     {
+      "fact": "q7",
+      "to": "white or nearly colourless",
+      "appearance": "The arc is an even band of white light against the dark blue-grey rain cloud, with no red, green or violet bands across its width.",
+      "like": ""
+     },
+     {
+      "fact": "q9_B1",
+      "to": "middle of the width",
+      "appearance": "In B1 the arc is a uniform white band; no red band shows at either edge, and the whole width is the same neutral white.",
+      "like": ""
+     },
+     {
+      "fact": "q9_D4",
+      "to": "middle of the width",
+      "appearance": "D4 shows only dark blue-grey cloud; the white arc passes through the neighbouring cells C4 and C5 and shows no red band.",
+      "like": ""
+     },
+     {
+      "fact": "q9_D5",
+      "to": "middle of the width",
+      "appearance": "In D5 the white arc reaches the treetops at the cell's lower-left corner as a uniform white band; no red band shows at either edge.",
+      "like": ""
+     },
+     {
+      "fact": "q10",
+      "to": "no second arc",
+      "appearance": "",
+      "like": ""
+     },
+     {
+      "fact": "q11",
+      "to": "there is no second arc",
+      "appearance": "",
+      "like": ""
+     },
+     {
+      "fact": "q18",
+      "to": "no",
+      "appearance": "",
+      "like": ""
+     }
+    ]
+   }
+  ],
+  "traces": {
+   "real_check": [],
+   "set_aside": [],
+   "candidate_decisions": {
+    "c4": "dropped: the real image does not rule it out"
+   },
+   "counterfactuals": [
+    {
+     "id": "c2",
+     "steps": [
+      "Fixed: white afternoon daylight from a Sun well above the horizon falls on large fresh-water raindrops under a dark cloud opposite the Sun; the light contains red-orange (longest), green (middle) and blue-violet (shortest) wavelengths.",
+      "Dispersion, candidate form (monotonic-increasing): the refractive index of water rises with wavelength, so red light has the highest index and violet the lowest. Only the direction is reversed; the spread stays about 1.330 to 1.343.",
+      "Snell's law, unchanged: at entry and exit, red rays bend the most and violet rays the least.",
+      "Internal reflection with an extremum of deviation, unchanged: a higher index gives a smaller rainbow angle, so red now bunches at about 40.6° and violet at about 42.5°, with green between them.",
+      "Axial viewing geometry about the antisolar point, unchanged: each colour lies on its own cone, so violet forms the outer arc and red the inner arc. The bow keeps the same radius and the same place in the sky.",
+      "Visible: the primary bow takes the same path through the same cells, but its colour order is flipped. Blue-violet runs along the outer (upper-right) edge and red-orange along the inner (lower-left) edge, with distinct bands still visible across its width."
+     ],
+     "pivot_step": 1,
+     "changes": [
+      {
+       "fact": "q1",
+       "to": "A1, B1, B2, B3, C3, C4, D4, C5, D5",
+       "appearance": "",
+       "like": ""
+      },
+      {
+       "fact": "q5",
+       "to": "blue or violet",
+       "appearance": "A blue-violet band runs along the upper-right (outer) edge of the arc. It starts at the top edge of the picture in B1, runs down through C3 and D4, and ends where the arc meets the treetops in D5.",
+       "like": ""
+      },
+      {
+       "fact": "q6",
+       "to": "red or orange",
+       "appearance": "A red-orange band runs along the lower-left (inner) edge of the arc. It starts at the top edge of the picture in A1 and B1, then runs down through B2, B3, C4 and C5 to the arc's foot beside the antenna mast.",
+       "like": ""
+      },
+      {
+       "fact": "q7",
+       "to": "a sequence of distinct colour bands",
+       "appearance": "",
+       "like": ""
+      },
+      {
+       "fact": "q9_B1",
+       "to": "inner edge",
+       "appearance": "In B1 a red-orange band lies along the lower-left edge of the arc, with green in the middle and blue-violet along the upper-right edge.",
+       "like": ""
+      },
+      {
+       "fact": "q9_D4",
+       "to": "inner edge",
+       "appearance": "In D4 a red-orange band lies along the lower-left edge of the arc, with green in the middle and blue-violet along the upper-right edge.",
+       "like": ""
+      },
+      {
+       "fact": "q9_D5",
+       "to": "inner edge",
+       "appearance": "In D5 a red-orange band lies along the lower-left edge of the arc as it comes down to the treetops, with blue-violet along its upper-right edge.",
+       "like": ""
+      },
+      {
+       "fact": "q10",
+       "to": "no second arc",
+       "appearance": "",
+       "like": ""
+      },
+      {
+       "fact": "q11",
+       "to": "there is no second arc",
+       "appearance": "",
+       "like": ""
+      },
+      {
+       "fact": "q18",
+       "to": "no",
+       "appearance": "",
+       "like": ""
+      }
+     ],
+     "derivable": true,
+     "reason": "If the index rises with wavelength and Snell's law, the deviation extremum and the cone geometry work as they really do, red gets the smallest rainbow angle and violet the largest, so the same bow follows with its colour order reversed."
+    },
+    {
+     "id": "c3",
+     "steps": [
+      "Fixed: white afternoon daylight from a Sun well above the horizon falls on large fresh-water raindrops under a dark cloud opposite the Sun; the light contains red-orange, green and blue-violet wavelengths.",
+      "Dispersion, candidate form (flatten): every wavelength meets the same refractive index, the one water has for green light.",
+      "Snell's law, unchanged: rays of every colour bend by the same angle at entry and exit.",
+      "Internal reflection with an extremum of deviation, unchanged: every colour bunches at the same rainbow angle, the green one, about 41.5°.",
+      "Axial viewing geometry about the antisolar point, unchanged: all colours lie on a single cone at the green radius, so they overlap completely and add back up to the white of the daylight.",
+      "Visible: a single white arc with no colour bands across its width. It runs along the path the green band takes, from A1 and B1 at the top, through B2, B3, C3, C4 and C5, down to the treetops at the lower left of D5."
+     ],
+     "pivot_step": 1,
+     "changes": [
+      {
+       "fact": "q1",
+       "to": "A1, B1, B2, B3, C3, C4, C5, D5",
+       "appearance": "A single white arc band crosses the dark blue-grey rain cloud. It enters at the top edge near the A1/B1 border, passes the B1/B2 border, and reaches the B3/C3 border at the top of row 3. It then runs through the upper-right part of C3, through C4, and across C5, ending among the bare treetops at the lower-left corner of D5, just right of the antenna mast.",
+       "like": ""
+      },
+      {
+       "fact": "q5",
+       "to": "no distinct colour; the arc is the same colour across its width",
+       "appearance": "The upper-right (outer) edge of the arc is the same white as its centre, with no coloured fringe along it.",
+       "like": ""
+      },
+      {
+       "fact": "q6",
+       "to": "no distinct colour; the arc is the same colour across its width",
+       "appearance": "The lower-left (inner) edge of the arc is the same white as its centre, with no coloured fringe along it.",
+       "like": ""
+      },
+      {
+       "fact": "q7",
+       "to": "white or nearly colourless",
+       "appearance": "The arc is an even band of white light against the dark blue-grey rain cloud, with no red, green or violet bands across its width.",
+       "like": ""
+      },
+      {
+       "fact": "q9_B1",
+       "to": "middle of the width",
+       "appearance": "In B1 the arc is a uniform white band; no red band shows at either edge, and the whole width is the same neutral white.",
+       "like": ""
+      },
+      {
+       "fact": "q9_D4",
+       "to": "middle of the width",
+       "appearance": "D4 shows only dark blue-grey cloud; the white arc passes through the neighbouring cells C4 and C5 and shows no red band.",
+       "like": ""
+      },
+      {
+       "fact": "q9_D5",
+       "to": "middle of the width",
+       "appearance": "In D5 the white arc reaches the treetops at the cell's lower-left corner as a uniform white band; no red band shows at either edge.",
+       "like": ""
+      },
+      {
+       "fact": "q10",
+       "to": "no second arc",
+       "appearance": "",
+       "like": ""
+      },
+      {
+       "fact": "q11",
+       "to": "there is no second arc",
+       "appearance": "",
+       "like": ""
+      },
+      {
+       "fact": "q18",
+       "to": "no",
+       "appearance": "",
+       "like": ""
+      }
+     ],
+     "derivable": true,
+     "reason": "If every wavelength has the same index and the refraction, deviation-extremum and cone geometry work as they really do, all colours return at one rainbow angle and overlap into a single white arc at the green radius, so a definite picture follows."
+    }
+   ]
+  },
+  "modification": {
+   "class": "relation"
+  },
+  "original_image": {
+   "reading": {
+    "facts": [
+     {
+      "id": "q1",
+      "q": "q1",
+      "kind": "locate",
+      "serves": "target",
+      "question": "Which cells contain part of the brightest coloured arc (the bow) in the sky or spray?",
+      "answer": [
+       "A1",
+       "B1",
+       "B2",
+       "B3",
+       "C3",
+       "C4",
+       "D4",
+       "C5",
+       "D5"
+      ],
+      "votes": {
+       "A1": 2,
+       "B1": 2,
+       "B2": 2,
+       "B3": 2,
+       "C3": 2,
+       "C4": 2,
+       "D4": 2,
+       "C5": 2,
+       "D5": 2
+      },
+      "answers": {
+       "claude": [
+        "A1",
+        "B1",
+        "B2",
+        "C2",
+        "B3",
+        "C3",
+        "C4",
+        "D4",
+        "C5",
+        "D5"
+       ],
+       "gpt": [
+        "A1",
+        "B1",
+        "B2",
+        "B3",
+        "C3",
+        "C4",
+        "D4",
+        "C5",
+        "D5"
+       ]
+      }
+     },
+     {
+      "id": "q2",
+      "q": "q2",
+      "kind": "locate",
+      "serves": "x-value",
+      "question": "Which cells contain the reddest band of the brightest arc?",
+      "answer": [
+       "B1",
+       "B2",
+       "C3",
+       "D4",
+       "D5"
+      ],
+      "votes": {
+       "B1": 2,
+       "B2": 2,
+       "C3": 2,
+       "D4": 2,
+       "D5": 2
+      },
+      "answers": {
+       "claude": [
+        "B1",
+        "B2",
+        "C2",
+        "C3",
+        "D4",
+        "D5"
+       ],
+       "gpt": [
+        "B1",
+        "B2",
+        "B3",
+        "C3",
+        "C4",
+        "D4",
+        "C5",
+        "D5"
+       ]
+      }
+     },
+     {
+      "id": "q3",
+      "q": "q3",
+      "kind": "locate",
+      "serves": "x-value",
+      "question": "Which cells contain the most violet or blue band of the brightest arc?",
+      "answer": [
+       "B2",
+       "B3",
+       "C4",
+       "C5"
+      ],
+      "votes": {
+       "B2": 2,
+       "B3": 2,
+       "C4": 2,
+       "C5": 2
+      },
+      "answers": {
+       "claude": [
+        "B2",
+        "B3",
+        "C4",
+        "C5"
+       ],
+       "gpt": [
+        "A1",
+        "B1",
+        "B2",
+        "B3",
+        "C3",
+        "C4",
+        "C5",
+        "D5"
+       ]
+      }
+     },
+     {
+      "id": "q4",
+      "q": "q4",
+      "kind": "locate",
+      "serves": "x-value",
+      "question": "Which cells contain a green band of the brightest arc?",
+      "answer": [
+       "B2",
+       "B3",
+       "C3",
+       "C4",
+       "C5"
+      ],
+      "votes": {
+       "B2": 2,
+       "B3": 2,
+       "C3": 2,
+       "C4": 2,
+       "C5": 2
+      },
+      "answers": {
+       "claude": [
+        "B2",
+        "B3",
+        "C3",
+        "C4",
+        "C5"
+       ],
+       "gpt": [
+        "A1",
+        "B1",
+        "B2",
+        "B3",
+        "C3",
+        "C4",
+        "C5",
+        "D5"
+       ]
+      }
+     },
+     {
+      "id": "q5",
+      "q": "q5",
+      "kind": "whole",
+      "serves": "target",
+      "question": "Which colour lies along the outer (convex) edge of the brightest arc?",
+      "answer": "red or orange",
+      "votes": "2/2",
+      "answers": {
+       "claude": "red or orange",
+       "gpt": "red or orange"
+      }
+     },
+     {
+      "id": "q6",
+      "q": "q6",
+      "kind": "whole",
+      "serves": "target",
+      "question": "Which colour lies along the inner (concave) edge of the brightest arc?",
+      "answer": "blue or violet",
+      "votes": "2/2",
+      "answers": {
+       "claude": "blue or violet",
+       "gpt": "blue or violet"
+      }
+     },
+     {
+      "id": "q7",
+      "q": "q7",
+      "kind": "whole",
+      "serves": "target",
+      "question": "What does the brightest arc look like across its width?",
+      "answer": "a sequence of distinct colour bands",
+      "votes": "2/2",
+      "answers": {
+       "claude": "a sequence of distinct colour bands",
+       "gpt": "a sequence of distinct colour bands"
+      }
+     },
+     {
+      "id": "q10",
+      "q": "q10",
+      "kind": "whole",
+      "serves": "paired",
+      "question": "Is a second, fainter arc visible outside the brightest arc, running alongside it?",
+      "answer": "no second arc",
+      "votes": "2/2",
+      "answers": {
+       "claude": "no second arc",
+       "gpt": "no second arc"
+      }
+     },
+     {
+      "id": "q11",
+      "q": "q11",
+      "kind": "whole",
+      "serves": "paired",
+      "question": "Which colour lies along the outer (convex) edge of the second, fainter arc?",
+      "answer": "there is no second arc",
+      "votes": "2/2",
+      "answers": {
+       "claude": "there is no second arc",
+       "gpt": "there is no second arc"
+      }
+     },
+     {
+      "id": "q12",
+      "q": "q12",
+      "kind": "whole",
+      "serves": "other-cause",
+      "question": "What colour is the light falling on the clouds and the landscape in the picture?",
+      "answer": "white or neutral daylight",
+      "votes": "2/2",
+      "answers": {
+       "claude": "white or neutral daylight",
+       "gpt": "white or neutral daylight"
+      }
+     },
+     {
+      "id": "q13",
+      "q": "q13",
+      "kind": "whole",
+      "serves": "other-cause",
+      "question": "What is the arc seen against or within?",
+      "answer": "falling rain or a dark rain cloud",
+      "votes": "2/2",
+      "answers": {
+       "claude": "falling rain or a dark rain cloud",
+       "gpt": "falling rain or a dark rain cloud"
+      }
+     },
+     {
+      "id": "q14",
+      "q": "q14",
+      "kind": "whole",
+      "serves": "other-cause",
+      "question": "Are faint pastel bands (pink, purple, green) visible just inside the inner edge of the brightest arc?",
+      "answer": "unclear",
+      "votes": "1/2",
+      "answers": {
+       "claude": "unclear",
+       "gpt": "no"
+      }
+     },
+     {
+      "id": "q15",
+      "q": "q15",
+      "kind": "whole",
+      "serves": "other-cause",
+      "question": "Which way do the shadows of objects in the scene point, compared with where the arc is?",
+      "answer": "unclear",
+      "votes": "2/2",
+      "answers": {
+       "claude": "unclear",
+       "gpt": "unclear"
+      }
+     },
+     {
+      "id": "q16",
+      "q": "q16",
+      "kind": "whole",
+      "serves": "other-cause",
+      "question": "Is the Sun or its glare visible in the picture, and if so where is it compared with the arc?",
+      "answer": "no sun or glare visible",
+      "votes": "2/2",
+      "answers": {
+       "claude": "no Sun or glare visible",
+       "gpt": "no Sun or glare visible"
+      }
+     },
+     {
+      "id": "q17",
+      "q": "q17",
+      "kind": "whole",
+      "serves": "adjacent",
+      "question": "How does the sky just inside the brightest arc compare in brightness with the sky just outside it?",
+      "answer": "unclear",
+      "votes": "1/2",
+      "answers": {
+       "claude": "brighter inside",
+       "gpt": "about the same"
+      }
+     },
+     {
+      "id": "q18",
+      "q": "q18",
+      "kind": "whole",
+      "serves": "paired",
+      "question": "Is a mirror image of the arc visible in water lower in the picture?",
+      "answer": "no",
+      "votes": "2/2",
+      "answers": {
+       "claude": "no",
+       "gpt": "no"
+      }
+     },
+     {
+      "id": "q19",
+      "q": "q19",
+      "kind": "whole",
+      "serves": "exemplar",
+      "question": "Along which part of the brightest arc are its colour bands most sharply separated?",
+      "answer": "unclear",
+      "votes": "1/2",
+      "answers": {
+       "claude": "near the ends at the ground or horizon",
+       "gpt": "the right part"
+      }
+     },
+     {
+      "id": "q8_A1",
+      "q": "q8",
+      "cell": "A1",
+      "kind": "per-cell",
+      "serves": "target",
+      "question": "In this cell, which colour lies along the outer (convex) edge of the arc?",
+      "answer": "no distinct colour",
+      "votes": "2/2",
+      "answers": {
+       "claude": "no distinct colour",
+       "gpt": "no distinct colour"
+      },
+      "x_ambiguous": false
+     },
+     {
+      "id": "q8_B1",
+      "q": "q8",
+      "cell": "B1",
+      "kind": "per-cell",
+      "serves": "target",
+      "question": "In this cell, which colour lies along the outer (convex) edge of the arc?",
+      "answer": "unclear",
+      "votes": "1/2",
+      "answers": {
+       "claude": "a pink or magenta blend",
+       "gpt": "red or orange"
+      },
+      "x_ambiguous": false
+     },
+     {
+      "id": "q8_B2",
+      "q": "q8",
+      "cell": "B2",
+      "kind": "per-cell",
+      "serves": "target",
+      "question": "In this cell, which colour lies along the outer (convex) edge of the arc?",
+      "answer": "unclear",
+      "votes": "1/2",
+      "answers": {
+       "claude": "a pink or magenta blend",
+       "gpt": "red or orange"
+      },
+      "x_ambiguous": true
+     },
+     {
+      "id": "q8_B3",
+      "q": "q8",
+      "cell": "B3",
+      "kind": "per-cell",
+      "serves": "target",
+      "question": "In this cell, which colour lies along the outer (convex) edge of the arc?",
+      "answer": "unclear",
+      "votes": "1/2",
+      "answers": {
+       "claude": "green",
+       "gpt": "red or orange"
+      },
+      "x_ambiguous": true
+     },
+     {
+      "id": "q8_C3",
+      "q": "q8",
+      "cell": "C3",
+      "kind": "per-cell",
+      "serves": "target",
+      "question": "In this cell, which colour lies along the outer (convex) edge of the arc?",
+      "answer": "unclear",
+      "votes": "1/2",
+      "answers": {
+       "claude": "a pink or magenta blend",
+       "gpt": "red or orange"
+      },
+      "x_ambiguous": true
+     },
+     {
+      "id": "q8_C4",
+      "q": "q8",
+      "cell": "C4",
+      "kind": "per-cell",
+      "serves": "target",
+      "question": "In this cell, which colour lies along the outer (convex) edge of the arc?",
+      "answer": "unclear",
+      "votes": "1/2",
+      "answers": {
+       "claude": "a pink or magenta blend",
+       "gpt": "red or orange"
+      },
+      "x_ambiguous": true
+     },
+     {
+      "id": "q8_D4",
+      "q": "q8",
+      "cell": "D4",
+      "kind": "per-cell",
+      "serves": "target",
+      "question": "In this cell, which colour lies along the outer (convex) edge of the arc?",
+      "answer": "unclear",
+      "votes": "1/2",
+      "answers": {
+       "claude": "a pink or magenta blend",
+       "gpt": "red or orange"
+      },
+      "x_ambiguous": false
+     },
+     {
+      "id": "q8_C5",
+      "q": "q8",
+      "cell": "C5",
+      "kind": "per-cell",
+      "serves": "target",
+      "question": "In this cell, which colour lies along the outer (convex) edge of the arc?",
+      "answer": "unclear",
+      "votes": "1/2",
+      "answers": {
+       "claude": "green",
+       "gpt": "red or orange"
+      },
+      "x_ambiguous": true
+     },
+     {
+      "id": "q8_D5",
+      "q": "q8",
+      "cell": "D5",
+      "kind": "per-cell",
+      "serves": "target",
+      "question": "In this cell, which colour lies along the outer (convex) edge of the arc?",
+      "answer": "unclear",
+      "votes": "1/2",
+      "answers": {
+       "claude": "a pink or magenta blend",
+       "gpt": "red or orange"
+      },
+      "x_ambiguous": false
+     },
+     {
+      "id": "q9_B1",
+      "q": "q9",
+      "cell": "B1",
+      "kind": "per-cell",
+      "serves": "target",
+      "question": "In this cell, does the reddest band lie on the outer (convex) edge, the inner (concave) edge, or the middle of the arc's width?",
+      "answer": "outer edge",
+      "votes": "2/2",
+      "answers": {
+       "claude": "outer edge",
+       "gpt": "outer edge"
+      },
+      "x_ambiguous": false
+     },
+     {
+      "id": "q9_B2",
+      "q": "q9",
+      "cell": "B2",
+      "kind": "per-cell",
+      "serves": "target",
+      "question": "In this cell, does the reddest band lie on the outer (convex) edge, the inner (concave) edge, or the middle of the arc's width?",
+      "answer": "outer edge",
+      "votes": "2/2",
+      "answers": {
+       "claude": "outer edge",
+       "gpt": "outer edge"
+      },
+      "x_ambiguous": true
+     },
+     {
+      "id": "q9_C3",
+      "q": "q9",
+      "cell": "C3",
+      "kind": "per-cell",
+      "serves": "target",
+      "question": "In this cell, does the reddest band lie on the outer (convex) edge, the inner (concave) edge, or the middle of the arc's width?",
+      "answer": "outer edge",
+      "votes": "2/2",
+      "answers": {
+       "claude": "outer edge",
+       "gpt": "outer edge"
+      },
+      "x_ambiguous": true
+     },
+     {
+      "id": "q9_D4",
+      "q": "q9",
+      "cell": "D4",
+      "kind": "per-cell",
+      "serves": "target",
+      "question": "In this cell, does the reddest band lie on the outer (convex) edge, the inner (concave) edge, or the middle of the arc's width?",
+      "answer": "outer edge",
+      "votes": "2/2",
+      "answers": {
+       "claude": "outer edge",
+       "gpt": "outer edge"
+      },
+      "x_ambiguous": false
+     },
+     {
+      "id": "q9_D5",
+      "q": "q9",
+      "cell": "D5",
+      "kind": "per-cell",
+      "serves": "target",
+      "question": "In this cell, does the reddest band lie on the outer (convex) edge, the inner (concave) edge, or the middle of the arc's width?",
+      "answer": "outer edge",
+      "votes": "2/2",
+      "answers": {
+       "claude": "outer edge",
+       "gpt": "outer edge"
+      },
+      "x_ambiguous": false
+     }
+    ]
+   }
+  },
+  "pair": {
+   "phenomenon": "Rainbow",
+   "defining_feature": "a multicoloured circular arc of spectral light in the sky",
+   "discipline": "physics"
+  }
+ },
+ "candidate": "c2",
+ "calls": {
+  "main/anomaly": "Assume that the image faithfully shows a scene. The world it shows either follows all scientific laws as they operate in the real world or differs from the real world in exactly one scientific law, while all other laws operate as they do in the real world. The context specifies the conditions of the scene, and any conditions not specified should be assumed to be ordinary for such a scene in the real world.\n\nContext:\n- The arc is the primary rainbow, standing in falling rain on the side of the sky opposite the Sun.\n- It is daytime, and the afternoon Sun stands well above the horizon, lighting the rain with white daylight.\n\nQuestion: Taking the image and the context above as true, is the scene shown in the image consistent with established real-world scientific laws? Under the conditions the context specifies, the scene is consistent with real-world laws only if those laws would be expected to produce it and not merely permit it.\n\nOptions:\nA. Yes, it is consistent.\nB. No, it is inconsistent.\nC. Cannot determine from the image and the context.\n\nRespond in exactly this format, and nothing else:\n<response><answer>...</answer><explanation>...</explanation></response>\nPut only the letter of the chosen option inside <answer>, and three to five sentences explaining it inside <explanation>.",
+  "main/law": "Assume that the image faithfully shows a scene. The world it shows either follows all scientific laws as they operate in the real world or differs from the real world in exactly one scientific law, while all other laws operate as they do in the real world. The context specifies the conditions of the scene, and any conditions not specified should be assumed to be ordinary for such a scene in the real world.\n\nContext:\n- The arc is the primary rainbow, standing in falling rain on the side of the sky opposite the Sun.\n- It is daytime, and the afternoon Sun stands well above the horizon, lighting the rain with white daylight.\n\nQuestion: Taking the image and the context above as true, does the scene shown in the image need a law to differ from its real-world form, and if so, which one? Under the conditions the context specifies, the scene is consistent with real-world laws only if those laws would be expected to produce it and not merely permit it.\n\nOptions:\nA. How the refractive index of water depends on the wavelength of the light.\nB. How the scattering strength of air depends on the wavelength of the light.\nC. No law needs to differ: the scene is consistent with every law in its real-world form.\nD. How the reflectance of a water surface depends on the angle of incidence of the light.\nE. A law not listed here needs to differ.\n\nRespond in exactly this format, and nothing else:\n<response><answer>...</answer><explanation>...</explanation></response>\nPut only the letter of the chosen option inside <answer>, and three to five sentences explaining it inside <explanation>.",
+  "main/form": "Assume that the image faithfully shows a scene. The world it shows either follows all scientific laws as they operate in the real world or differs from the real world in exactly one scientific law, while all other laws operate as they do in the real world. The context specifies the conditions of the scene, and any conditions not specified should be assumed to be ordinary for such a scene in the real world.\n\nContext:\n- The arc is the primary rainbow, standing in falling rain on the side of the sky opposite the Sun.\n- It is daytime, and the afternoon Sun stands well above the horizon, lighting the rain with white daylight.\n\nQuestion: Taking the image and the context above as true, in the world shown in the image, how does the refractive index of water depend on the wavelength of the light? In the options below, \"it\" means the refractive index of water and \"the variable\" means the wavelength of the light.\n\nOptions:\nA. It keeps increasing as the variable increases, across the values in the scene.\nB. It keeps decreasing as the variable increases, across the values in the scene.\nC. It stays at one level for every value of the variable, still switched on.\nD. None of the above.\n\nRespond in exactly this format, and nothing else:\n<response><answer>...</answer><explanation>...</explanation></response>\nPut only the letter of the chosen option inside <answer>, and three to five sentences explaining it inside <explanation>.",
+  "oracle/anomaly": "The image is not attached. The lines below describe it faithfully.\n- In the image, the wavelength of the light varies across the following: blue or violet (shortest wavelength); green (middle wavelength); red or orange (longest wavelength).\n- Which colour lies along the outer (convex) edge of the brightest arc? Seen: blue or violet\n- Which colour lies along the inner (concave) edge of the brightest arc? Seen: red or orange\n- What does the brightest arc look like across its width? Seen: a sequence of distinct colour bands\n\nAssume that the image faithfully shows a scene. The world it shows either follows all scientific laws as they operate in the real world or differs from the real world in exactly one scientific law, while all other laws operate as they do in the real world. The context specifies the conditions of the scene, and any conditions not specified should be assumed to be ordinary for such a scene in the real world.\n\nContext:\n- The arc is the primary rainbow, standing in falling rain on the side of the sky opposite the Sun.\n- It is daytime, and the afternoon Sun stands well above the horizon, lighting the rain with white daylight.\n\nQuestion: Taking the image and the context above as true, is the scene shown in the image consistent with established real-world scientific laws? Under the conditions the context specifies, the scene is consistent with real-world laws only if those laws would be expected to produce it and not merely permit it.\n\nOptions:\nA. Yes, it is consistent.\nB. No, it is inconsistent.\nC. Cannot determine from the image and the context.\n\nRespond in exactly this format, and nothing else:\n<response><answer>...</answer><explanation>...</explanation></response>\nPut only the letter of the chosen option inside <answer>, and three to five sentences explaining it inside <explanation>.",
+  "oracle/law": "The image is not attached. The lines below describe it faithfully.\n- In the image, the wavelength of the light varies across the following: blue or violet (shortest wavelength); green (middle wavelength); red or orange (longest wavelength).\n- Which colour lies along the outer (convex) edge of the brightest arc? Seen: blue or violet\n- Which colour lies along the inner (concave) edge of the brightest arc? Seen: red or orange\n- What does the brightest arc look like across its width? Seen: a sequence of distinct colour bands\n\nAssume that the image faithfully shows a scene. The world it shows either follows all scientific laws as they operate in the real world or differs from the real world in exactly one scientific law, while all other laws operate as they do in the real world. The context specifies the conditions of the scene, and any conditions not specified should be assumed to be ordinary for such a scene in the real world.\n\nContext:\n- The arc is the primary rainbow, standing in falling rain on the side of the sky opposite the Sun.\n- It is daytime, and the afternoon Sun stands well above the horizon, lighting the rain with white daylight.\n\nQuestion: Taking the image and the context above as true, does the scene shown in the image need a law to differ from its real-world form, and if so, which one? Under the conditions the context specifies, the scene is consistent with real-world laws only if those laws would be expected to produce it and not merely permit it.\n\nOptions:\nA. How the refractive index of water depends on the wavelength of the light.\nB. How the scattering strength of air depends on the wavelength of the light.\nC. No law needs to differ: the scene is consistent with every law in its real-world form.\nD. How the reflectance of a water surface depends on the angle of incidence of the light.\nE. A law not listed here needs to differ.\n\nRespond in exactly this format, and nothing else:\n<response><answer>...</answer><explanation>...</explanation></response>\nPut only the letter of the chosen option inside <answer>, and three to five sentences explaining it inside <explanation>.",
+  "oracle/form": "The image is not attached. The lines below describe it faithfully.\n- In the image, the wavelength of the light varies across the following: blue or violet (shortest wavelength); green (middle wavelength); red or orange (longest wavelength).\n- Which colour lies along the outer (convex) edge of the brightest arc? Seen: blue or violet\n- Which colour lies along the inner (concave) edge of the brightest arc? Seen: red or orange\n- What does the brightest arc look like across its width? Seen: a sequence of distinct colour bands\n\nAssume that the image faithfully shows a scene. The world it shows either follows all scientific laws as they operate in the real world or differs from the real world in exactly one scientific law, while all other laws operate as they do in the real world. The context specifies the conditions of the scene, and any conditions not specified should be assumed to be ordinary for such a scene in the real world.\n\nContext:\n- The arc is the primary rainbow, standing in falling rain on the side of the sky opposite the Sun.\n- It is daytime, and the afternoon Sun stands well above the horizon, lighting the rain with white daylight.\n\nQuestion: Taking the image and the context above as true, in the world shown in the image, how does the refractive index of water depend on the wavelength of the light? In the options below, \"it\" means the refractive index of water and \"the variable\" means the wavelength of the light.\n\nOptions:\nA. It keeps increasing as the variable increases, across the values in the scene.\nB. It keeps decreasing as the variable increases, across the values in the scene.\nC. It stays at one level for every value of the variable, still switched on.\nD. None of the above.\n\nRespond in exactly this format, and nothing else:\n<response><answer>...</answer><explanation>...</explanation></response>\nPut only the letter of the chosen option inside <answer>, and three to five sentences explaining it inside <explanation>.",
+  "cueing/anomaly+expectation": "Assume that the image faithfully shows a scene. The world it shows either follows all scientific laws as they operate in the real world or differs from the real world in exactly one scientific law, while all other laws operate as they do in the real world. The context specifies the conditions of the scene, and any conditions not specified should be assumed to be ordinary for such a scene in the real world.\n\nContext:\n- The arc is the primary rainbow, standing in falling rain on the side of the sky opposite the Sun.\n- It is daytime, and the afternoon Sun stands well above the horizon, lighting the rain with white daylight.\n\nIn the real world under the conditions the context specifies, this scene looks as follows:\n- Which colour lies along the outer (convex) edge of the brightest arc? Expected: red or orange\n- Which colour lies along the inner (concave) edge of the brightest arc? Expected: blue or violet\n- What does the brightest arc look like across its width? Expected: a sequence of distinct colour bands\n\nQuestion: Taking the image and the context above as true, is the scene shown in the image consistent with established real-world scientific laws? Under the conditions the context specifies, the scene is consistent with real-world laws only if those laws would be expected to produce it and not merely permit it.\n\nOptions:\nA. Yes, it is consistent.\nB. No, it is inconsistent.\nC. Cannot determine from the image and the context.\n\nRespond in exactly this format, and nothing else:\n<response><answer>...</answer><explanation>...</explanation></response>\nPut only the letter of the chosen option inside <answer>, and three to five sentences explaining it inside <explanation>.",
+  "cueing/law+expectation": "Assume that the image faithfully shows a scene. The world it shows either follows all scientific laws as they operate in the real world or differs from the real world in exactly one scientific law, while all other laws operate as they do in the real world. The context specifies the conditions of the scene, and any conditions not specified should be assumed to be ordinary for such a scene in the real world.\n\nContext:\n- The arc is the primary rainbow, standing in falling rain on the side of the sky opposite the Sun.\n- It is daytime, and the afternoon Sun stands well above the horizon, lighting the rain with white daylight.\n\nIn the real world under the conditions the context specifies, this scene looks as follows:\n- Which colour lies along the outer (convex) edge of the brightest arc? Expected: red or orange\n- Which colour lies along the inner (concave) edge of the brightest arc? Expected: blue or violet\n- What does the brightest arc look like across its width? Expected: a sequence of distinct colour bands\n\nQuestion: Taking the image and the context above as true, does the scene shown in the image need a law to differ from its real-world form, and if so, which one? Under the conditions the context specifies, the scene is consistent with real-world laws only if those laws would be expected to produce it and not merely permit it.\n\nOptions:\nA. How the refractive index of water depends on the wavelength of the light.\nB. How the scattering strength of air depends on the wavelength of the light.\nC. No law needs to differ: the scene is consistent with every law in its real-world form.\nD. How the reflectance of a water surface depends on the angle of incidence of the light.\nE. A law not listed here needs to differ.\n\nRespond in exactly this format, and nothing else:\n<response><answer>...</answer><explanation>...</explanation></response>\nPut only the letter of the chosen option inside <answer>, and three to five sentences explaining it inside <explanation>.",
+  "cueing/form+expectation": "Assume that the image faithfully shows a scene. The world it shows either follows all scientific laws as they operate in the real world or differs from the real world in exactly one scientific law, while all other laws operate as they do in the real world. The context specifies the conditions of the scene, and any conditions not specified should be assumed to be ordinary for such a scene in the real world.\n\nContext:\n- The arc is the primary rainbow, standing in falling rain on the side of the sky opposite the Sun.\n- It is daytime, and the afternoon Sun stands well above the horizon, lighting the rain with white daylight.\n\nIn the real world under the conditions the context specifies, this scene looks as follows:\n- Which colour lies along the outer (convex) edge of the brightest arc? Expected: red or orange\n- Which colour lies along the inner (concave) edge of the brightest arc? Expected: blue or violet\n- What does the brightest arc look like across its width? Expected: a sequence of distinct colour bands\n\nQuestion: Taking the image and the context above as true, in the world shown in the image, how does the refractive index of water depend on the wavelength of the light? In the options below, \"it\" means the refractive index of water and \"the variable\" means the wavelength of the light.\n\nOptions:\nA. It keeps increasing as the variable increases, across the values in the scene.\nB. It keeps decreasing as the variable increases, across the values in the scene.\nC. It stays at one level for every value of the variable, still switched on.\nD. None of the above.\n\nRespond in exactly this format, and nothing else:\n<response><answer>...</answer><explanation>...</explanation></response>\nPut only the letter of the chosen option inside <answer>, and three to five sentences explaining it inside <explanation>.",
+  "knowledge-probe/knowledge": "Imagine a real-world scene that shows the phenomenon called \"Rainbow\". All scientific laws operate as they do in the real world. The context specifies the conditions of the scene, and any conditions not specified should be assumed to be ordinary for such a scene in the real world.\n\nContext:\n- The arc is the primary rainbow, standing in falling rain on the side of the sky opposite the Sun.\n- It is daytime, and the afternoon Sun stands well above the horizon, lighting the rain with white daylight.\n- In the scene, the wavelength of the light varies across the following: blue or violet (shortest wavelength); green (middle wavelength); red or orange (longest wavelength).\n\nQuestion: Taking the context above as true, what would the scene look like? Answer each of the questions below.\n\n1. Which colour lies along the outer (convex) edge of the brightest arc?\nA. Red or orange.\nB. Yellow.\nC. A pink or magenta blend.\nD. No distinct colour; the arc is the same colour across its width.\nE. Blue or violet.\nF. There is no arc.\nG. Green.\nH. Cannot determine from the context.\n\n2. Which colour lies along the inner (concave) edge of the brightest arc?\nA. There is no arc.\nB. Blue or violet.\nC. No distinct colour; the arc is the same colour across its width.\nD. Yellow.\nE. Green.\nF. Red or orange.\nG. A pink or magenta blend.\nH. Cannot determine from the context.\n\n3. What does the brightest arc look like across its width?\nA. White or nearly colourless.\nB. There is no arc.\nC. A sequence of distinct colour bands.\nD. A single colour throughout.\nE. Cannot determine from the context.\n\nRespond in exactly this format, and nothing else:\n<response><answer>...</answer><explanation>...</explanation></response>\nPut inside <answer> the letter chosen for each question, in the form \"1: X, 2: Y, 3: Z\", and three to five sentences explaining them inside <explanation>.",
+  "observation-probe/observation": "Assume that the image faithfully shows a scene. The world it shows either follows all scientific laws as they operate in the real world or differs from the real world in exactly one scientific law, while all other laws operate as they do in the real world.\n\nQuestion: What does the scene shown in the image look like? Answer each of the questions below.\n\n1. Which colour lies along the outer (convex) edge of the brightest arc?\nA. Red or orange.\nB. Yellow.\nC. A pink or magenta blend.\nD. No distinct colour; the arc is the same colour across its width.\nE. Blue or violet.\nF. There is no arc.\nG. Green.\nH. Cannot determine from the image.\n\n2. Which colour lies along the inner (concave) edge of the brightest arc?\nA. There is no arc.\nB. Blue or violet.\nC. No distinct colour; the arc is the same colour across its width.\nD. Yellow.\nE. Green.\nF. Red or orange.\nG. A pink or magenta blend.\nH. Cannot determine from the image.\n\n3. What does the brightest arc look like across its width?\nA. White or nearly colourless.\nB. There is no arc.\nC. A sequence of distinct colour bands.\nD. A single colour throughout.\nE. Cannot determine from the image.\n\nRespond in exactly this format, and nothing else:\n<response><answer>...</answer><explanation>...</explanation></response>\nPut inside <answer> the letter chosen for each question, in the form \"1: X, 2: Y, 3: Z\", and three to five sentences explaining them inside <explanation>."
+ }
+}

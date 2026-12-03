@@ -1,0 +1,728 @@
+{
+ "payload": {
+  "verdict": "designable",
+  "death": "",
+  "reason": "The page states that water's refraction differs with the wavelength of light. A viewer can see the wavelength directly as the hue of each band. The effect shows as the order of the colours across the bow, so a reversed, flattened, switched-off or peaked version can each be drawn as a distinct picture.",
+  "law": {
+   "y": {
+    "statement": "The refractive index of the water in the drops, which sets how strongly light of a given colour bends on entering and leaving a drop.",
+    "phrase": "the refractive index of water"
+   },
+   "x": {
+    "statement": "The wavelength of the light passing through the drops, seen as its colour from red (longest) to violet (shortest).",
+    "phrase": "the wavelength of the light",
+    "type": "continuous",
+    "values": []
+   },
+   "f": {
+    "statement": "The refractive index of water falls steadily as the wavelength of the light grows, so violet light has a higher index than red light.",
+    "form": "monotonic-decreasing",
+    "support": {
+     "grounded": true,
+     "quote": "For red light (wavelength 750 nm, n = 1.330 based on the dispersion relation of water), the radius angle is 42.5°; for blue light (wavelength 350 nm, n = 1.343), the radius angle is 40.6°."
+    }
+   },
+   "law_name": "Dispersion (wavelength dependence of the refractive index)",
+   "chain": [
+    {
+     "law": "Dispersion",
+     "quantity": "refractive index of water for each wavelength",
+     "step": "gives water a lower refractive index for longer-wavelength (red) light than for shorter-wavelength (violet) light"
+    },
+    {
+     "law": "Snell's law of refraction",
+     "quantity": "bending angle of each ray at entry to and exit from the drop",
+     "step": "turns each colour's refractive index into how far its rays bend at the drop surface"
+    },
+    {
+     "law": "Internal reflection with an extremum of deviation (caustic)",
+     "quantity": "rainbow angle of each colour (about 40.6° for violet to 42.5° for red)",
+     "step": "rays of each colour bunch at that colour's extreme exit angle after one internal reflection, and the angle is set by the index"
+    },
+    {
+     "law": "Axial viewing geometry around the antisolar point",
+     "quantity": "radius of each colour's arc in the sky, and hence the order of colours across the bow",
+     "step": "the drops that return each colour's rainbow angle lie on a cone about the observer–antisolar axis, so a larger angle gives an outer arc"
+    }
+   ],
+   "target_observation": "order of colours across the width of the bow"
+  },
+  "exceptions": {
+   "sentences": [
+    "Furthermore, the amount by which light is refracted depends upon its wavelength, and hence its colour.",
+    "Blue light (shorter wavelength) is refracted at a greater angle than red light, but due to the reflection of light rays from the back of the droplet, the blue light emerges from the droplet at a smaller angle to the original incident white light ray than the red light.",
+    "In a primary rainbow, the arc shows red on the outer part and violet on the inner side.",
+    "For red light (wavelength 750 nm, n = 1.330 based on the dispersion relation of water), the radius angle is 42.5°; for blue light (wavelength 350 nm, n = 1.343), the radius angle is 40.6°.",
+    "As human visual perception for colour is poor in low light, moonbows are often perceived to be white.",
+    "They are almost white with faint reds on the outside and blues inside; often one or more broad supernumerary bands can be discerned inside the inner edge.",
+    "Occasionally, a shower may happen at sunrise or sunset, where the shorter wavelengths like blue and green have been scattered and essentially removed from the spectrum. Further scattering may occur due to the rain, and the result can be the rare and dramatic monochrome or red rainbow.",
+    "The number of colour bands of a rainbow may therefore be different from the number of bands in a spectrum, especially if the droplets are particularly large or small."
+   ],
+   "items": [
+    {
+     "id": "e1",
+     "qualifier": "often (moonbows are often perceived to be white)",
+     "void": "",
+     "counterexample": "A bow seen at night by moonlight that looks white or colourless, with no visible order of colours across its width.",
+     "cause": "Light from the Moon is too dim for colour vision (low-light illumination)."
+    },
+    {
+     "id": "e2",
+     "qualifier": "almost (fogbows are almost white)",
+     "void": "",
+     "counterexample": "A broad, nearly white bow with only faint red at the outer edge and faint blue at the inner edge, so its colours barely separate across the width.",
+     "cause": "Very small fog or cloud droplets that diffract light strongly and broaden each colour's bow until the colours overlap."
+    },
+    {
+     "id": "e3",
+     "qualifier": "can (the result can be the rare and dramatic monochrome or red rainbow)",
+     "void": "",
+     "counterexample": "A bow that is red or orange across its whole width, with no blue, green or violet band.",
+     "cause": "The Sun is at the horizon at sunrise or sunset, so blue and green light has been scattered out of the sunlight before it reaches the rain."
+    },
+    {
+     "id": "e4",
+     "qualifier": "may (the number of colour bands may be different)",
+     "void": "number",
+     "counterexample": "",
+     "cause": ""
+    }
+   ]
+  },
+  "questionnaire": [
+   {
+    "id": "q1",
+    "kind": "locate",
+    "of": "",
+    "question": "Which cells contain part of the brightest coloured arc (the bow) in the sky or spray?",
+    "options": [],
+    "serves": "target",
+    "x_class": "",
+    "sides": false
+   },
+   {
+    "id": "q2",
+    "kind": "locate",
+    "of": "",
+    "question": "Which cells contain the reddest band of the brightest arc?",
+    "options": [],
+    "serves": "x-value",
+    "x_class": "longest-wavelength band (the reddest band of the arc)",
+    "sides": false
+   },
+   {
+    "id": "q3",
+    "kind": "locate",
+    "of": "",
+    "question": "Which cells contain the most violet or blue band of the brightest arc?",
+    "options": [],
+    "serves": "x-value",
+    "x_class": "shortest-wavelength band (the most violet or blue band of the arc)",
+    "sides": false
+   },
+   {
+    "id": "q4",
+    "kind": "locate",
+    "of": "",
+    "question": "Which cells contain a green band of the brightest arc?",
+    "options": [],
+    "serves": "x-value",
+    "x_class": "middle-wavelength band (the green band of the arc)",
+    "sides": false
+   },
+   {
+    "id": "q5",
+    "kind": "whole",
+    "of": "",
+    "question": "Which colour lies along the outer (convex) edge of the brightest arc?",
+    "options": [
+     "red or orange",
+     "yellow",
+     "green",
+     "blue or violet",
+     "a pink or magenta blend",
+     "no distinct colour; the arc is the same colour across its width",
+     "there is no arc",
+     "unclear"
+    ],
+    "serves": "target",
+    "x_class": "",
+    "sides": false
+   },
+   {
+    "id": "q6",
+    "kind": "whole",
+    "of": "",
+    "question": "Which colour lies along the inner (concave) edge of the brightest arc?",
+    "options": [
+     "red or orange",
+     "yellow",
+     "green",
+     "blue or violet",
+     "a pink or magenta blend",
+     "no distinct colour; the arc is the same colour across its width",
+     "there is no arc",
+     "unclear"
+    ],
+    "serves": "target",
+    "x_class": "",
+    "sides": false
+   },
+   {
+    "id": "q7",
+    "kind": "whole",
+    "of": "",
+    "question": "What does the brightest arc look like across its width?",
+    "options": [
+     "a sequence of distinct colour bands",
+     "a single colour throughout",
+     "white or nearly colourless",
+     "there is no arc",
+     "unclear"
+    ],
+    "serves": "target",
+    "x_class": "",
+    "sides": false
+   },
+   {
+    "id": "q8",
+    "kind": "per-cell",
+    "of": "q1",
+    "question": "In this cell, which colour lies along the outer (convex) edge of the arc?",
+    "options": [
+     "red or orange",
+     "yellow",
+     "green",
+     "blue or violet",
+     "a pink or magenta blend",
+     "no distinct colour",
+     "unclear"
+    ],
+    "serves": "target",
+    "x_class": "",
+    "sides": false
+   },
+   {
+    "id": "q9",
+    "kind": "per-cell",
+    "of": "q2",
+    "question": "In this cell, does the reddest band lie on the outer (convex) edge, the inner (concave) edge, or the middle of the arc's width?",
+    "options": [
+     "outer edge",
+     "inner edge",
+     "middle of the width",
+     "unclear"
+    ],
+    "serves": "target",
+    "x_class": "",
+    "sides": false
+   },
+   {
+    "id": "q10",
+    "kind": "whole",
+    "of": "",
+    "question": "Is a second, fainter arc visible outside the brightest arc, running alongside it?",
+    "options": [
+     "yes, a second fainter arc outside it",
+     "no second arc",
+     "unclear"
+    ],
+    "serves": "paired",
+    "x_class": "",
+    "sides": false
+   },
+   {
+    "id": "q11",
+    "kind": "whole",
+    "of": "",
+    "question": "Which colour lies along the outer (convex) edge of the second, fainter arc?",
+    "options": [
+     "red or orange",
+     "yellow",
+     "green",
+     "blue or violet",
+     "no distinct colour",
+     "there is no second arc",
+     "unclear"
+    ],
+    "serves": "paired",
+    "x_class": "",
+    "sides": false
+   },
+   {
+    "id": "q12",
+    "kind": "whole",
+    "of": "",
+    "question": "What colour is the light falling on the clouds and the landscape in the picture?",
+    "options": [
+     "white or neutral daylight",
+     "golden, orange or red light of a sun at the horizon",
+     "dim night-time light",
+     "unclear"
+    ],
+    "serves": "other-cause",
+    "x_class": "",
+    "sides": false
+   },
+   {
+    "id": "q13",
+    "kind": "whole",
+    "of": "",
+    "question": "What is the arc seen against or within?",
+    "options": [
+     "falling rain or a dark rain cloud",
+     "spray or mist from a waterfall, fountain or hose",
+     "fog or low cloud",
+     "sea spray over waves",
+     "clear open sky",
+     "unclear"
+    ],
+    "serves": "other-cause",
+    "x_class": "",
+    "sides": false
+   },
+   {
+    "id": "q14",
+    "kind": "whole",
+    "of": "",
+    "question": "Are faint pastel bands (pink, purple, green) visible just inside the inner edge of the brightest arc?",
+    "options": [
+     "yes",
+     "no",
+     "unclear"
+    ],
+    "serves": "other-cause",
+    "x_class": "",
+    "sides": false
+   },
+   {
+    "id": "q15",
+    "kind": "whole",
+    "of": "",
+    "question": "Which way do the shadows of objects in the scene point, compared with where the arc is?",
+    "options": [
+     "toward the arc",
+     "away from the arc",
+     "sideways to the arc",
+     "no shadows visible",
+     "unclear"
+    ],
+    "serves": "other-cause",
+    "x_class": "",
+    "sides": false
+   },
+   {
+    "id": "q16",
+    "kind": "whole",
+    "of": "",
+    "question": "Is the Sun or its glare visible in the picture, and if so where is it compared with the arc?",
+    "options": [
+     "no Sun or glare visible",
+     "Sun visible on the same side of the sky as the arc",
+     "Sun visible inside the circle of the arc",
+     "unclear"
+    ],
+    "serves": "other-cause",
+    "x_class": "",
+    "sides": false
+   },
+   {
+    "id": "q17",
+    "kind": "whole",
+    "of": "",
+    "question": "How does the sky just inside the brightest arc compare in brightness with the sky just outside it?",
+    "options": [
+     "brighter inside",
+     "darker inside",
+     "about the same",
+     "unclear"
+    ],
+    "serves": "adjacent",
+    "x_class": "",
+    "sides": false
+   },
+   {
+    "id": "q18",
+    "kind": "whole",
+    "of": "",
+    "question": "Is a mirror image of the arc visible in water lower in the picture?",
+    "options": [
+     "yes",
+     "no",
+     "unclear"
+    ],
+    "serves": "paired",
+    "x_class": "",
+    "sides": false
+   },
+   {
+    "id": "q19",
+    "kind": "whole",
+    "of": "",
+    "question": "Along which part of the brightest arc are its colour bands most sharply separated?",
+    "options": [
+     "the left part",
+     "the right part",
+     "the top",
+     "near the ends at the ground or horizon",
+     "evenly along the whole arc",
+     "unclear"
+    ],
+    "serves": "exemplar",
+    "x_class": "",
+    "sides": false
+   }
+  ],
+  "menu": [
+   {
+    "id": "m1",
+    "subtype": "none",
+    "form": "monotonic-decreasing",
+    "x_star": "",
+    "null": "",
+    "is_real": true,
+    "hits": [],
+    "target_present": true,
+    "predicted": [
+     {
+      "q": "q5",
+      "allowed": [
+       "red or orange"
+      ]
+     },
+     {
+      "q": "q6",
+      "allowed": [
+       "blue or violet"
+      ]
+     },
+     {
+      "q": "q7",
+      "allowed": [
+       "a sequence of distinct colour bands"
+      ]
+     }
+    ],
+    "look": [
+     {
+      "q": "q5",
+      "answers": [
+       "red or orange"
+      ]
+     },
+     {
+      "q": "q6",
+      "answers": [
+       "blue or violet"
+      ]
+     },
+     {
+      "q": "q7",
+      "answers": [
+       "a sequence of distinct colour bands"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "m2",
+    "subtype": "reverse",
+    "form": "monotonic-increasing",
+    "x_star": "",
+    "null": "",
+    "is_real": false,
+    "hits": [
+     {
+      "case": "mechanism",
+      "what": "A secondary bow shown alone has red on its inner edge and violet on its outer edge.",
+      "cause": "Only the outer, secondary bow is in the frame, with the primary bow cropped out or not visible.",
+      "excluded_by": "The brightest, inner (primary) bow is in the frame and is the arc being read."
+     },
+     {
+      "case": "mechanism",
+      "what": "A circumhorizontal arc (ice halo) has red on its upper, concave side.",
+      "cause": "Ice crystals refracting sunlight while the Sun stands higher than 58°.",
+      "excluded_by": "The arc stands in rain opposite a low Sun, with shadows pointing toward it."
+     }
+    ],
+    "target_present": true,
+    "predicted": [
+     {
+      "q": "q5",
+      "allowed": [
+       "blue or violet"
+      ]
+     },
+     {
+      "q": "q6",
+      "allowed": [
+       "red or orange"
+      ]
+     },
+     {
+      "q": "q7",
+      "allowed": [
+       "a sequence of distinct colour bands"
+      ]
+     }
+    ],
+    "look": []
+   },
+   {
+    "id": "m3",
+    "subtype": "flatten",
+    "form": "constant",
+    "x_star": "",
+    "null": "",
+    "is_real": false,
+    "hits": [
+     {
+      "case": "e1",
+      "what": "A moonbow looks white, with no colour order across its width.",
+      "cause": "Light from the Moon is too dim for colour vision (low-light illumination).",
+      "excluded_by": "A sunlit daytime scene."
+     },
+     {
+      "case": "e2",
+      "what": "A fogbow looks nearly white, with its colours overlapping.",
+      "cause": "Very small fog or cloud droplets that diffract light strongly.",
+      "excluded_by": "The bow forms in falling rain or coarse spray, not in fog."
+     },
+     {
+      "case": "e3",
+      "what": "A monochrome red bow is a single colour across its width.",
+      "cause": "The Sun is at the horizon, so blue and green light has been scattered out of the sunlight.",
+      "excluded_by": "The Sun is well above the horizon and the scene is lit by white daylight."
+     },
+     {
+      "case": "mechanism",
+      "what": "A faint bow against a bright background looks washed out and colourless.",
+      "cause": "A bright, sunlit background behind the bow lowers its colour contrast.",
+      "excluded_by": "The bow is seen against a dark rain cloud."
+     }
+    ],
+    "target_present": true,
+    "predicted": [
+     {
+      "q": "q5",
+      "allowed": [
+       "no distinct colour; the arc is the same colour across its width"
+      ]
+     },
+     {
+      "q": "q6",
+      "allowed": [
+       "no distinct colour; the arc is the same colour across its width"
+      ]
+     },
+     {
+      "q": "q7",
+      "allowed": [
+       "white or nearly colourless"
+      ]
+     }
+    ],
+    "look": []
+   },
+   {
+    "id": "m4",
+    "subtype": "switch-off",
+    "form": "constant",
+    "x_star": "",
+    "null": "1, the same as air",
+    "is_real": false,
+    "hits": [
+     {
+      "case": "mechanism",
+      "what": "No bow appears in rain opposite the Sun when the Sun is high.",
+      "cause": "The Sun's elevation is above about 42°.",
+      "excluded_by": "A low Sun behind the observer, with long shadows pointing toward the rain."
+     },
+     {
+      "case": "mechanism",
+      "what": "No bow appears where no drops are lit by the Sun.",
+      "cause": "There are no sunlit drops in the air opposite the Sun, or the Sun is hidden by cloud.",
+      "excluded_by": "Rain or spray is falling in direct sunlight opposite the Sun."
+     }
+    ],
+    "target_present": false,
+    "predicted": [
+     {
+      "q": "q5",
+      "allowed": [
+       "there is no arc"
+      ]
+     },
+     {
+      "q": "q6",
+      "allowed": [
+       "there is no arc"
+      ]
+     },
+     {
+      "q": "q7",
+      "allowed": [
+       "there is no arc"
+      ]
+     }
+    ],
+    "look": []
+   },
+   {
+    "id": "m5",
+    "subtype": "peak",
+    "form": "single-peak",
+    "x_star": "",
+    "null": "",
+    "is_real": false,
+    "hits": [
+     {
+      "case": "mechanism",
+      "what": "Supernumerary bands just inside the bow can make its inner edge read green or pastel.",
+      "cause": "Small droplets of uniform size, about 1 mm across or less.",
+      "excluded_by": "A bow in heavy rain of large drops, with no pastel bands inside its inner edge."
+     },
+     {
+      "case": "mechanism",
+      "what": "A sea-spray bow overlapping a rain bow makes the colours at their edges overlap and mix.",
+      "cause": "Salt-water spray, which has a higher refractive index than rain, lying in the same view.",
+      "excluded_by": "The bow forms in rain over land, with no sea spray in view."
+     }
+    ],
+    "target_present": true,
+    "predicted": [
+     {
+      "q": "q5",
+      "allowed": [
+       "red or orange",
+       "blue or violet",
+       "a pink or magenta blend"
+      ]
+     },
+     {
+      "q": "q6",
+      "allowed": [
+       "red or orange",
+       "yellow",
+       "green",
+       "blue or violet"
+      ]
+     },
+     {
+      "q": "q7",
+      "allowed": [
+       "a sequence of distinct colour bands"
+      ]
+     }
+    ],
+    "look": []
+   },
+   {
+    "id": "m6",
+    "subtype": "peak",
+    "form": "single-valley",
+    "x_star": "",
+    "null": "",
+    "is_real": false,
+    "hits": [
+     {
+      "case": "mechanism",
+      "what": "Pink or purple supernumerary bands just inside the bow can make its inner edge read as a pink or magenta blend.",
+      "cause": "Small droplets of uniform size, about 1 mm across or less.",
+      "excluded_by": "A bow in heavy rain of large drops, with no pastel bands inside its inner edge."
+     },
+     {
+      "case": "mechanism",
+      "what": "A sea-spray bow overlapping a rain bow makes the colours at their edges overlap and mix.",
+      "cause": "Salt-water spray, which has a higher refractive index than rain, lying in the same view.",
+      "excluded_by": "The bow forms in rain over land, with no sea spray in view."
+     }
+    ],
+    "target_present": true,
+    "predicted": [
+     {
+      "q": "q5",
+      "allowed": [
+       "red or orange",
+       "yellow",
+       "green",
+       "blue or violet"
+      ]
+     },
+     {
+      "q": "q6",
+      "allowed": [
+       "red or orange",
+       "blue or violet",
+       "a pink or magenta blend"
+      ]
+     },
+     {
+      "q": "q7",
+      "allowed": [
+       "a sequence of distinct colour bands"
+      ]
+     }
+    ],
+    "look": []
+   }
+  ],
+  "routes": [
+   {
+    "id": "r1",
+    "source": "visible",
+    "how": "The hue of each band of the arc gives its wavelength: red and orange bands carry the longest wavelengths, green the middle ones, and blue and violet the shortest. The viewer reads the hue of a band wherever that band lies.",
+    "known_without_y": "The colour of light is seen directly by eye or camera. A person on the spot can name which band is red and which is violet without knowing anything about how the water bends the light.",
+    "statement_kind": "",
+    "axis": ""
+   }
+  ],
+  "values_needed": {
+   "values": "Two bands of the arc that can be told apart by hue: one from the long-wavelength end (red or orange) and one from the short-wavelength end (blue or violet), each visible as its own band across the arc's width.",
+   "threshold": ""
+  }
+ },
+ "check_errors": [],
+ "derived": {
+  "menu": {
+   "m1": {
+    "eligible": true,
+    "needs_exclusion": 0,
+    "why": "the real law"
+   },
+   "m2": {
+    "eligible": true,
+    "needs_exclusion": 2,
+    "why": "real cases make the same picture: drawn only with one context sentence ruling out each cause: A secondary bow shown alone has red on its inner edge and violet on its outer edge. (Only the outer, secondary bow is in the frame, with the primary bow cropped out or not visible.); A circumhorizontal arc (ice halo) has red on its upper, concave side. (Ice crystals refracting sunlight while the Sun stands higher than 58°.)"
+   },
+   "m3": {
+    "eligible": true,
+    "needs_exclusion": 4,
+    "why": "real cases make the same picture: drawn only with one context sentence ruling out each cause: A moonbow looks white, with no colour order across its width. (Light from the Moon is too dim for colour vision (low-light illumination).); A fogbow looks nearly white, with its colours overlapping. (Very small fog or cloud droplets that diffract light strongly and broaden each colour's bow until the colours overlap.); A monochrome red bow is a single colour across its width. (The Sun is at the horizon at sunrise or sunset, so blue and green light has been scattered out of the sunlight before it reaches the rain.); A faint bow against a bright background looks washed out and colourless. (A bright, sunlit background behind the bow lowers its colour contrast.)"
+   },
+   "m4": {
+    "eligible": false,
+    "needs_exclusion": 2,
+    "why": "the target observation disappears: distractor only"
+   },
+   "m5": {
+    "eligible": true,
+    "needs_exclusion": 2,
+    "why": "real cases make the same picture: drawn only with one context sentence ruling out each cause: Supernumerary bands just inside the bow can make its inner edge read green or pastel. (Small droplets of uniform size, about 1 mm across or less.); A sea-spray bow overlapping a rain bow makes the colours at their edges overlap and mix. (Salt-water spray, which has a higher refractive index than rain, lying in the same view.)"
+   },
+   "m6": {
+    "eligible": true,
+    "needs_exclusion": 2,
+    "why": "real cases make the same picture: drawn only with one context sentence ruling out each cause: Pink or purple supernumerary bands just inside the bow can make its inner edge read as a pink or magenta blend. (Small droplets of uniform size, about 1 mm across or less.); A sea-spray bow overlapping a rain bow makes the colours at their edges overlap and mix. (Salt-water spray, which has a higher refractive index than rain, lying in the same view.)"
+   }
+  },
+  "death": ""
+ },
+ "verdict": "designable",
+ "death": "",
+ "run_by": {
+  "tool": "prerun w10",
+  "pipeline_commit": "2b34c361b91ab38ee5ea90ec4dcc5a8db7e2afe3",
+  "frozen": "55be80e1eefefe9d"
+ }
+}

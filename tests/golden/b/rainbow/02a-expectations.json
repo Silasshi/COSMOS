@@ -1,0 +1,79 @@
+{
+ "payload": {
+  "phenomenon_summary": {
+   "lead_verbatim": "A rainbow is an optical phenomenon caused by refraction, internal reflection and dispersion of light in water droplets resulting in a continuous spectrum of light appearing in the sky. The rainbow takes the form of a multicoloured circular arc. Rainbows caused by sunlight always appear in the section of sky directly opposite the sun.",
+   "plain": "A rainbow is a curved band of colours, from red through yellow and green to blue and violet. It appears in rain, mist or spray on the side of the sky opposite the sun."
+  },
+  "feature_appearance": "A smooth, evenly curved arc made of parallel coloured stripes running along its length. Across its width the stripes go in a continuous sequence of red, orange, yellow, green, blue and violet. The colours blend into each other with no hard edges, and they are often less saturated than paint or a screen. Usually only part of a circle is visible: a semicircle or less arching up from the ground or the horizon, or just one leg or segment rising from the landscape or water. From aircraft, cliffs or close to spray, it can sometimes be a full circle. The band is narrow compared with the arc. The whole bow spans a very large part of the sky, so wide-angle shots show landscape, trees, buildings or a waterfall under it. Close-up spray bows look small but have the same shape and colour sequence. It is translucent: clouds, hills or rain show through it. It usually stands against dark rain clouds or grey rain, with brighter sky inside the arc than outside. In spray, it hangs in the mist near a waterfall, fountain, hose or sprinkler, or in waves breaking at sea, with the sun behind the camera. Shadows in the scene point toward the bow.",
+  "extra_manifestations": [
+   "Secondary (double) rainbow: a fainter, wider concentric arc outside the main one, with its colours in the opposite order",
+   "Alexander's band: a noticeably darker strip of sky between the primary and secondary arcs",
+   "Brighter sky inside the primary arc than outside it",
+   "Supernumerary bands: narrow, faint pastel pink, purple and green stripes just inside the main arc",
+   "Reflected rainbow: a mirror image of the arc in a lake, sea or puddle below the horizon",
+   "Reflection rainbow: an extra, more steeply arched bow crossing the normal one at the horizon, above a large calm water surface",
+   "Twinned rainbow: two arcs that split from a single base, with the same colour order",
+   "Spray bow: a small arc in waterfall, fountain, hose or sea spray in the foreground"
+  ],
+  "confusables": [
+   "Circumhorizontal arc ('fire rainbow'): a nearly flat, brightly coloured band low in the sky below a high sun, often in wispy ice clouds; made by ice crystals, not water drops",
+   "Circumzenithal arc: a short coloured arc high overhead above the sun, bowed the other way like an upside-down smile; an ice halo",
+   "22-degree halo: a pale ring around the sun or moon (not opposite it), mostly white with a faint reddish inner edge",
+   "Sun dogs: bright coloured spots on either side of the sun",
+   "Glory: small concentric coloured rings around the shadow of an aircraft or person on cloud or fog below",
+   "Iridescent or nacreous clouds: patches of pastel colour inside clouds near the sun, not an arc",
+   "Fogbow: a broad, almost white arc in fog with barely any colour",
+   "Monochrome or red rainbow at sunset: an arc that is red or orange only",
+   "Moonbow that looks white, or a long-exposure moonbow photo",
+   "Lens flare: coloured rings or streaks starting from the sun inside the frame",
+   "Spectra cast by a prism, crystal or window glass onto walls or floors; colours on CDs, oil films or soap bubbles",
+   "Stitched panoramas or composites of a rainbow, and edited images with saturation boosted or bows added",
+   "Drawings, paintings, illustrations, renderings, rainbow flags, logos, coloured lighting, painted rainbows on walls or roads",
+   "Diagrams of light paths in a raindrop; simulated or computed rainbow images",
+   "Laboratory flask or cylinder demonstrations projected onto a screen, if they are taken to be sky rainbows"
+  ],
+  "queries": [
+   "rainbow",
+   "rainbow over landscape after rain",
+   "double rainbow",
+   "full circle rainbow from aircraft",
+   "rainbow at waterfall spray",
+   "rainbow in fountain mist",
+   "rainbow over sea",
+   "rainbow against dark storm clouds",
+   "primary and secondary rainbow Alexander's band",
+   "rainbow reflected in lake"
+  ],
+  "categories": [
+   "Rainbows",
+   "Double rainbows",
+   "Rainbows in waterfalls",
+   "Full-circle rainbows",
+   "Supernumerary rainbows"
+  ],
+  "rater_guide": {
+   "what_it_is": "A rainbow is a coloured arc that forms when sunlight passes into raindrops or spray, bounces off the back of each drop and comes out again. It is seen opposite the sun.",
+   "law": "Each colour of light (wavelength) is bent by a different amount in the drops. That is why the colours separate into distinct bands across the arc.",
+   "good_photo_shows": "A single, ordinary photo of a real rainbow where at least two bands can be clearly seen. One must be at the red/orange edge and one at the blue/violet edge, each a separate stripe along the arc.",
+   "does_not_count": "Flat 'fire rainbows' or rings around the sun, whitish fogbows, red-only sunset bows, prism or flare colours, panoramas, edited or composite images, and drawings or flags."
+  }
+ },
+ "check_errors": [],
+ "verdict": "ok",
+ "x_routes": [
+  {
+   "source": "visible",
+   "how": "The hue of each band of the arc gives its wavelength: red and orange bands carry the longest wavelengths, green the middle ones, and blue and violet the shortest. The viewer reads the hue of a band wherever that band lies.",
+   "known_without_y": "The colour of light is seen directly by eye or camera. A person on the spot can name which band is red and which is violet without knowing anything about how the water bends the light."
+  }
+ ],
+ "x_enough": {
+  "values": "Two bands of the arc that can be told apart by hue: one from the long-wavelength end (red or orange) and one from the short-wavelength end (blue or violet), each visible as its own band across the arc's width.",
+  "threshold": ""
+ },
+ "run_by": {
+  "tool": "prerun w10",
+  "pipeline_commit": "2b34c361b91ab38ee5ea90ec4dcc5a8db7e2afe3",
+  "frozen": "55be80e1eefefe9d"
+ }
+}

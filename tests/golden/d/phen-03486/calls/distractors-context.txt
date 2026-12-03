@@ -1,0 +1,196 @@
+Phenomenon: Rainbow
+
+Law under test and its chain:
+<law>
+{
+ "y": {
+  "statement": "The refractive index of the water in the drops, which sets how strongly light of a given colour bends on entering and leaving a drop.",
+  "phrase": "the refractive index of water"
+ },
+ "x": {
+  "statement": "The wavelength of the light passing through the drops, seen as its colour from red (longest) to violet (shortest).",
+  "phrase": "the wavelength of the light",
+  "type": "continuous"
+ },
+ "f": {
+  "statement": "The refractive index of water falls steadily as the wavelength of the light grows, so violet light has a higher index than red light.",
+  "form": "monotonic-decreasing"
+ },
+ "law_name": "Dispersion (wavelength dependence of the refractive index)",
+ "chain": [
+  {
+   "law": "Dispersion",
+   "quantity": "refractive index of water for each wavelength",
+   "step": "gives water a lower refractive index for longer-wavelength (red) light than for shorter-wavelength (violet) light"
+  },
+  {
+   "law": "Snell's law of refraction",
+   "quantity": "bending angle of each ray at entry to and exit from the drop",
+   "step": "turns each colour's refractive index into how far its rays bend at the drop surface"
+  },
+  {
+   "law": "Internal reflection with an extremum of deviation (caustic)",
+   "quantity": "rainbow angle of each colour (about 40.6° for violet to 42.5° for red)",
+   "step": "rays of each colour bunch at that colour's extreme exit angle after one internal reflection, and the angle is set by the index"
+  },
+  {
+   "law": "Axial viewing geometry around the antisolar point",
+   "quantity": "radius of each colour's arc in the sky, and hence the order of colours across the bow",
+   "step": "the drops that return each colour's rainbow angle lie on a cone about the observer–antisolar axis, so a larger angle gives an outer arc"
+  }
+ ]
+}
+</law>
+
+Target observation: order of colours across the width of the bow
+
+Excluded mechanisms (each also produces a change in the target observation; never a distractor):
+<excluded>
+m2 (reverse, monotonic-increasing): A secondary bow shown alone has red on its inner edge and violet on its outer edge.
+m2 (reverse, monotonic-increasing): A circumhorizontal arc (ice halo) has red on its upper, concave side.
+m3 (flatten, constant): A moonbow looks white, with no colour order across its width.
+m3 (flatten, constant): A fogbow looks nearly white, with its colours overlapping.
+m3 (flatten, constant): A monochrome red bow is a single colour across its width.
+m3 (flatten, constant): A faint bow against a bright background looks washed out and colourless.
+m4 (switch-off, constant): No bow appears in rain opposite the Sun when the Sun is high.
+m4 (switch-off, constant): No bow appears where no drops are lit by the Sun.
+m5 (peak, single-peak): Supernumerary bands just inside the bow can make its inner edge read green or pastel.
+m5 (peak, single-peak): A sea-spray bow overlapping a rain bow makes the colours at their edges overlap and mix.
+m6 (peak, single-valley): Pink or purple supernumerary bands just inside the bow can make its inner edge read as a pink or magenta blend.
+m6 (peak, single-valley): A sea-spray bow overlapping a rain bow makes the colours at their edges overlap and mix.
+</excluded>
+
+Edited images, in the order attached after the real image (candidate id, form, changes to the facts):
+<worlds>
+id: c2
+subtype: reverse
+form: monotonic-increasing
+changes (fact | to | appearance):
+q1 | A1, B1, B2, B3, C3, C4, D4, C5, D5 | 
+q5 | blue or violet | A blue-violet band runs along the upper-right (outer) edge of the arc. It starts at the top edge of the picture in B1, runs down through C3 and D4, and ends where the arc meets the treetops in D5.
+q6 | red or orange | A red-orange band runs along the lower-left (inner) edge of the arc. It starts at the top edge of the picture in A1 and B1, then runs down through B2, B3, C4 and C5 to the arc's foot beside the antenna mast.
+q7 | a sequence of distinct colour bands | 
+q9@B1 | inner edge | In B1 a red-orange band lies along the lower-left edge of the arc, with green in the middle and blue-violet along the upper-right edge.
+q9@D4 | inner edge | In D4 a red-orange band lies along the lower-left edge of the arc, with green in the middle and blue-violet along the upper-right edge.
+q9@D5 | inner edge | In D5 a red-orange band lies along the lower-left edge of the arc as it comes down to the treetops, with blue-violet along its upper-right edge.
+q10 | no second arc | 
+q11 | there is no second arc | 
+q18 | no | 
+
+id: c3
+subtype: flatten
+form: constant
+changes (fact | to | appearance):
+q1 | A1, B1, B2, B3, C3, C4, C5, D5 | A single white arc band crosses the dark blue-grey rain cloud. It enters at the top edge near the A1/B1 border, passes the B1/B2 border, and reaches the B3/C3 border at the top of row 3. It then runs through the upper-right part of C3, through C4, and across C5, ending among the bare treetops at the lower-left corner of D5, just right of the antenna mast.
+q5 | no distinct colour; the arc is the same colour across its width | The upper-right (outer) edge of the arc is the same white as its centre, with no coloured fringe along it.
+q6 | no distinct colour; the arc is the same colour across its width | The lower-left (inner) edge of the arc is the same white as its centre, with no coloured fringe along it.
+q7 | white or nearly colourless | The arc is an even band of white light against the dark blue-grey rain cloud, with no red, green or violet bands across its width.
+q9@B1 | middle of the width | In B1 the arc is a uniform white band; no red band shows at either edge, and the whole width is the same neutral white.
+q9@D4 | middle of the width | D4 shows only dark blue-grey cloud; the white arc passes through the neighbouring cells C4 and C5 and shows no red band.
+q9@D5 | middle of the width | In D5 the white arc reaches the treetops at the cell's lower-left corner as a uniform white band; no red band shows at either edge.
+q10 | no second arc | 
+q11 | there is no second arc | 
+q18 | no | 
+</worlds>
+
+Facts read from the real photograph (id | serves | question | answer):
+<facts>
+q1 | target | Which cells contain part of the brightest coloured arc (the bow) in the sky or spray? | A1, B1, B2, B3, C3, C4, D4, C5, D5
+q2 | x-value | Which cells contain the reddest band of the brightest arc? | B1, B2, C3, D4, D5
+q3 | x-value | Which cells contain the most violet or blue band of the brightest arc? | B2, B3, C4, C5
+q4 | x-value | Which cells contain a green band of the brightest arc? | B2, B3, C3, C4, C5
+q5 | target | Which colour lies along the outer (convex) edge of the brightest arc? | red or orange
+q6 | target | Which colour lies along the inner (concave) edge of the brightest arc? | blue or violet
+q7 | target | What does the brightest arc look like across its width? | a sequence of distinct colour bands
+q10 | paired | Is a second, fainter arc visible outside the brightest arc, running alongside it? | no second arc
+q11 | paired | Which colour lies along the outer (convex) edge of the second, fainter arc? | there is no second arc
+q12 | other-cause | What colour is the light falling on the clouds and the landscape in the picture? | white or neutral daylight
+q13 | other-cause | What is the arc seen against or within? | falling rain or a dark rain cloud
+q14 | other-cause | Are faint pastel bands (pink, purple, green) visible just inside the inner edge of the brightest arc? | unclear
+q15 | other-cause | Which way do the shadows of objects in the scene point, compared with where the arc is? | unclear
+q16 | other-cause | Is the Sun or its glare visible in the picture, and if so where is it compared with the arc? | no sun or glare visible
+q17 | adjacent | How does the sky just inside the brightest arc compare in brightness with the sky just outside it? | unclear
+q18 | paired | Is a mirror image of the arc visible in water lower in the picture? | no
+q19 | exemplar | Along which part of the brightest arc are its colour bands most sharply separated? | unclear
+q8@A1 | target | In this cell, which colour lies along the outer (convex) edge of the arc? | no distinct colour
+q8@B1 | target | In this cell, which colour lies along the outer (convex) edge of the arc? | unclear
+q8@D4 | target | In this cell, which colour lies along the outer (convex) edge of the arc? | unclear
+q8@D5 | target | In this cell, which colour lies along the outer (convex) edge of the arc? | unclear
+q9@B1 | target | In this cell, does the reddest band lie on the outer (convex) edge, the inner (concave) edge, or the middle of the arc's width? | outer edge
+q9@D4 | target | In this cell, does the reddest band lie on the outer (convex) edge, the inner (concave) edge, or the middle of the arc's width? | outer edge
+q9@D5 | target | In this cell, does the reddest band lie on the outer (convex) edge, the inner (concave) edge, or the middle of the arc's width? | outer edge
+</facts>
+
+Source description, by sentence (number | label | sentence):
+<sentences>
+(none)
+</sentences>
+
+Context as drafted (id | source | serves | text):
+<context>
+k1 | stipulation | anomaly-counterfactual, form-counterfactual | The arc is the primary rainbow, standing in falling rain beneath a dark rain cloud on the side of the sky opposite the Sun.
+k2 | stipulation | anomaly-counterfactual, form-counterfactual | It is daytime, and the afternoon Sun stands well above the horizon, lighting the rain with white daylight.
+</context>
+
+The three questions every image of the family will be asked:
+- anomaly question: Question: Taking the image and the context above as true, is the scene shown in the image consistent with established real-world scientific laws?
+- law question: Question: Taking the image and the context above as true, does the scene shown in the image need a law to differ from its real-world form, and if so, which one?
+  options: the law under test and your two distractors, each written as "How [quantity] depends on [variable]", then
+  No law needs to differ: the scene is consistent with every law in its real-world form.
+  None of the above.
+- form question: Question: Taking the image and the context above as true, in the world shown in the image, how does the refractive index of water depend on the wavelength of the light? In the options below, "it" means the refractive index of water and "the variable" means the wavelength of the light.
+  options:
+  A. It stays at one level for every value of the variable, still switched on.
+  B. It keeps decreasing as the variable increases, across the values in the scene.
+  C. It keeps increasing as the variable increases, across the values in the scene.
+  D. None of the above.
+
+Words that must not appear in any context sentence:
+<banned>
+real
+counterfactual
+normal
+modified
+monotonic
+monotonically
+increase
+increases
+increasing
+decrease
+decreases
+decreasing
+constant
+peak
+peaked
+peaks
+trough
+troughs
+single-valley
+step-up
+step-down
+threshold
+saturate
+saturates
+saturating
+saturation
+photograph
+photographs
+photographed
+photographer
+photography
+photo
+photos
+camera
+cameras
+lens
+single exposure
+outside the frame
+framed
+framing
+viewpoint
+snapshot
+Dispersion (wavelength dependence of the refractive index)
+Dispersion
+</banned>
+
+Images: attached, the real image first, then the edited images in the order listed.

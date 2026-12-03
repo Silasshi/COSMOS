@@ -1,0 +1,77 @@
+{
+ "phen_id": "phen-03486",
+ "cid": "c2",
+ "is_real": false,
+ "class": "unverifiable",
+ "why": "fits c1, c2; target questions not read alike: q5, q6",
+ "fits": {
+  "c1": true,
+  "c2": true,
+  "c3": false
+ },
+ "doubts": [
+  {
+   "q": "q5",
+   "question": "Which colour lies along the outer (convex) edge of the brightest arc?",
+   "read": "unclear",
+   "answers": {
+    "claude": "blue or violet",
+    "gpt": "red or orange"
+   },
+   "allowed": [
+    "blue or violet"
+   ]
+  },
+  {
+   "q": "q6",
+   "question": "Which colour lies along the inner (concave) edge of the brightest arc?",
+   "read": "unclear",
+   "answers": {
+    "claude": "red or orange",
+    "gpt": "blue or violet"
+   },
+   "allowed": [
+    "red or orange"
+   ]
+  }
+ ],
+ "target": [
+  {
+   "q": "q5",
+   "question": "Which colour lies along the outer (convex) edge of the brightest arc?",
+   "read": "unclear",
+   "answers": {
+    "claude": "blue or violet",
+    "gpt": "red or orange"
+   },
+   "allowed": [
+    "blue or violet"
+   ]
+  },
+  {
+   "q": "q6",
+   "question": "Which colour lies along the inner (concave) edge of the brightest arc?",
+   "read": "unclear",
+   "answers": {
+    "claude": "red or orange",
+    "gpt": "blue or violet"
+   },
+   "allowed": [
+    "red or orange"
+   ]
+  },
+  {
+   "q": "q7",
+   "question": "What does the brightest arc look like across its width?",
+   "read": "a sequence of distinct colour bands",
+   "answers": {
+    "claude": "a sequence of distinct colour bands",
+    "gpt": "a sequence of distinct colour bands"
+   },
+   "allowed": [
+    "a sequence of distinct colour bands"
+   ]
+  }
+ ],
+ "failed_readers": []
+}

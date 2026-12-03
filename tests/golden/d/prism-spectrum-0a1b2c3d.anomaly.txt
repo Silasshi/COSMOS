@@ -1,0 +1,17 @@
+Assume that the image faithfully shows a scene. The world it shows either follows all scientific laws as they operate in the real world or differs from the real world in exactly one scientific law, while all other laws operate as they do in the real world. The context specifies the conditions of the scene, and any conditions not specified should be assumed to be ordinary for such a scene in the real world.
+
+Context:
+- A beam of sunlight enters the prism from the left of the picture.
+- The room around the prism is dark, and the beam is its only light.
+- The card behind the prism is plain white.
+
+Question: Taking the image and the context above as true, is the scene shown in the image consistent with established real-world scientific laws? Under the conditions the context specifies, the scene is consistent with real-world laws only if those laws would be expected to produce it and not merely permit it.
+
+Options:
+A. Yes, it is consistent.
+B. No, it is inconsistent.
+C. Cannot determine from the image and the context.
+
+Respond in exactly this format, and nothing else:
+<response><answer>...</answer><explanation>...</explanation></response>
+Put only the letter of the chosen option inside <answer>, and three to five sentences explaining it inside <explanation>.

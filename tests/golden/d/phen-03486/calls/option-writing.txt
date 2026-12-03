@@ -1,0 +1,17 @@
+Law under test (the register to match):
+  quantity phrase: the refractive index of water
+  variable phrase: the wavelength of the light
+
+The two other laws (id | description | standard name, if any):
+d1 | How the fraction of light reflected, rather than transmitted, at the inner surface of a drop depends on the angle at which the light meets that surface. | Fresnel equations (reflectance versus angle of incidence)
+d2 | How strongly the air scatters sunlight depending on the wavelength of the light. | Rayleigh scattering
+
+Law question: Question: Taking the image and the context above as true, does the scene shown in the image need a law to differ from its real-world form, and if so, which one?
+
+Marker words that must not appear in any phrase:
+<marker>
+real
+counterfactual
+normal
+modified
+</marker>

@@ -1,0 +1,32 @@
+{
+ "variants": [
+  {
+   "images": [
+    {
+     "sha256": "245aa3c9270c9f019af7f4274d3b1f72ec33124355945247e3ff579157f7f4e6"
+    }
+   ]
+  },
+  {
+   "images": [
+    {
+     "sha256": "540f12798a4bd07c5b91943e1b5760adf951c134e0561e9c8c8c87c9919e9863"
+    }
+   ]
+  },
+  {
+   "images": [
+    {
+     "sha256": "2e63d29303f9278ac975ea1bdffb5b56aa283dc1fb9ca77c095ea8b20a648f93"
+    }
+   ]
+  },
+  {
+   "images": [
+    {
+     "sha256": "ec14ab6efe1663304f6ac09bb6df0a5fa4fc96cffb0c0a81742696cfab2bddfd"
+    }
+   ]
+  }
+ ]
+}

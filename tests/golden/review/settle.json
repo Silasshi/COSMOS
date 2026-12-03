@@ -1,0 +1,416 @@
+[
+ {
+  "phen_id": "phen-01125",
+  "events": [
+   {
+    "event": "version held by the author",
+    "candidate_id": "c2",
+    "why": "the author held this version against the answer"
+   }
+  ],
+  "unsettled": {
+   "phen_id": "phen-01125",
+   "form_id": "",
+   "language": "",
+   "reviewer": "",
+   "submitted": "2026-10-14T21:39:00.123172Z",
+   "submissions": 1,
+   "snapshot": "gpt-image-2.5-sunburst-2026-09-08",
+   "variants": [
+    {
+     "candidate_id": "c1",
+     "is_real": true,
+     "verdict": "works",
+     "state": "live",
+     "image": {
+      "file": "02-editing/c1/1.png",
+      "sha256": "f187e80053a66fd2d03233075b954b4b884befa94553bec56f6e2bc1e1e62448",
+      "k": 1,
+      "generation_id": "req_8258e12a67f547a785a4d8a146aeb031",
+      "served": "gpt-image-2.5-sunburst-2026-09-08"
+     }
+    },
+    {
+     "candidate_id": "c2",
+     "is_real": false,
+     "verdict": "works",
+     "state": "live",
+     "image": {
+      "file": "02-editing/c2/1.png",
+      "sha256": "b7c30707daf3c8ee585ef73ef722cf2936850d74be9341586a3d9265d648b0ff",
+      "k": 1,
+      "generation_id": "req_3d73aa2bacaa4708949c686b168fc4f9",
+      "served": "gpt-image-2.5-sunburst-2026-09-08"
+     }
+    },
+    {
+     "candidate_id": "c3",
+     "is_real": false,
+     "verdict": "works",
+     "state": "live",
+     "image": {
+      "file": "02-editing/c3/1.png",
+      "sha256": "a9ba6a4b86bc46b2f407eab075b480bfd14cc342d63924cacecc7c169f3b4035",
+      "k": 1,
+      "generation_id": "req_2c6387d7bec04d378c83a30812470916",
+      "served": "gpt-image-2.5-sunburst-2026-09-08"
+     },
+     "redrawn": {
+      "accepted_by": "the author, on the recommendations of a model review",
+      "at": "20261017T104043Z",
+      "why": "the judge found the image not fully drawn; drawn again and found drawn"
+     }
+    }
+   ],
+   "scene": "",
+   "held": [],
+   "comment": "",
+   "read": "20261016T120303Z"
+  },
+  "settled": {
+   "phen_id": "phen-01125",
+   "form_id": "",
+   "language": "",
+   "reviewer": "",
+   "submitted": "2026-10-14T21:39:00.123172Z",
+   "submissions": 1,
+   "snapshot": "gpt-image-2.5-sunburst-2026-09-08",
+   "variants": [
+    {
+     "candidate_id": "c1",
+     "is_real": true,
+     "verdict": "works",
+     "state": "live",
+     "image": {
+      "file": "02-editing/c1/1.png",
+      "sha256": "f187e80053a66fd2d03233075b954b4b884befa94553bec56f6e2bc1e1e62448",
+      "k": 1,
+      "generation_id": "req_8258e12a67f547a785a4d8a146aeb031",
+      "served": "gpt-image-2.5-sunburst-2026-09-08"
+     }
+    },
+    {
+     "candidate_id": "c2",
+     "is_real": false,
+     "verdict": "works",
+     "state": "held",
+     "image": {
+      "file": "02-editing/c2/1.png",
+      "sha256": "b7c30707daf3c8ee585ef73ef722cf2936850d74be9341586a3d9265d648b0ff",
+      "k": 1,
+      "generation_id": "req_3d73aa2bacaa4708949c686b168fc4f9",
+      "served": "gpt-image-2.5-sunburst-2026-09-08"
+     },
+     "held_by_author": "the author held this version against the answer"
+    },
+    {
+     "candidate_id": "c3",
+     "is_real": false,
+     "verdict": "works",
+     "state": "live",
+     "image": {
+      "file": "02-editing/c3/1.png",
+      "sha256": "a9ba6a4b86bc46b2f407eab075b480bfd14cc342d63924cacecc7c169f3b4035",
+      "k": 1,
+      "generation_id": "req_2c6387d7bec04d378c83a30812470916",
+      "served": "gpt-image-2.5-sunburst-2026-09-08"
+     },
+     "redrawn": {
+      "accepted_by": "the author, on the recommendations of a model review",
+      "at": "20261017T104043Z",
+      "why": "the judge found the image not fully drawn; drawn again and found drawn"
+     }
+    }
+   ],
+   "scene": "accepted",
+   "held": [
+    "c2"
+   ],
+   "comment": "",
+   "read": "20261016T120303Z"
+  }
+ },
+ {
+  "phen_id": "phen-00032",
+  "events": [
+   {
+    "event": "version accepted by the author",
+    "candidate_id": "c2",
+    "why": "the author accepted this version against the answer"
+   },
+   {
+    "event": "version accepted by the author",
+    "candidate_id": "c3",
+    "why": "the author accepted this version against the answer"
+   }
+  ],
+  "unsettled": {
+   "phen_id": "phen-00032",
+   "form_id": "",
+   "language": "",
+   "reviewer": "",
+   "submitted": "2026-10-14T20:19:41.634909Z",
+   "submissions": 1,
+   "snapshot": "gpt-image-2.5-sunburst-2026-09-08",
+   "variants": [
+    {
+     "candidate_id": "c1",
+     "is_real": true,
+     "verdict": "works",
+     "state": "live",
+     "image": {
+      "file": "02-editing/c1/1.png",
+      "sha256": "c6429bf8763f8c241577622b12840163323f45ddd00bdb359fa6b6bebc11ba33",
+      "k": 1,
+      "generation_id": "req_327e1edf81824f9f98faacfd196add01",
+      "served": "gpt-image-2.5-sunburst-2026-09-08"
+     }
+    },
+    {
+     "candidate_id": "c2",
+     "is_real": false,
+     "verdict": "fails",
+     "state": "held",
+     "image": {
+      "file": "02-editing/c2/1.png",
+      "sha256": "2872a1f5da5bad5faf184af150928ea5874127dcdc5c6f6de53844a75ed87037",
+      "k": 1,
+      "generation_id": "req_e142c490ab34405f966913ed1273b89d",
+      "served": "gpt-image-2.5-sunburst-2026-09-08"
+     }
+    },
+    {
+     "candidate_id": "c3",
+     "is_real": false,
+     "verdict": "fails",
+     "state": "held",
+     "image": {
+      "file": "02-editing/c3/1.png",
+      "sha256": "7357dda4ba907456052d640d3f94028ae7cb72089d6620842c73e4aaad81b0ee",
+      "k": 1,
+      "generation_id": "req_d622424ccaf4479dbb0a4ffb1c244834",
+      "served": "gpt-image-2.5-sunburst-2026-09-08"
+     }
+    }
+   ],
+   "scene": "",
+   "held": [],
+   "comment": "",
+   "read": "20261016T115437Z"
+  },
+  "settled": {
+   "phen_id": "phen-00032",
+   "form_id": "",
+   "language": "",
+   "reviewer": "",
+   "submitted": "2026-10-14T20:19:41.634909Z",
+   "submissions": 1,
+   "snapshot": "gpt-image-2.5-sunburst-2026-09-08",
+   "variants": [
+    {
+     "candidate_id": "c1",
+     "is_real": true,
+     "verdict": "works",
+     "state": "live",
+     "image": {
+      "file": "02-editing/c1/1.png",
+      "sha256": "c6429bf8763f8c241577622b12840163323f45ddd00bdb359fa6b6bebc11ba33",
+      "k": 1,
+      "generation_id": "req_327e1edf81824f9f98faacfd196add01",
+      "served": "gpt-image-2.5-sunburst-2026-09-08"
+     }
+    },
+    {
+     "candidate_id": "c2",
+     "is_real": false,
+     "verdict": "fails",
+     "state": "live",
+     "image": {
+      "file": "02-editing/c2/1.png",
+      "sha256": "2872a1f5da5bad5faf184af150928ea5874127dcdc5c6f6de53844a75ed87037",
+      "k": 1,
+      "generation_id": "req_e142c490ab34405f966913ed1273b89d",
+      "served": "gpt-image-2.5-sunburst-2026-09-08"
+     },
+     "accepted_by_author": "the author accepted this version against the answer"
+    },
+    {
+     "candidate_id": "c3",
+     "is_real": false,
+     "verdict": "fails",
+     "state": "live",
+     "image": {
+      "file": "02-editing/c3/1.png",
+      "sha256": "7357dda4ba907456052d640d3f94028ae7cb72089d6620842c73e4aaad81b0ee",
+      "k": 1,
+      "generation_id": "req_d622424ccaf4479dbb0a4ffb1c244834",
+      "served": "gpt-image-2.5-sunburst-2026-09-08"
+     },
+     "accepted_by_author": "the author accepted this version against the answer"
+    }
+   ],
+   "scene": "accepted",
+   "held": [],
+   "comment": "",
+   "read": "20261016T115437Z"
+  }
+ },
+ {
+  "phen_id": "phen-00099",
+  "events": [],
+  "unsettled": {
+   "phen_id": "phen-00099",
+   "form_id": "",
+   "language": "",
+   "reviewer": "",
+   "submitted": "2026-10-16T23:50:04Z",
+   "submissions": 0,
+   "snapshot": "gpt-image-2.5-sunburst-2026-09-08",
+   "variants": [
+    {
+     "candidate_id": "c1",
+     "is_real": true,
+     "verdict": "works",
+     "state": "live",
+     "image": {
+      "file": "02-editing/c1/1.png",
+      "sha256": "245aa3c9270c9f019af7f4274d3b1f72ec33124355945247e3ff579157f7f4e6",
+      "k": 1,
+      "generation_id": "req_8723ff5253b34a418e4e5586dfec24f1",
+      "served": "gpt-image-2.5-sunburst-2026-09-08"
+     }
+    },
+    {
+     "candidate_id": "c2",
+     "is_real": false,
+     "verdict": "works",
+     "state": "live",
+     "image": {
+      "file": "02-editing/c2/1.png",
+      "sha256": "540f12798a4bd07c5b91943e1b5760adf951c134e0561e9c8c8c87c9919e9863",
+      "k": 1,
+      "generation_id": "req_20aecc28a9f34132888529136042f2a3",
+      "served": "gpt-image-2.5-sunburst-2026-09-08"
+     }
+    },
+    {
+     "candidate_id": "c3",
+     "is_real": false,
+     "verdict": "works",
+     "state": "live",
+     "image": {
+      "file": "02-editing/c3/1.png",
+      "sha256": "2e63d29303f9278ac975ea1bdffb5b56aa283dc1fb9ca77c095ea8b20a648f93",
+      "k": 1,
+      "generation_id": "req_28759c9af6f74841ac9b7fe55295414c",
+      "served": "gpt-image-2.5-sunburst-2026-09-08"
+     },
+     "redrawn": {
+      "accepted_by": "the author, on the recommendations of a model review",
+      "at": "20261030T131853Z",
+      "why": "the images the model review accepted"
+     }
+    },
+    {
+     "candidate_id": "c4",
+     "is_real": false,
+     "verdict": "works",
+     "state": "live",
+     "image": {
+      "file": "02-editing/c4/1.png",
+      "sha256": "ec14ab6efe1663304f6ac09bb6df0a5fa4fc96cffb0c0a81742696cfab2bddfd",
+      "k": 1,
+      "generation_id": "req_83a659cb58d34c67bc90fa8f51489bf5",
+      "served": "gpt-image-2.5-sunburst-2026-09-08"
+     },
+     "redrawn": {
+      "accepted_by": "the author, on the recommendations of a model review",
+      "at": "20261030T131853Z",
+      "why": "the images the model review accepted"
+     }
+    }
+   ],
+   "comment": "",
+   "read": "20261016T235004Z",
+   "scene": "",
+   "held": []
+  },
+  "settled": {
+   "phen_id": "phen-00099",
+   "form_id": "",
+   "language": "",
+   "reviewer": "",
+   "submitted": "2026-10-16T23:50:04Z",
+   "submissions": 0,
+   "snapshot": "gpt-image-2.5-sunburst-2026-09-08",
+   "variants": [
+    {
+     "candidate_id": "c1",
+     "is_real": true,
+     "verdict": "works",
+     "state": "live",
+     "image": {
+      "file": "02-editing/c1/1.png",
+      "sha256": "245aa3c9270c9f019af7f4274d3b1f72ec33124355945247e3ff579157f7f4e6",
+      "k": 1,
+      "generation_id": "req_8723ff5253b34a418e4e5586dfec24f1",
+      "served": "gpt-image-2.5-sunburst-2026-09-08"
+     }
+    },
+    {
+     "candidate_id": "c2",
+     "is_real": false,
+     "verdict": "works",
+     "state": "live",
+     "image": {
+      "file": "02-editing/c2/1.png",
+      "sha256": "540f12798a4bd07c5b91943e1b5760adf951c134e0561e9c8c8c87c9919e9863",
+      "k": 1,
+      "generation_id": "req_20aecc28a9f34132888529136042f2a3",
+      "served": "gpt-image-2.5-sunburst-2026-09-08"
+     }
+    },
+    {
+     "candidate_id": "c3",
+     "is_real": false,
+     "verdict": "works",
+     "state": "live",
+     "image": {
+      "file": "02-editing/c3/1.png",
+      "sha256": "2e63d29303f9278ac975ea1bdffb5b56aa283dc1fb9ca77c095ea8b20a648f93",
+      "k": 1,
+      "generation_id": "req_28759c9af6f74841ac9b7fe55295414c",
+      "served": "gpt-image-2.5-sunburst-2026-09-08"
+     },
+     "redrawn": {
+      "accepted_by": "the author, on the recommendations of a model review",
+      "at": "20261030T131853Z",
+      "why": "the images the model review accepted"
+     }
+    },
+    {
+     "candidate_id": "c4",
+     "is_real": false,
+     "verdict": "works",
+     "state": "live",
+     "image": {
+      "file": "02-editing/c4/1.png",
+      "sha256": "ec14ab6efe1663304f6ac09bb6df0a5fa4fc96cffb0c0a81742696cfab2bddfd",
+      "k": 1,
+      "generation_id": "req_83a659cb58d34c67bc90fa8f51489bf5",
+      "served": "gpt-image-2.5-sunburst-2026-09-08"
+     },
+     "redrawn": {
+      "accepted_by": "the author, on the recommendations of a model review",
+      "at": "20261030T131853Z",
+      "why": "the images the model review accepted"
+     }
+    }
+   ],
+   "comment": "",
+   "read": "20261016T235004Z",
+   "scene": "accepted",
+   "held": []
+  }
+ }
+]

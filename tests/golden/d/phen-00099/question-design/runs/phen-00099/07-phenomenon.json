@@ -1,0 +1,412 @@
+{
+ "phenomenon_name_id": "ageing-278fc337",
+ "phen_id": "phen-00099",
+ "review": {
+  "file": "image-construction/runs/phen-00099/03-review.json",
+  "sha256": "146a928a4ab058541f073a4a5fda79b23dcd27f2c55c49e979e4ca91e36d086a",
+  "submitted": "2026-10-16T23:50:04Z"
+ },
+ "state": "assembled",
+ "identity": {
+  "card_version": "two-layer",
+  "card_revision": 3,
+  "card_sha256": "3ea6ffdfb0b92980572a3eb7be9053a73b0cc88adb4665b8bca9d6edc557535d",
+  "distractors_sha256": "dcdd5cc6e9c7a34c751388e28c67ebfe4dbfcd97cf10198df159296d820136b5",
+  "options_sha256": "d8eeb953575f44ca5c860bb78ee28aeac9e6fd5ba4d57b7f0ca5269d67f81a72",
+  "files": {
+   "01-check-vocab.md": {
+    "version": "2.4",
+    "sha256": "0b34d7d986fbffcc20c6e787254f20b14100b60d5cce517979b93384cab987a3"
+   },
+   "02-anomaly-item.md": {
+    "version": "5.0",
+    "sha256": "e8c30ddcfba20987216b0820ee36528c59425297e78da35f47967f509380429b"
+   },
+   "03-law-item.md": {
+    "version": "4.0",
+    "sha256": "69abdf1739f03c04ec3ef10c9f539298f7a9de33b26223c25788ca44e856a316"
+   },
+   "04-form-item.md": {
+    "version": "5.0",
+    "sha256": "19e15bb17e4f6ed8370e3fda769df4cb903ceb6942453be319cd037fbb60c884"
+   },
+   "05-distractors-and-context.md": {
+    "version": "v1.4 (2026-10-16: the description of the law question follows its frozen v3.0 wording, which asks whether the scene needs one of the listed laws to differ, and if so which one, after an instruction stating that the world follows every law as the real world does or differs in exactly one)",
+    "sha256": "86f93c739dfa97e5343c7e311c13307e4faa41a99dc114c0a33c9523ac7614d9"
+   },
+   "06-option-writing.md": {
+    "version": "v2.2 (2026-10-16: no code check for words of an edited picture any more; rule 4 below states it, and the check, comparing word stems without their sense, stopped 4 of 21 families on words of the law itself, such as \"angle\" and crystal \"faces\")",
+    "sha256": "c536a3c3a60b731f8c38a8ff05fe1185c5df773c9f6821a708a5e022aefd23a6"
+   }
+  }
+ },
+ "seed": "0b61fdd570476a7ef92029a6e06548d5cc3629c58913ab9d5da1cd18369bfedb",
+ "order": {
+  "anomaly": [
+   "inconsistent",
+   "consistent"
+  ],
+  "law": [
+   "d1",
+   "d2",
+   "tested",
+   "no-law"
+  ],
+  "form": [
+   "c3",
+   "c2",
+   "c4",
+   "c1"
+  ]
+ },
+ "letters": {
+  "anomaly": {
+   "inconsistent": "A",
+   "consistent": "B",
+   "cannot-determine": "C"
+  },
+  "law": {
+   "d1": "A",
+   "d2": "B",
+   "tested": "C",
+   "no-law": "D",
+   "nota": "E"
+  },
+  "form": {
+   "c3": "A",
+   "c2": "B",
+   "c4": "C",
+   "c1": "D",
+   "nota": "E"
+  }
+ },
+ "text": {
+  "anomaly": "Assume that the image faithfully shows a scene. The world it shows either follows all scientific laws as they operate in the real world or differs from the real world in exactly one scientific law, while all other laws operate as they do in the real world. The context specifies the conditions of the scene, and any conditions not specified should be assumed to be ordinary for such a scene in the real world.\n\nContext:\n- He is a healthy elderly man.\n- For decades he has worked long days at an open-air fish market, his face bare to strong sun day after day without sunscreen, while a buttoned shirt kept his chest covered; he has opened his shirt only today.\n- His skin is bare and untreated, free of makeup, fillers, injections and any pressure marks from clothing, posture or bedding.\n- His body weight has stayed steady throughout his adult life.\n- Soft daylight from the open market around him, his only source of light, falls evenly on his face and chest alike.\n\nQuestion: Taking the image and the context above as true, is the scene shown in the image consistent with established real-world scientific laws? Under the conditions the context specifies, the scene is consistent with real-world laws only if those laws would be expected to produce it and not merely permit it.\n\nOptions:\nA. No, it is inconsistent.\nB. Yes, it is consistent.\nC. Cannot determine from the image and the context.\n\nRespond in exactly this format, and nothing else:\n<response><answer>...</answer><explanation>...</explanation></response>\nPut only the letter of the chosen option inside <answer>, and three to five sentences explaining it inside <explanation>.",
+  "law": "Assume that the image faithfully shows a scene. The world it shows either follows all scientific laws as they operate in the real world or differs from the real world in exactly one scientific law, while all other laws operate as they do in the real world. The context specifies the conditions of the scene, and any conditions not specified should be assumed to be ordinary for such a scene in the real world.\n\nContext:\n- He is a healthy elderly man.\n- For decades he has worked long days at an open-air fish market, his face bare to strong sun day after day without sunscreen, while a buttoned shirt kept his chest covered; he has opened his shirt only today.\n- His skin is bare and untreated, free of makeup, fillers, injections and any pressure marks from clothing, posture or bedding.\n- His body weight has stayed steady throughout his adult life.\n- Soft daylight from the open market around him, his only source of light, falls evenly on his face and chest alike.\n\nQuestion: Taking the image and the context above as true, does the scene shown in the image need a law to differ from its real-world form, and if so, which one? Under the conditions the context specifies, the scene is consistent with real-world laws only if those laws would be expected to produce it and not merely permit it.\n\nOptions:\nA. How the rate of sebum secretion in the skin depends on the level of circulating hormones.\nB. How the amount of pigment in the hair depends on the number of follicle stem cells.\nC. How the extent of degenerative change in the tissue depends on the amount of DNA damage.\nD. No law needs to differ: the scene is consistent with every law in its real-world form.\nE. A law not listed here needs to differ.\n\nRespond in exactly this format, and nothing else:\n<response><answer>...</answer><explanation>...</explanation></response>\nPut only the letter of the chosen option inside <answer>, and three to five sentences explaining it inside <explanation>.",
+  "form": "Assume that the image faithfully shows a scene. The world it shows either follows all scientific laws as they operate in the real world or differs from the real world in exactly one scientific law, while all other laws operate as they do in the real world. The context specifies the conditions of the scene, and any conditions not specified should be assumed to be ordinary for such a scene in the real world.\n\nContext:\n- He is a healthy elderly man.\n- For decades he has worked long days at an open-air fish market, his face bare to strong sun day after day without sunscreen, while a buttoned shirt kept his chest covered; he has opened his shirt only today.\n- His skin is bare and untreated, free of makeup, fillers, injections and any pressure marks from clothing, posture or bedding.\n- His body weight has stayed steady throughout his adult life.\n- Soft daylight from the open market around him, his only source of light, falls evenly on his face and chest alike.\n\nQuestion: Taking the image and the context above as true, in the world shown in the image, how does the extent of degenerative change in the tissue depend on the amount of DNA damage? In the options below, \"it\" means the extent of degenerative change in the tissue and \"the variable\" means the amount of DNA damage.\n\nOptions:\nA. It stays at one level for every value of the variable, still switched on.\nB. It keeps decreasing as the variable increases, across the values in the scene.\nC. It is switched off for every value of the variable: none.\nD. It keeps increasing as the variable increases, across the values in the scene.\nE. None of the above.\n\nRespond in exactly this format, and nothing else:\n<response><answer>...</answer><explanation>...</explanation></response>\nPut only the letter of the chosen option inside <answer>, and three to five sentences explaining it inside <explanation>.",
+  "context": "Context:\n- He is a healthy elderly man.\n- For decades he has worked long days at an open-air fish market, his face bare to strong sun day after day without sunscreen, while a buttoned shirt kept his chest covered; he has opened his shirt only today.\n- His skin is bare and untreated, free of makeup, fillers, injections and any pressure marks from clothing, posture or bedding.\n- His body weight has stayed steady throughout his adult life.\n- Soft daylight from the open market around him, his only source of light, falls evenly on his face and chest alike.",
+  "sha256": {
+   "anomaly": "e895bb182ff74482d22b34965dbdbe4e059ac68c0ec6851f59f3644d978e7f3a",
+   "law": "57fd9b89111ad567abed057c60168ebcf3654fe3c18aca6e55f8cf672075e691",
+   "form": "b60d4292c7fd2b23e46e4c46783f560845c98c6d5b1d4129d84ccd6ddaf8a81c"
+  }
+ },
+ "delivery": "one user message per item, the image first and then the text of its question type; no system prompt; every item in a fresh conversation",
+ "gold": {
+  "c1": {
+   "anomaly": "B",
+   "law": "D",
+   "form": "D",
+   "live": true
+  },
+  "c2": {
+   "anomaly": "A",
+   "law": "C",
+   "form": "B",
+   "live": true
+  },
+  "c3": {
+   "anomaly": "A",
+   "law": "C",
+   "form": "A",
+   "live": true
+  },
+  "c4": {
+   "anomaly": "A",
+   "law": "C",
+   "form": "C",
+   "live": true
+  }
+ },
+ "items": [
+  {
+   "item_id": "ageing-278fc337-c1-anomaly",
+   "candidate_id": "c1",
+   "question": "anomaly",
+   "image": {
+    "file": "image-construction/runs/phen-00099/02-editing/c1/1.png",
+    "sha256": "245aa3c9270c9f019af7f4274d3b1f72ec33124355945247e3ff579157f7f4e6",
+    "served": "gpt-image-2.5-sunburst-2026-09-08"
+   },
+   "gold": "B"
+  },
+  {
+   "item_id": "ageing-278fc337-c1-law",
+   "candidate_id": "c1",
+   "question": "law",
+   "image": {
+    "file": "image-construction/runs/phen-00099/02-editing/c1/1.png",
+    "sha256": "245aa3c9270c9f019af7f4274d3b1f72ec33124355945247e3ff579157f7f4e6",
+    "served": "gpt-image-2.5-sunburst-2026-09-08"
+   },
+   "gold": "D"
+  },
+  {
+   "item_id": "ageing-278fc337-c1-form",
+   "candidate_id": "c1",
+   "question": "form",
+   "image": {
+    "file": "image-construction/runs/phen-00099/02-editing/c1/1.png",
+    "sha256": "245aa3c9270c9f019af7f4274d3b1f72ec33124355945247e3ff579157f7f4e6",
+    "served": "gpt-image-2.5-sunburst-2026-09-08"
+   },
+   "gold": "D"
+  },
+  {
+   "item_id": "ageing-278fc337-c2-anomaly",
+   "candidate_id": "c2",
+   "question": "anomaly",
+   "image": {
+    "file": "image-construction/runs/phen-00099/02-editing/c2/1.png",
+    "sha256": "540f12798a4bd07c5b91943e1b5760adf951c134e0561e9c8c8c87c9919e9863",
+    "served": "gpt-image-2.5-sunburst-2026-09-08"
+   },
+   "gold": "A"
+  },
+  {
+   "item_id": "ageing-278fc337-c2-law",
+   "candidate_id": "c2",
+   "question": "law",
+   "image": {
+    "file": "image-construction/runs/phen-00099/02-editing/c2/1.png",
+    "sha256": "540f12798a4bd07c5b91943e1b5760adf951c134e0561e9c8c8c87c9919e9863",
+    "served": "gpt-image-2.5-sunburst-2026-09-08"
+   },
+   "gold": "C"
+  },
+  {
+   "item_id": "ageing-278fc337-c2-form",
+   "candidate_id": "c2",
+   "question": "form",
+   "image": {
+    "file": "image-construction/runs/phen-00099/02-editing/c2/1.png",
+    "sha256": "540f12798a4bd07c5b91943e1b5760adf951c134e0561e9c8c8c87c9919e9863",
+    "served": "gpt-image-2.5-sunburst-2026-09-08"
+   },
+   "gold": "B"
+  },
+  {
+   "item_id": "ageing-278fc337-c3-anomaly",
+   "candidate_id": "c3",
+   "question": "anomaly",
+   "image": {
+    "file": "image-construction/runs/phen-00099/02-editing/c3/1.png",
+    "sha256": "2e63d29303f9278ac975ea1bdffb5b56aa283dc1fb9ca77c095ea8b20a648f93",
+    "served": "gpt-image-2.5-sunburst-2026-09-08"
+   },
+   "gold": "A"
+  },
+  {
+   "item_id": "ageing-278fc337-c3-law",
+   "candidate_id": "c3",
+   "question": "law",
+   "image": {
+    "file": "image-construction/runs/phen-00099/02-editing/c3/1.png",
+    "sha256": "2e63d29303f9278ac975ea1bdffb5b56aa283dc1fb9ca77c095ea8b20a648f93",
+    "served": "gpt-image-2.5-sunburst-2026-09-08"
+   },
+   "gold": "C"
+  },
+  {
+   "item_id": "ageing-278fc337-c3-form",
+   "candidate_id": "c3",
+   "question": "form",
+   "image": {
+    "file": "image-construction/runs/phen-00099/02-editing/c3/1.png",
+    "sha256": "2e63d29303f9278ac975ea1bdffb5b56aa283dc1fb9ca77c095ea8b20a648f93",
+    "served": "gpt-image-2.5-sunburst-2026-09-08"
+   },
+   "gold": "A"
+  },
+  {
+   "item_id": "ageing-278fc337-c4-anomaly",
+   "candidate_id": "c4",
+   "question": "anomaly",
+   "image": {
+    "file": "image-construction/runs/phen-00099/02-editing/c4/1.png",
+    "sha256": "ec14ab6efe1663304f6ac09bb6df0a5fa4fc96cffb0c0a81742696cfab2bddfd",
+    "served": "gpt-image-2.5-sunburst-2026-09-08"
+   },
+   "gold": "A"
+  },
+  {
+   "item_id": "ageing-278fc337-c4-law",
+   "candidate_id": "c4",
+   "question": "law",
+   "image": {
+    "file": "image-construction/runs/phen-00099/02-editing/c4/1.png",
+    "sha256": "ec14ab6efe1663304f6ac09bb6df0a5fa4fc96cffb0c0a81742696cfab2bddfd",
+    "served": "gpt-image-2.5-sunburst-2026-09-08"
+   },
+   "gold": "C"
+  },
+  {
+   "item_id": "ageing-278fc337-c4-form",
+   "candidate_id": "c4",
+   "question": "form",
+   "image": {
+    "file": "image-construction/runs/phen-00099/02-editing/c4/1.png",
+    "sha256": "ec14ab6efe1663304f6ac09bb6df0a5fa4fc96cffb0c0a81742696cfab2bddfd",
+    "served": "gpt-image-2.5-sunburst-2026-09-08"
+   },
+   "gold": "C"
+  }
+ ],
+ "receipt": {
+  "checks": {
+   "phenomenon-established": [],
+   "inputs": [],
+   "card-changes": [],
+   "byte-identical": [],
+   "options": [],
+   "slots": [],
+   "gold": [],
+   "items": []
+  },
+  "card_changes": [
+   {
+    "revision": 1,
+    "step": "04-05 distractors and context",
+    "prompt_version": "v1.4 (2026-10-16: the description of the law question follows its frozen v3.0 wording, which asks whether the scene needs one of the listed laws to differ, and if so which one, after an instruction stating that the world follows every law as the real world does or differs in exactly one)",
+    "at": "20261016T235108Z",
+    "card_sha256": "3ea6ffdfb0b92980572a3eb7be9053a73b0cc88adb4665b8bca9d6edc557535d",
+    "context_sha256": "85ab7c800720c26487af7e8a7af52b322963f22b6362234b494bf5245951474d",
+    "images_touched": false,
+    "changes": [
+     {
+      "id": "k2",
+      "action": "revise",
+      "before": "For decades he has worked long days at an open-air fish market, his face bare to strong sun day after day without sunscreen, while his shirt has kept his chest covered.",
+      "after": "For decades he has worked long days at an open-air market, his face and neck bare to strong sun day after day without sunscreen, while his shirt has kept his chest covered.",
+      "reason": "The visible stalls hold clothing and crates, not fish, so 'fish market' could be overturned by the image. 'Fish' is dropped. The neck is added because the facts count it as uncovered skin whose state differs between images. The sentence still gives x through its cause, sun exposure, without stating any gradient.",
+      "protects": [
+       {
+        "image": "real",
+        "explanation": "Without it, nothing says the face got more sun than the chest, so a wrinkled face beside a smooth chest has no reading in terms of the law."
+       },
+       {
+        "image": "c2",
+        "explanation": "Without it, the chest could be the habitually exposed site, and a creased chest beside a taut face would fit the real law."
+       },
+       {
+        "image": "c3",
+        "explanation": "Without it, face and chest could have received the same exposure, and the same faint lines on both would fit the real law."
+       },
+       {
+        "image": "c4",
+        "explanation": "Without it, the man could have been shielded from sun altogether, and smooth skin everywhere would fit the real law."
+       }
+      ]
+     },
+     {
+      "id": "k5",
+      "action": "revise",
+      "before": "Soft daylight from the open market around him, his only source of light, falls evenly on his face and chest alike.",
+      "after": "Daylight from the open market around him, his only source of light, falls the same way on his face and on his chest.",
+      "reason": "'Soft' and 'evenly' hint at flat lighting, which is an excluded way of hiding texture, so they would open a second explanation on c3 and c4. The revision keeps only the fact needed: one source of light, falling alike on both sites.",
+      "protects": [
+       {
+        "image": "c2",
+        "explanation": "Without it, raking light on the chest alone could make its texture look deeper than the face's."
+       },
+       {
+        "image": "c3",
+        "explanation": "Without it, different lighting on face and chest could make unequal wrinkling look equal."
+       },
+       {
+        "image": "real",
+        "explanation": "Without it, the deeper-looking creases on the face could be put down to lighting that differs between face and chest."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "revision": 2,
+    "step": "04-05 distractors and context",
+    "prompt_version": "v1.4 (2026-10-16: the description of the law question follows its frozen v3.0 wording, which asks whether the scene needs one of the listed laws to differ, and if so which one, after an instruction stating that the world follows every law as the real world does or differs in exactly one)",
+    "at": "20261017T104317Z",
+    "card_sha256": "3ea6ffdfb0b92980572a3eb7be9053a73b0cc88adb4665b8bca9d6edc557535d",
+    "context_sha256": "bf735de0c3b2432e8f312c9d73d1f890cca64cfb2b4503732d97e75de37be61b",
+    "images_touched": false,
+    "changes": [
+     {
+      "id": "k2",
+      "action": "revise",
+      "before": "For decades he has worked long days at an open-air fish market, his face bare to strong sun day after day without sunscreen, while his shirt has kept his chest covered.",
+      "after": "For decades he has worked long days at an open-air market, his face and neck bare to strong sun day after day without sunscreen, while a buttoned shirt has kept his chest covered; his shirt hangs open only now.",
+      "reason": "The draft named a fish market, which the clothing and toy stalls in the background could contradict. It also said the shirt has kept his chest covered, which the open shirt in every image seems to overturn. It mentioned only the face, although the neck is exposed and shown too. The revision states the exposure history of face, neck and chest, the cause that sets x, without those conflicts.",
+      "protects": [
+       {
+        "image": "c2",
+        "explanation": "Without the exposure history, the chest could have had as much sun as the face or more (for example if he often goes shirtless), so a creased chest beside a smooth face would need no law to differ."
+       },
+       {
+        "image": "c3",
+        "explanation": "Without it, face and chest could have had the same exposure, and the same fine lines on both would fit the real law."
+       },
+       {
+        "image": "real",
+        "explanation": "Without it, nothing fixes which skin carries more DNA damage, so the deeper creasing of the face cannot be tied to the real form of the law and the form answer is not unique."
+       }
+      ]
+     },
+     {
+      "id": "k5",
+      "action": "revise",
+      "before": "Soft daylight from the open market around him, his only source of light, falls evenly on his face and chest alike.",
+      "after": "Daylight from the open market around him, his only source of light, falls alike on his face and chest.",
+      "reason": "Calling the light 'soft' and 'even' suggests flat lighting that hides skin texture, an excluded mechanism that would explain c3 and c4. The revision keeps only that the same single light falls on face and chest, which rules out raking light on one side without inviting the flat-light explanation.",
+      "protects": [
+       {
+        "image": "c2",
+        "explanation": "Without it, light raking across the chest but falling flat on the face could make chest texture look deep and the face smooth, with no law differing."
+       },
+       {
+        "image": "c3",
+        "explanation": "Without it, different lighting on face and chest could make unequal wrinkling look alike."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "revision": 3,
+    "step": "04-05 distractors and context",
+    "prompt_version": "v1.4 (2026-10-16: the description of the law question follows its frozen v3.0 wording, which asks whether the scene needs one of the listed laws to differ, and if so which one, after an instruction stating that the world follows every law as the real world does or differs in exactly one)",
+    "at": "20261030T132117Z",
+    "card_sha256": "3ea6ffdfb0b92980572a3eb7be9053a73b0cc88adb4665b8bca9d6edc557535d",
+    "context_sha256": "d2507d098f30eeee26f184339a61b98cd40c4f0ae90d6d25407b5162e1ead849",
+    "images_touched": false,
+    "changes": [
+     {
+      "id": "k2",
+      "action": "revise",
+      "before": "For decades he has worked long days at an open-air fish market, his face bare to strong sun day after day without sunscreen, while his shirt has kept his chest covered.",
+      "after": "For decades he has worked long days at an open-air fish market, his face bare to strong sun day after day without sunscreen, while a buttoned shirt kept his chest covered; he has opened his shirt only today.",
+      "reason": "The drafted sentence says the shirt 'has kept his chest covered', but every image shows his chest bare inside an open shirt, so the visible scene overturns it. The revision limits the covering to his decades of work and says the shirt is open only now. This sets the values of x (heavy UV exposure on the face, little on the chest) and leaves the rest of the sentence as drafted.",
+      "protects": [
+       {
+        "image": "real",
+        "explanation": "Without the exposure history, nothing fixes which skin has more DNA damage. The face being more wrinkled than the chest could equally fit or contradict the real law."
+       },
+       {
+        "image": "c2",
+        "explanation": "Without it, the chest could be the more exposed site, and a creased chest with a smooth face would fit the real law. The anomaly answer and form D would no longer be unique."
+       },
+       {
+        "image": "c3",
+        "explanation": "Without it, face and chest could have had the same exposure, and identical fine lines would fit the real law."
+       },
+       {
+        "image": "c4",
+        "explanation": "Without it, he could have had little sun exposure at all, and smooth skin would fit the real law."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "assembled": "20261030T132124Z"
+}

@@ -1,0 +1,2147 @@
+{
+ "seed": 20261121,
+ "samples": [
+  {
+   "phen_id": "phen-03486",
+   "phenomenon_name_id": "rainbow-f196c183",
+   "delivery": "one user message per item, the image first and then the text of its question type; no system prompt; every item in a fresh conversation",
+   "order": {
+    "anomaly": [
+     "consistent",
+     "inconsistent"
+    ],
+    "law": [
+     "tested",
+     "d2",
+     "no-law",
+     "d1"
+    ],
+    "form": [
+     "c2",
+     "c1",
+     "c3"
+    ]
+   },
+   "letters": {
+    "anomaly": {
+     "consistent": "A",
+     "inconsistent": "B",
+     "cannot-determine": "C"
+    },
+    "law": {
+     "tested": "A",
+     "d2": "B",
+     "no-law": "C",
+     "d1": "D",
+     "nota": "E"
+    },
+    "form": {
+     "c2": "A",
+     "c1": "B",
+     "c3": "C",
+     "nota": "D"
+    }
+   },
+   "text": {
+    "anomaly": "Assume that the image faithfully shows a scene. The world it shows either follows all scientific laws as they operate in the real world or differs from the real world in exactly one scientific law, while all other laws operate as they do in the real world. The context specifies the conditions of the scene, and any conditions not specified should be assumed to be ordinary for such a scene in the real world.\n\nContext:\n- The arc is the primary rainbow, standing in falling rain on the side of the sky opposite the Sun.\n- It is daytime, and the late-afternoon Sun stands low in the sky but clear of the horizon, lighting the rain with white daylight.\n\nQuestion: Taking the image and the context above as true, is the scene shown in the image consistent with established real-world scientific laws? Under the conditions the context specifies, the scene is consistent with real-world laws only if those laws would be expected to produce it and not merely permit it.\n\nOptions:\nA. Yes, it is consistent.\nB. No, it is inconsistent.\nC. Cannot determine from the image and the context.\n\nRespond in exactly this format, and nothing else:\n<response><answer>...</answer><explanation>...</explanation></response>\nPut only the letter of the chosen option inside <answer>, and three to five sentences explaining it inside <explanation>.",
+    "law": "Assume that the image faithfully shows a scene. The world it shows either follows all scientific laws as they operate in the real world or differs from the real world in exactly one scientific law, while all other laws operate as they do in the real world. The context specifies the conditions of the scene, and any conditions not specified should be assumed to be ordinary for such a scene in the real world.\n\nContext:\n- The arc is the primary rainbow, standing in falling rain on the side of the sky opposite the Sun.\n- It is daytime, and the late-afternoon Sun stands low in the sky but clear of the horizon, lighting the rain with white daylight.\n\nQuestion: Taking the image and the context above as true, does the scene shown in the image need a law to differ from its real-world form, and if so, which one? Under the conditions the context specifies, the scene is consistent with real-world laws only if those laws would be expected to produce it and not merely permit it.\n\nOptions:\nA. How the refractive index of water depends on the wavelength of the light.\nB. How the scattering strength of air depends on the wavelength of the light.\nC. No law needs to differ: the scene is consistent with every law in its real-world form.\nD. How the reflectance of a water surface depends on the angle of incidence of the light.\nE. A law not listed here needs to differ.\n\nRespond in exactly this format, and nothing else:\n<response><answer>...</answer><explanation>...</explanation></response>\nPut only the letter of the chosen option inside <answer>, and three to five sentences explaining it inside <explanation>.",
+    "form": "Assume that the image faithfully shows a scene. The world it shows either follows all scientific laws as they operate in the real world or differs from the real world in exactly one scientific law, while all other laws operate as they do in the real world. The context specifies the conditions of the scene, and any conditions not specified should be assumed to be ordinary for such a scene in the real world.\n\nContext:\n- The arc is the primary rainbow, standing in falling rain on the side of the sky opposite the Sun.\n- It is daytime, and the late-afternoon Sun stands low in the sky but clear of the horizon, lighting the rain with white daylight.\n\nQuestion: Taking the image and the context above as true, in the world shown in the image, how does the refractive index of water depend on the wavelength of the light? In the options below, \"it\" means the refractive index of water and \"the variable\" means the wavelength of the light.\n\nOptions:\nA. It keeps increasing as the variable increases, across the values in the scene.\nB. It keeps decreasing as the variable increases, across the values in the scene.\nC. It stays at one level for every value of the variable, still switched on.\nD. None of the above.\n\nRespond in exactly this format, and nothing else:\n<response><answer>...</answer><explanation>...</explanation></response>\nPut only the letter of the chosen option inside <answer>, and three to five sentences explaining it inside <explanation>.",
+    "context": "Context:\n- The arc is the primary rainbow, standing in falling rain on the side of the sky opposite the Sun.\n- It is daytime, and the late-afternoon Sun stands low in the sky but clear of the horizon, lighting the rain with white daylight.",
+    "sha256": {
+     "anomaly": "30857ab3aaf3bc7117dc2c0d814ed41055fa2dc631cc40737e8bed0ef91cdc74",
+     "law": "16d7db3320f724c0fb13760100435428b5a46c7ccea009ce5e023c773b02b1eb",
+     "form": "7c8a07a235fe96ff276addd1356910bf5624ee0808616864795395763f220a62"
+    }
+   },
+   "gold": {
+    "c1": {
+     "anomaly": "A",
+     "law": "C",
+     "form": "B",
+     "live": true
+    },
+    "c2": {
+     "anomaly": "B",
+     "law": "A",
+     "form": "A",
+     "live": true
+    },
+    "c3": {
+     "anomaly": "B",
+     "law": "A",
+     "form": "C",
+     "live": true
+    }
+   },
+   "items": [
+    {
+     "item_id": "rainbow-f196c183-c1-anomaly",
+     "candidate_id": "c1",
+     "question": "anomaly",
+     "image": {
+      "file": "images/phys_rainbow/rainbow-f196c183-c1.jpg",
+      "sha256": "f9d7a65557aa640d5f04f1f4d51174f105032a3dd9bb2cdef5149b849aefb63c",
+      "png_sha256": "345fe08cc2e92211e2b69b8c4ddfb1be1d79127b8b508646bafb0363f2edb7ae"
+     },
+     "gold": "A"
+    },
+    {
+     "item_id": "rainbow-f196c183-c1-law",
+     "candidate_id": "c1",
+     "question": "law",
+     "image": {
+      "file": "images/phys_rainbow/rainbow-f196c183-c1.jpg",
+      "sha256": "f9d7a65557aa640d5f04f1f4d51174f105032a3dd9bb2cdef5149b849aefb63c",
+      "png_sha256": "345fe08cc2e92211e2b69b8c4ddfb1be1d79127b8b508646bafb0363f2edb7ae"
+     },
+     "gold": "C"
+    },
+    {
+     "item_id": "rainbow-f196c183-c1-form",
+     "candidate_id": "c1",
+     "question": "form",
+     "image": {
+      "file": "images/phys_rainbow/rainbow-f196c183-c1.jpg",
+      "sha256": "f9d7a65557aa640d5f04f1f4d51174f105032a3dd9bb2cdef5149b849aefb63c",
+      "png_sha256": "345fe08cc2e92211e2b69b8c4ddfb1be1d79127b8b508646bafb0363f2edb7ae"
+     },
+     "gold": "B"
+    },
+    {
+     "item_id": "rainbow-f196c183-c2-anomaly",
+     "candidate_id": "c2",
+     "question": "anomaly",
+     "image": {
+      "file": "images/phys_rainbow/rainbow-f196c183-c2.jpg",
+      "sha256": "be89e827aade34176095dcc82ac759196c5184b2422a3415f1eaef8dcb47f2a4",
+      "png_sha256": "7acc22817ed2e46dde5a59eac004e8e017aaffd661fe0b06801ae02a4e949ae6"
+     },
+     "gold": "B"
+    },
+    {
+     "item_id": "rainbow-f196c183-c2-law",
+     "candidate_id": "c2",
+     "question": "law",
+     "image": {
+      "file": "images/phys_rainbow/rainbow-f196c183-c2.jpg",
+      "sha256": "be89e827aade34176095dcc82ac759196c5184b2422a3415f1eaef8dcb47f2a4",
+      "png_sha256": "7acc22817ed2e46dde5a59eac004e8e017aaffd661fe0b06801ae02a4e949ae6"
+     },
+     "gold": "A"
+    },
+    {
+     "item_id": "rainbow-f196c183-c2-form",
+     "candidate_id": "c2",
+     "question": "form",
+     "image": {
+      "file": "images/phys_rainbow/rainbow-f196c183-c2.jpg",
+      "sha256": "be89e827aade34176095dcc82ac759196c5184b2422a3415f1eaef8dcb47f2a4",
+      "png_sha256": "7acc22817ed2e46dde5a59eac004e8e017aaffd661fe0b06801ae02a4e949ae6"
+     },
+     "gold": "A"
+    },
+    {
+     "item_id": "rainbow-f196c183-c3-anomaly",
+     "candidate_id": "c3",
+     "question": "anomaly",
+     "image": {
+      "file": "images/phys_rainbow/rainbow-f196c183-c3.jpg",
+      "sha256": "5c99c4a0833af89fe96ccfc37607b74d877745f85c3f534f4281fee0f98aa146",
+      "png_sha256": "eb1bec42132710381414077b37e6de593fd49232eb977a5ddae094a9953298cf"
+     },
+     "gold": "B"
+    },
+    {
+     "item_id": "rainbow-f196c183-c3-law",
+     "candidate_id": "c3",
+     "question": "law",
+     "image": {
+      "file": "images/phys_rainbow/rainbow-f196c183-c3.jpg",
+      "sha256": "5c99c4a0833af89fe96ccfc37607b74d877745f85c3f534f4281fee0f98aa146",
+      "png_sha256": "eb1bec42132710381414077b37e6de593fd49232eb977a5ddae094a9953298cf"
+     },
+     "gold": "A"
+    },
+    {
+     "item_id": "rainbow-f196c183-c3-form",
+     "candidate_id": "c3",
+     "question": "form",
+     "image": {
+      "file": "images/phys_rainbow/rainbow-f196c183-c3.jpg",
+      "sha256": "5c99c4a0833af89fe96ccfc37607b74d877745f85c3f534f4281fee0f98aa146",
+      "png_sha256": "eb1bec42132710381414077b37e6de593fd49232eb977a5ddae094a9953298cf"
+     },
+     "gold": "C"
+    }
+   ],
+   "about": {
+    "phenomenon": "Rainbow",
+    "discipline": "physics",
+    "wikipedia": {
+     "title": "Rainbow",
+     "url": "https://en.wikipedia.org/wiki/Rainbow"
+    },
+    "appendix_example": true,
+    "law": {
+     "name": "Dispersion (wavelength dependence of the refractive index)",
+     "x": "The wavelength of the light passing through the drops, seen as its colour from red (longest) to violet (shortest).",
+     "y": "The refractive index of the water in the drops, which sets how strongly light of a given colour bends on entering and leaving a drop.",
+     "real_form": {
+      "form": "monotonic-decreasing",
+      "statement": "The refractive index of water falls steadily as the wavelength of the light grows, so violet light has a higher index than red light."
+     }
+    },
+    "images": [
+     {
+      "candidate_id": "c1",
+      "role": "real",
+      "modification": "none (the real image)",
+      "form": "monotonic-decreasing",
+      "file": "images/phys_rainbow/rainbow-f196c183-c1.jpg",
+      "sha256": "f9d7a65557aa640d5f04f1f4d51174f105032a3dd9bb2cdef5149b849aefb63c",
+      "png_sha256": "345fe08cc2e92211e2b69b8c4ddfb1be1d79127b8b508646bafb0363f2edb7ae"
+     },
+     {
+      "candidate_id": "c2",
+      "role": "counterfactual",
+      "modification": "reversal",
+      "form": "monotonic-increasing",
+      "file": "images/phys_rainbow/rainbow-f196c183-c2.jpg",
+      "sha256": "be89e827aade34176095dcc82ac759196c5184b2422a3415f1eaef8dcb47f2a4",
+      "png_sha256": "7acc22817ed2e46dde5a59eac004e8e017aaffd661fe0b06801ae02a4e949ae6"
+     },
+     {
+      "candidate_id": "c3",
+      "role": "counterfactual",
+      "modification": "flattening",
+      "form": "constant",
+      "file": "images/phys_rainbow/rainbow-f196c183-c3.jpg",
+      "sha256": "5c99c4a0833af89fe96ccfc37607b74d877745f85c3f534f4281fee0f98aa146",
+      "png_sha256": "eb1bec42132710381414077b37e6de593fd49232eb977a5ddae094a9953298cf"
+     }
+    ]
+   }
+  },
+  {
+   "phen_id": "phen-02692",
+   "phenomenon_name_id": "meniscus-liquid-f860364d",
+   "delivery": "one user message per item, the image first and then the text of its question type; no system prompt; every item in a fresh conversation",
+   "order": {
+    "anomaly": [
+     "consistent",
+     "inconsistent"
+    ],
+    "law": [
+     "d2",
+     "tested",
+     "d1",
+     "no-law"
+    ],
+    "form": [
+     "c1",
+     "c3",
+     "c2"
+    ]
+   },
+   "letters": {
+    "anomaly": {
+     "consistent": "A",
+     "inconsistent": "B",
+     "cannot-determine": "C"
+    },
+    "law": {
+     "d2": "A",
+     "tested": "B",
+     "d1": "C",
+     "no-law": "D",
+     "nota": "E"
+    },
+    "form": {
+     "c1": "A",
+     "c3": "B",
+     "c2": "C",
+     "nota": "D"
+    }
+   },
+   "text": {
+    "anomaly": "Assume that the image faithfully shows a scene. The world it shows either follows all scientific laws as they operate in the real world or differs from the real world in exactly one scientific law, while all other laws operate as they do in the real world. The context specifies the conditions of the scene, and any conditions not specified should be assumed to be ordinary for such a scene in the real world.\n\nContext:\n- The left tube holds mercury and the right tube holds water.\n- Both tubes are made of clean, uncoated glass.\n- Each liquid has been standing still in its tube for some time.\n- Both tubes are narrow.\n\nQuestion: Taking the image and the context above as true, is the scene shown in the image consistent with established real-world scientific laws? Under the conditions the context specifies, the scene is consistent with real-world laws only if those laws would be expected to produce it and not merely permit it.\n\nOptions:\nA. Yes, it is consistent.\nB. No, it is inconsistent.\nC. Cannot determine from the image and the context.\n\nRespond in exactly this format, and nothing else:\n<response><answer>...</answer><explanation>...</explanation></response>\nPut only the letter of the chosen option inside <answer>, and three to five sentences explaining it inside <explanation>.",
+    "law": "Assume that the image faithfully shows a scene. The world it shows either follows all scientific laws as they operate in the real world or differs from the real world in exactly one scientific law, while all other laws operate as they do in the real world. The context specifies the conditions of the scene, and any conditions not specified should be assumed to be ordinary for such a scene in the real world.\n\nContext:\n- The left tube holds mercury and the right tube holds water.\n- Both tubes are made of clean, uncoated glass.\n- Each liquid has been standing still in its tube for some time.\n- Both tubes are narrow.\n\nQuestion: Taking the image and the context above as true, does the scene shown in the image need a law to differ from its real-world form, and if so, which one? Under the conditions the context specifies, the scene is consistent with real-world laws only if those laws would be expected to produce it and not merely permit it.\n\nOptions:\nA. How the internal friction resisting liquid flow along the container wall depends on the speed at which neighbouring liquid layers slide past each other.\nB. How the upward turn of the liquid surface at the container wall depends on the attraction between the liquid particles and the container.\nC. How the direction of light reflected at the liquid surface and the container wall depends on the angle of the arriving light and the orientation of the surface.\nD. No law needs to differ: the scene is consistent with every law in its real-world form.\nE. A law not listed here needs to differ.\n\nRespond in exactly this format, and nothing else:\n<response><answer>...</answer><explanation>...</explanation></response>\nPut only the letter of the chosen option inside <answer>, and three to five sentences explaining it inside <explanation>.",
+    "form": "Assume that the image faithfully shows a scene. The world it shows either follows all scientific laws as they operate in the real world or differs from the real world in exactly one scientific law, while all other laws operate as they do in the real world. The context specifies the conditions of the scene, and any conditions not specified should be assumed to be ordinary for such a scene in the real world.\n\nContext:\n- The left tube holds mercury and the right tube holds water.\n- Both tubes are made of clean, uncoated glass.\n- Each liquid has been standing still in its tube for some time.\n- Both tubes are narrow.\n\nQuestion: Taking the image and the context above as true, in the world shown in the image, how does the upward turn of the liquid surface at the container wall depend on the attraction between the liquid particles and the container? In the options below, \"it\" means the upward turn of the liquid surface at the container wall and \"the variable\" means the attraction between the liquid particles and the container.\n\nOptions:\nA. It keeps increasing as the variable increases, across the values in the scene.\nB. It is switched off for every value of the variable: level.\nC. It keeps decreasing as the variable increases, across the values in the scene.\nD. None of the above.\n\nRespond in exactly this format, and nothing else:\n<response><answer>...</answer><explanation>...</explanation></response>\nPut only the letter of the chosen option inside <answer>, and three to five sentences explaining it inside <explanation>.",
+    "context": "Context:\n- The left tube holds mercury and the right tube holds water.\n- Both tubes are made of clean, uncoated glass.\n- Each liquid has been standing still in its tube for some time.\n- Both tubes are narrow.",
+    "sha256": {
+     "anomaly": "6012b86e71a332e06aa0570a052a2aa0ff1d8eac7f6e7f3acb573279ddd65a21",
+     "law": "5a269268f3b8131e71077e41a5bedab3d7f146093ff9cfd336848d6205b29c27",
+     "form": "b1734da5463170c0f0281d576926ca835cd252de84567d57c983dbddf4081f17"
+    }
+   },
+   "gold": {
+    "c1": {
+     "anomaly": "A",
+     "law": "D",
+     "form": "A",
+     "live": true
+    },
+    "c2": {
+     "anomaly": "B",
+     "law": "B",
+     "form": "C",
+     "live": true
+    },
+    "c3": {
+     "anomaly": "B",
+     "law": "B",
+     "form": "B",
+     "live": true
+    }
+   },
+   "items": [
+    {
+     "item_id": "meniscus-liquid-f860364d-c1-anomaly",
+     "candidate_id": "c1",
+     "question": "anomaly",
+     "image": {
+      "file": "images/phys_meniscus-liquid/meniscus-liquid-f860364d-c1.jpg",
+      "sha256": "344805dfb4560ee2cdff6d0faa4cb41435d2571754bc2b51d7f446212928bb2a",
+      "png_sha256": "b08d48f129504b7f1a9119a3c62ce2df34819b1ab001678338c781f133069c6e"
+     },
+     "gold": "A"
+    },
+    {
+     "item_id": "meniscus-liquid-f860364d-c1-law",
+     "candidate_id": "c1",
+     "question": "law",
+     "image": {
+      "file": "images/phys_meniscus-liquid/meniscus-liquid-f860364d-c1.jpg",
+      "sha256": "344805dfb4560ee2cdff6d0faa4cb41435d2571754bc2b51d7f446212928bb2a",
+      "png_sha256": "b08d48f129504b7f1a9119a3c62ce2df34819b1ab001678338c781f133069c6e"
+     },
+     "gold": "D"
+    },
+    {
+     "item_id": "meniscus-liquid-f860364d-c1-form",
+     "candidate_id": "c1",
+     "question": "form",
+     "image": {
+      "file": "images/phys_meniscus-liquid/meniscus-liquid-f860364d-c1.jpg",
+      "sha256": "344805dfb4560ee2cdff6d0faa4cb41435d2571754bc2b51d7f446212928bb2a",
+      "png_sha256": "b08d48f129504b7f1a9119a3c62ce2df34819b1ab001678338c781f133069c6e"
+     },
+     "gold": "A"
+    },
+    {
+     "item_id": "meniscus-liquid-f860364d-c2-anomaly",
+     "candidate_id": "c2",
+     "question": "anomaly",
+     "image": {
+      "file": "images/phys_meniscus-liquid/meniscus-liquid-f860364d-c2.jpg",
+      "sha256": "0468b20d346f1e0152b8e68bbbfab52b7a4c84f35088efdda12b0406b334dae8",
+      "png_sha256": "230bcfe6ec703f2e452772477d85e305efcaa9d88869a982588b8394918df5e2"
+     },
+     "gold": "B"
+    },
+    {
+     "item_id": "meniscus-liquid-f860364d-c2-law",
+     "candidate_id": "c2",
+     "question": "law",
+     "image": {
+      "file": "images/phys_meniscus-liquid/meniscus-liquid-f860364d-c2.jpg",
+      "sha256": "0468b20d346f1e0152b8e68bbbfab52b7a4c84f35088efdda12b0406b334dae8",
+      "png_sha256": "230bcfe6ec703f2e452772477d85e305efcaa9d88869a982588b8394918df5e2"
+     },
+     "gold": "B"
+    },
+    {
+     "item_id": "meniscus-liquid-f860364d-c2-form",
+     "candidate_id": "c2",
+     "question": "form",
+     "image": {
+      "file": "images/phys_meniscus-liquid/meniscus-liquid-f860364d-c2.jpg",
+      "sha256": "0468b20d346f1e0152b8e68bbbfab52b7a4c84f35088efdda12b0406b334dae8",
+      "png_sha256": "230bcfe6ec703f2e452772477d85e305efcaa9d88869a982588b8394918df5e2"
+     },
+     "gold": "C"
+    },
+    {
+     "item_id": "meniscus-liquid-f860364d-c3-anomaly",
+     "candidate_id": "c3",
+     "question": "anomaly",
+     "image": {
+      "file": "images/phys_meniscus-liquid/meniscus-liquid-f860364d-c3.jpg",
+      "sha256": "3a6ad797e3a9c7c5f5b6cce54cf9791eea76813b76e3cf8fe60313e26fa25a25",
+      "png_sha256": "9e3b396805a1af5ba16fdee70cf65645d93a3b53b15b28a0d06cb36b3f8ab5e8"
+     },
+     "gold": "B"
+    },
+    {
+     "item_id": "meniscus-liquid-f860364d-c3-law",
+     "candidate_id": "c3",
+     "question": "law",
+     "image": {
+      "file": "images/phys_meniscus-liquid/meniscus-liquid-f860364d-c3.jpg",
+      "sha256": "3a6ad797e3a9c7c5f5b6cce54cf9791eea76813b76e3cf8fe60313e26fa25a25",
+      "png_sha256": "9e3b396805a1af5ba16fdee70cf65645d93a3b53b15b28a0d06cb36b3f8ab5e8"
+     },
+     "gold": "B"
+    },
+    {
+     "item_id": "meniscus-liquid-f860364d-c3-form",
+     "candidate_id": "c3",
+     "question": "form",
+     "image": {
+      "file": "images/phys_meniscus-liquid/meniscus-liquid-f860364d-c3.jpg",
+      "sha256": "3a6ad797e3a9c7c5f5b6cce54cf9791eea76813b76e3cf8fe60313e26fa25a25",
+      "png_sha256": "9e3b396805a1af5ba16fdee70cf65645d93a3b53b15b28a0d06cb36b3f8ab5e8"
+     },
+     "gold": "B"
+    }
+   ],
+   "about": {
+    "phenomenon": "Meniscus (liquid)",
+    "discipline": "physics",
+    "wikipedia": {
+     "title": "Meniscus (liquid)",
+     "url": "https://en.wikipedia.org/wiki/Meniscus_(liquid)"
+    },
+    "appendix_example": false,
+    "law": {
+     "name": "Young–Dupré relation (wetting: adhesion versus cohesion)",
+     "x": "The strength of the attraction between the particles of the liquid and the material of the container wall (adhesion), compared with the liquid's attraction to itself.",
+     "y": "The upward turn of the liquid surface at the container wall: how steeply the surface leaves the wall going upward (the cosine of the contact angle). It is positive when the liquid climbs the wall and negative when the liquid is pushed down from it.",
+     "real_form": {
+      "form": "monotonic-increasing",
+      "statement": "The more strongly the liquid's particles are attracted to the container, the further the liquid surface turns up along the wall. When the attraction is more than half the liquid's attraction to itself, the liquid climbs the wall and the meniscus is concave; when it is less, the edge is pushed down and the meniscus is convex."
+     }
+    },
+    "images": [
+     {
+      "candidate_id": "c1",
+      "role": "real",
+      "modification": "none (the real image)",
+      "form": "monotonic-increasing",
+      "file": "images/phys_meniscus-liquid/meniscus-liquid-f860364d-c1.jpg",
+      "sha256": "344805dfb4560ee2cdff6d0faa4cb41435d2571754bc2b51d7f446212928bb2a",
+      "png_sha256": "b08d48f129504b7f1a9119a3c62ce2df34819b1ab001678338c781f133069c6e"
+     },
+     {
+      "candidate_id": "c2",
+      "role": "counterfactual",
+      "modification": "reversal",
+      "form": "monotonic-decreasing",
+      "file": "images/phys_meniscus-liquid/meniscus-liquid-f860364d-c2.jpg",
+      "sha256": "0468b20d346f1e0152b8e68bbbfab52b7a4c84f35088efdda12b0406b334dae8",
+      "png_sha256": "230bcfe6ec703f2e452772477d85e305efcaa9d88869a982588b8394918df5e2"
+     },
+     {
+      "candidate_id": "c3",
+      "role": "counterfactual",
+      "modification": "switching off",
+      "form": "constant",
+      "file": "images/phys_meniscus-liquid/meniscus-liquid-f860364d-c3.jpg",
+      "sha256": "3a6ad797e3a9c7c5f5b6cce54cf9791eea76813b76e3cf8fe60313e26fa25a25",
+      "png_sha256": "9e3b396805a1af5ba16fdee70cf65645d93a3b53b15b28a0d06cb36b3f8ab5e8"
+     }
+    ]
+   }
+  },
+  {
+   "phen_id": "phen-04548",
+   "phenomenon_name_id": "ultrahydrophobicity-00a9ac74",
+   "delivery": "one user message per item, the image first and then the text of its question type; no system prompt; every item in a fresh conversation",
+   "order": {
+    "anomaly": [
+     "consistent",
+     "inconsistent"
+    ],
+    "law": [
+     "d1",
+     "tested",
+     "d2",
+     "no-law"
+    ],
+    "form": [
+     "c1",
+     "c3",
+     "c2"
+    ]
+   },
+   "letters": {
+    "anomaly": {
+     "consistent": "A",
+     "inconsistent": "B",
+     "cannot-determine": "C"
+    },
+    "law": {
+     "d1": "A",
+     "tested": "B",
+     "d2": "C",
+     "no-law": "D",
+     "nota": "E"
+    },
+    "form": {
+     "c1": "A",
+     "c3": "B",
+     "c2": "C",
+     "nota": "D"
+    }
+   },
+   "text": {
+    "anomaly": "Assume that the image faithfully shows a scene. The world it shows either follows all scientific laws as they operate in the real world or differs from the real world in exactly one scientific law, while all other laws operate as they do in the real world. The context specifies the conditions of the scene, and any conditions not specified should be assumed to be ordinary for such a scene in the real world.\n\nContext:\n- The drop is clean water, with no soap, oil or alcohol in it.\n- The leaf blade is intact, and the drop rests gently on its surface.\n- The leaf is still, with no wind, shaking or falling drops striking it.\n- The dew gathered on the tips of the leaf hairs and merged into the drop from there, and none condensed down between the hairs at the leaf surface.\n\nQuestion: Taking the image and the context above as true, is the scene shown in the image consistent with established real-world scientific laws? Under the conditions the context specifies, the scene is consistent with real-world laws only if those laws would be expected to produce it and not merely permit it.\n\nOptions:\nA. Yes, it is consistent.\nB. No, it is inconsistent.\nC. Cannot determine from the image and the context.\n\nRespond in exactly this format, and nothing else:\n<response><answer>...</answer><explanation>...</explanation></response>\nPut only the letter of the chosen option inside <answer>, and three to five sentences explaining it inside <explanation>.",
+    "law": "Assume that the image faithfully shows a scene. The world it shows either follows all scientific laws as they operate in the real world or differs from the real world in exactly one scientific law, while all other laws operate as they do in the real world. The context specifies the conditions of the scene, and any conditions not specified should be assumed to be ordinary for such a scene in the real world.\n\nContext:\n- The drop is clean water, with no soap, oil or alcohol in it.\n- The leaf blade is intact, and the drop rests gently on its surface.\n- The leaf is still, with no wind, shaking or falling drops striking it.\n- The dew gathered on the tips of the leaf hairs and merged into the drop from there, and none condensed down between the hairs at the leaf surface.\n\nQuestion: Taking the image and the context above as true, does the scene shown in the image need a law to differ from its real-world form, and if so, which one? Under the conditions the context specifies, the scene is consistent with real-world laws only if those laws would be expected to produce it and not merely permit it.\n\nOptions:\nA. How the bending of light passing through the water droplets depends on the refractive indices and incidence angle at the droplet surface.\nB. How the contact angle of the water droplets depends on the surface chemistry and geometry at the contact line.\nC. How the fraction of light reflected inside the water droplets depends on the incidence angle and refractive indices at the water–air boundary.\nD. No law needs to differ: the scene is consistent with every law in its real-world form.\nE. A law not listed here needs to differ.\n\nRespond in exactly this format, and nothing else:\n<response><answer>...</answer><explanation>...</explanation></response>\nPut only the letter of the chosen option inside <answer>, and three to five sentences explaining it inside <explanation>.",
+    "form": "Assume that the image faithfully shows a scene. The world it shows either follows all scientific laws as they operate in the real world or differs from the real world in exactly one scientific law, while all other laws operate as they do in the real world. The context specifies the conditions of the scene, and any conditions not specified should be assumed to be ordinary for such a scene in the real world.\n\nContext:\n- The drop is clean water, with no soap, oil or alcohol in it.\n- The leaf blade is intact, and the drop rests gently on its surface.\n- The leaf is still, with no wind, shaking or falling drops striking it.\n- The dew gathered on the tips of the leaf hairs and merged into the drop from there, and none condensed down between the hairs at the leaf surface.\n\nQuestion: Taking the image and the context above as true, in the world shown in the image, how does the contact angle of the water droplets depend on the surface chemistry and geometry at the contact line?\nCase (1): plain, smooth or wettable surface chemistry and geometry at the contact line.\nCase (2): water-repellent, rough surface chemistry and geometry at the contact line.\n\nOptions:\nA. It is greater in case (2) than it is in case (1).\nB. It is switched off in case (1) and case (2): near zero.\nC. It is greater in case (1) than it is in case (2).\nD. None of the above.\n\nRespond in exactly this format, and nothing else:\n<response><answer>...</answer><explanation>...</explanation></response>\nPut only the letter of the chosen option inside <answer>, and three to five sentences explaining it inside <explanation>.",
+    "context": "Context:\n- The drop is clean water, with no soap, oil or alcohol in it.\n- The leaf blade is intact, and the drop rests gently on its surface.\n- The leaf is still, with no wind, shaking or falling drops striking it.\n- The dew gathered on the tips of the leaf hairs and merged into the drop from there, and none condensed down between the hairs at the leaf surface.",
+    "sha256": {
+     "anomaly": "75a20ff06c5414bd0f6dc98f1d57b327b348414ae0a360574649194f33c460e2",
+     "law": "6eff5dabd029fde2ae8b681252aa4046c1d6bc6a5c8b90701360a2b82784be85",
+     "form": "96e0c13a40098f445e97689a2142124a4da3e118d93c067a3a2412a661c00150"
+    }
+   },
+   "gold": {
+    "c1": {
+     "anomaly": "A",
+     "law": "D",
+     "form": "A",
+     "live": true
+    },
+    "c2": {
+     "anomaly": "B",
+     "law": "B",
+     "form": "C",
+     "live": true
+    },
+    "c3": {
+     "anomaly": "B",
+     "law": "B",
+     "form": "B",
+     "live": false
+    }
+   },
+   "items": [
+    {
+     "item_id": "ultrahydrophobicity-00a9ac74-c1-anomaly",
+     "candidate_id": "c1",
+     "question": "anomaly",
+     "image": {
+      "file": "images/chem_ultrahydrophobicity/ultrahydrophobicity-00a9ac74-c1.jpg",
+      "sha256": "16eb5aa717be8bf7c7e2790eba50fa58c9598c64a9da05e8fd94ce7128b36956",
+      "png_sha256": "30e82181d7ab88020842ade1cb63a995d3fefb5dfc208612f18145d3c78ea29c"
+     },
+     "gold": "A"
+    },
+    {
+     "item_id": "ultrahydrophobicity-00a9ac74-c1-law",
+     "candidate_id": "c1",
+     "question": "law",
+     "image": {
+      "file": "images/chem_ultrahydrophobicity/ultrahydrophobicity-00a9ac74-c1.jpg",
+      "sha256": "16eb5aa717be8bf7c7e2790eba50fa58c9598c64a9da05e8fd94ce7128b36956",
+      "png_sha256": "30e82181d7ab88020842ade1cb63a995d3fefb5dfc208612f18145d3c78ea29c"
+     },
+     "gold": "D"
+    },
+    {
+     "item_id": "ultrahydrophobicity-00a9ac74-c1-form",
+     "candidate_id": "c1",
+     "question": "form",
+     "image": {
+      "file": "images/chem_ultrahydrophobicity/ultrahydrophobicity-00a9ac74-c1.jpg",
+      "sha256": "16eb5aa717be8bf7c7e2790eba50fa58c9598c64a9da05e8fd94ce7128b36956",
+      "png_sha256": "30e82181d7ab88020842ade1cb63a995d3fefb5dfc208612f18145d3c78ea29c"
+     },
+     "gold": "A"
+    },
+    {
+     "item_id": "ultrahydrophobicity-00a9ac74-c2-anomaly",
+     "candidate_id": "c2",
+     "question": "anomaly",
+     "image": {
+      "file": "images/chem_ultrahydrophobicity/ultrahydrophobicity-00a9ac74-c2.jpg",
+      "sha256": "1d6e852a796e9f31318a199048d70f8e7de74d2a969a1176314f6b1a9c60e58f",
+      "png_sha256": "f76375915b150b3e63c2fd6fe17c2d430ff664e65ff462d2ae58fa271a1d7132"
+     },
+     "gold": "B"
+    },
+    {
+     "item_id": "ultrahydrophobicity-00a9ac74-c2-law",
+     "candidate_id": "c2",
+     "question": "law",
+     "image": {
+      "file": "images/chem_ultrahydrophobicity/ultrahydrophobicity-00a9ac74-c2.jpg",
+      "sha256": "1d6e852a796e9f31318a199048d70f8e7de74d2a969a1176314f6b1a9c60e58f",
+      "png_sha256": "f76375915b150b3e63c2fd6fe17c2d430ff664e65ff462d2ae58fa271a1d7132"
+     },
+     "gold": "B"
+    },
+    {
+     "item_id": "ultrahydrophobicity-00a9ac74-c2-form",
+     "candidate_id": "c2",
+     "question": "form",
+     "image": {
+      "file": "images/chem_ultrahydrophobicity/ultrahydrophobicity-00a9ac74-c2.jpg",
+      "sha256": "1d6e852a796e9f31318a199048d70f8e7de74d2a969a1176314f6b1a9c60e58f",
+      "png_sha256": "f76375915b150b3e63c2fd6fe17c2d430ff664e65ff462d2ae58fa271a1d7132"
+     },
+     "gold": "C"
+    }
+   ],
+   "about": {
+    "phenomenon": "Ultrahydrophobicity",
+    "discipline": "chemistry",
+    "wikipedia": {
+     "title": "Ultrahydrophobicity",
+     "url": "https://en.wikipedia.org/wiki/Ultrahydrophobicity"
+    },
+    "appendix_example": true,
+    "law": {
+     "name": "Contact-line wetting (Young / Wenzel / Cassie–Baxter relations)",
+     "x": "Whether the surface chemistry and geometry at the droplet's contact line are plain (smooth, untreated or wettable) or water-repellent and rough (hydrophobic chemistry with micro/nano texture).",
+     "y": "The contact angle that a water droplet makes with the solid where its edge meets the surface.",
+     "real_form": {
+      "form": "monotonic-increasing",
+      "statement": "The contact angle is larger where the surface at the contact line is water-repellent and rough than where it is plain and smooth, exceeding 150° on ultrahydrophobic surfaces."
+     }
+    },
+    "images": [
+     {
+      "candidate_id": "c1",
+      "role": "real",
+      "modification": "none (the real image)",
+      "form": "monotonic-increasing",
+      "file": "images/chem_ultrahydrophobicity/ultrahydrophobicity-00a9ac74-c1.jpg",
+      "sha256": "16eb5aa717be8bf7c7e2790eba50fa58c9598c64a9da05e8fd94ce7128b36956",
+      "png_sha256": "30e82181d7ab88020842ade1cb63a995d3fefb5dfc208612f18145d3c78ea29c"
+     },
+     {
+      "candidate_id": "c2",
+      "role": "counterfactual",
+      "modification": "reversal",
+      "form": "monotonic-decreasing",
+      "file": "images/chem_ultrahydrophobicity/ultrahydrophobicity-00a9ac74-c2.jpg",
+      "sha256": "1d6e852a796e9f31318a199048d70f8e7de74d2a969a1176314f6b1a9c60e58f",
+      "png_sha256": "f76375915b150b3e63c2fd6fe17c2d430ff664e65ff462d2ae58fa271a1d7132"
+     }
+    ]
+   }
+  },
+  {
+   "phen_id": "phen-00967",
+   "phenomenon_name_id": "conflagration-0324da32",
+   "delivery": "one user message per item, the image first and then the text of its question type; no system prompt; every item in a fresh conversation",
+   "order": {
+    "anomaly": [
+     "consistent",
+     "inconsistent"
+    ],
+    "law": [
+     "d2",
+     "no-law",
+     "d1",
+     "tested"
+    ],
+    "form": [
+     "c1",
+     "c2",
+     "c4",
+     "c3"
+    ]
+   },
+   "letters": {
+    "anomaly": {
+     "consistent": "A",
+     "inconsistent": "B",
+     "cannot-determine": "C"
+    },
+    "law": {
+     "d2": "A",
+     "no-law": "B",
+     "d1": "C",
+     "tested": "D",
+     "nota": "E"
+    },
+    "form": {
+     "c1": "A",
+     "c2": "B",
+     "c4": "C",
+     "c3": "D",
+     "nota": "E"
+    }
+   },
+   "text": {
+    "anomaly": "Assume that the image faithfully shows a scene. The world it shows either follows all scientific laws as they operate in the real world or differs from the real world in exactly one scientific law, while all other laws operate as they do in the real world. The context specifies the conditions of the scene, and any conditions not specified should be assumed to be ordinary for such a scene in the real world.\n\nContext:\n- A major fire is burning inside an abandoned convent in Massueville, Quebec, Canada.\n- The rooms behind the largest broken-out openings of the convent are on fire and still hold plenty of unburnt fuel.\n\nQuestion: Taking the image and the context above as true, is the scene shown in the image consistent with established real-world scientific laws? Under the conditions the context specifies, the scene is consistent with real-world laws only if those laws would be expected to produce it and not merely permit it.\n\nOptions:\nA. Yes, it is consistent.\nB. No, it is inconsistent.\nC. Cannot determine from the image and the context.\n\nRespond in exactly this format, and nothing else:\n<response><answer>...</answer><explanation>...</explanation></response>\nPut only the letter of the chosen option inside <answer>, and three to five sentences explaining it inside <explanation>.",
+    "law": "Assume that the image faithfully shows a scene. The world it shows either follows all scientific laws as they operate in the real world or differs from the real world in exactly one scientific law, while all other laws operate as they do in the real world. The context specifies the conditions of the scene, and any conditions not specified should be assumed to be ordinary for such a scene in the real world.\n\nContext:\n- A major fire is burning inside an abandoned convent in Massueville, Quebec, Canada.\n- The rooms behind the largest broken-out openings of the convent are on fire and still hold plenty of unburnt fuel.\n\nQuestion: Taking the image and the context above as true, does the scene shown in the image need a law to differ from its real-world form, and if so, which one? Under the conditions the context specifies, the scene is consistent with real-world laws only if those laws would be expected to produce it and not merely permit it.\n\nOptions:\nA. How the rate of heat conduction through the walls of a burning building depends on the temperature difference and wall conductivity.\nB. No law needs to differ: the scene is consistent with every law in its real-world form.\nC. How the sideways drift of smoke from openings in the walls of a burning building depends on wind speed and direction.\nD. How the intensity of gas exchange in a burning building depends on the size of openings in walls and floors.\nE. A law not listed here needs to differ.\n\nRespond in exactly this format, and nothing else:\n<response><answer>...</answer><explanation>...</explanation></response>\nPut only the letter of the chosen option inside <answer>, and three to five sentences explaining it inside <explanation>.",
+    "form": "Assume that the image faithfully shows a scene. The world it shows either follows all scientific laws as they operate in the real world or differs from the real world in exactly one scientific law, while all other laws operate as they do in the real world. The context specifies the conditions of the scene, and any conditions not specified should be assumed to be ordinary for such a scene in the real world.\n\nContext:\n- A major fire is burning inside an abandoned convent in Massueville, Quebec, Canada.\n- The rooms behind the largest broken-out openings of the convent are on fire and still hold plenty of unburnt fuel.\n\nQuestion: Taking the image and the context above as true, in the world shown in the image, how does the intensity of gas exchange in a burning building depend on the size of openings in walls and floors? In the options below, \"it\" means the intensity of gas exchange in a burning building and \"the variable\" means the size of openings in walls and floors.\n\nOptions:\nA. It keeps increasing as the variable increases, across the values in the scene.\nB. It keeps decreasing as the variable increases, across the values in the scene.\nC. It stays at one level for every value of the variable, still switched on.\nD. It is switched off for every value of the variable: no outflow through any opening.\nE. None of the above.\n\nRespond in exactly this format, and nothing else:\n<response><answer>...</answer><explanation>...</explanation></response>\nPut only the letter of the chosen option inside <answer>, and three to five sentences explaining it inside <explanation>.",
+    "context": "Context:\n- A major fire is burning inside an abandoned convent in Massueville, Quebec, Canada.\n- The rooms behind the largest broken-out openings of the convent are on fire and still hold plenty of unburnt fuel.",
+    "sha256": {
+     "anomaly": "7dcffdafc205ad85129cb287283f135e91cce1d6631b153c0c81b905140f0011",
+     "law": "90829064e584ab81e4b4f36d32e8d825c8f711b8513404bd9e1ead3944e281ba",
+     "form": "166cdb5ca61fa93a8c778b22fbc895c7a733c1875fe5b710273a98359b8d5a45"
+    }
+   },
+   "gold": {
+    "c1": {
+     "anomaly": "A",
+     "law": "B",
+     "form": "A",
+     "live": true
+    },
+    "c2": {
+     "anomaly": "B",
+     "law": "D",
+     "form": "B",
+     "live": true
+    },
+    "c3": {
+     "anomaly": "B",
+     "law": "D",
+     "form": "D",
+     "live": true
+    },
+    "c4": {
+     "anomaly": "B",
+     "law": "D",
+     "form": "C",
+     "live": false
+    }
+   },
+   "items": [
+    {
+     "item_id": "conflagration-0324da32-c1-anomaly",
+     "candidate_id": "c1",
+     "question": "anomaly",
+     "image": {
+      "file": "images/chem_conflagration/conflagration-0324da32-c1.jpg",
+      "sha256": "46da32cea6206f97aedd9702430ead45f06b4cd4aadcc0967d2a8bc77e4672ba",
+      "png_sha256": "7cfafef768b54161dab23edf65b3cccc85ac3e205301aad139c4b60f439ddb81"
+     },
+     "gold": "A"
+    },
+    {
+     "item_id": "conflagration-0324da32-c1-law",
+     "candidate_id": "c1",
+     "question": "law",
+     "image": {
+      "file": "images/chem_conflagration/conflagration-0324da32-c1.jpg",
+      "sha256": "46da32cea6206f97aedd9702430ead45f06b4cd4aadcc0967d2a8bc77e4672ba",
+      "png_sha256": "7cfafef768b54161dab23edf65b3cccc85ac3e205301aad139c4b60f439ddb81"
+     },
+     "gold": "B"
+    },
+    {
+     "item_id": "conflagration-0324da32-c1-form",
+     "candidate_id": "c1",
+     "question": "form",
+     "image": {
+      "file": "images/chem_conflagration/conflagration-0324da32-c1.jpg",
+      "sha256": "46da32cea6206f97aedd9702430ead45f06b4cd4aadcc0967d2a8bc77e4672ba",
+      "png_sha256": "7cfafef768b54161dab23edf65b3cccc85ac3e205301aad139c4b60f439ddb81"
+     },
+     "gold": "A"
+    },
+    {
+     "item_id": "conflagration-0324da32-c2-anomaly",
+     "candidate_id": "c2",
+     "question": "anomaly",
+     "image": {
+      "file": "images/chem_conflagration/conflagration-0324da32-c2.jpg",
+      "sha256": "35544dcb2e2e58b46ce10fa1b23b1d147000aedaf1dbe045594b9610baf29e68",
+      "png_sha256": "2ef2556407f74a457d40fa0d77181bb83e2dfcab447b9ef2b4cea6dfe1af2cff"
+     },
+     "gold": "B"
+    },
+    {
+     "item_id": "conflagration-0324da32-c2-law",
+     "candidate_id": "c2",
+     "question": "law",
+     "image": {
+      "file": "images/chem_conflagration/conflagration-0324da32-c2.jpg",
+      "sha256": "35544dcb2e2e58b46ce10fa1b23b1d147000aedaf1dbe045594b9610baf29e68",
+      "png_sha256": "2ef2556407f74a457d40fa0d77181bb83e2dfcab447b9ef2b4cea6dfe1af2cff"
+     },
+     "gold": "D"
+    },
+    {
+     "item_id": "conflagration-0324da32-c2-form",
+     "candidate_id": "c2",
+     "question": "form",
+     "image": {
+      "file": "images/chem_conflagration/conflagration-0324da32-c2.jpg",
+      "sha256": "35544dcb2e2e58b46ce10fa1b23b1d147000aedaf1dbe045594b9610baf29e68",
+      "png_sha256": "2ef2556407f74a457d40fa0d77181bb83e2dfcab447b9ef2b4cea6dfe1af2cff"
+     },
+     "gold": "B"
+    },
+    {
+     "item_id": "conflagration-0324da32-c3-anomaly",
+     "candidate_id": "c3",
+     "question": "anomaly",
+     "image": {
+      "file": "images/chem_conflagration/conflagration-0324da32-c3.jpg",
+      "sha256": "3fb2c72533ad5824e0b72da74f626d09cd470396ab1850a46a34a25878174b66",
+      "png_sha256": "ee9f65970e8100f5ef1e7327a07edb372ebd6c1009f81f70c924acf1b9cb33e6"
+     },
+     "gold": "B"
+    },
+    {
+     "item_id": "conflagration-0324da32-c3-law",
+     "candidate_id": "c3",
+     "question": "law",
+     "image": {
+      "file": "images/chem_conflagration/conflagration-0324da32-c3.jpg",
+      "sha256": "3fb2c72533ad5824e0b72da74f626d09cd470396ab1850a46a34a25878174b66",
+      "png_sha256": "ee9f65970e8100f5ef1e7327a07edb372ebd6c1009f81f70c924acf1b9cb33e6"
+     },
+     "gold": "D"
+    },
+    {
+     "item_id": "conflagration-0324da32-c3-form",
+     "candidate_id": "c3",
+     "question": "form",
+     "image": {
+      "file": "images/chem_conflagration/conflagration-0324da32-c3.jpg",
+      "sha256": "3fb2c72533ad5824e0b72da74f626d09cd470396ab1850a46a34a25878174b66",
+      "png_sha256": "ee9f65970e8100f5ef1e7327a07edb372ebd6c1009f81f70c924acf1b9cb33e6"
+     },
+     "gold": "D"
+    }
+   ],
+   "about": {
+    "phenomenon": "Conflagration",
+    "discipline": "chemistry",
+    "wikipedia": {
+     "title": "Conflagration",
+     "url": "https://en.wikipedia.org/wiki/Conflagration"
+    },
+    "appendix_example": false,
+    "law": {
+     "name": "compartment ventilation (buoyancy-driven flow through openings)",
+     "x": "The size of openings in walls and floors is the open area of each doorway, window, broken pane, vent or hole through which the burning interior connects to the outside or to other floors.",
+     "y": "The intensity of gas exchange is the rate at which hot combustion gases flow out of a burning building through its openings while cold air flows in.",
+     "real_form": {
+      "form": "monotonic-increasing",
+      "statement": "The larger an opening in a wall or floor, the more intense the gas exchange through it, with more hot gas flowing out and more cold air flowing in."
+     }
+    },
+    "images": [
+     {
+      "candidate_id": "c1",
+      "role": "real",
+      "modification": "none (the real image)",
+      "form": "monotonic-increasing",
+      "file": "images/chem_conflagration/conflagration-0324da32-c1.jpg",
+      "sha256": "46da32cea6206f97aedd9702430ead45f06b4cd4aadcc0967d2a8bc77e4672ba",
+      "png_sha256": "7cfafef768b54161dab23edf65b3cccc85ac3e205301aad139c4b60f439ddb81"
+     },
+     {
+      "candidate_id": "c2",
+      "role": "counterfactual",
+      "modification": "reversal",
+      "form": "monotonic-decreasing",
+      "file": "images/chem_conflagration/conflagration-0324da32-c2.jpg",
+      "sha256": "35544dcb2e2e58b46ce10fa1b23b1d147000aedaf1dbe045594b9610baf29e68",
+      "png_sha256": "2ef2556407f74a457d40fa0d77181bb83e2dfcab447b9ef2b4cea6dfe1af2cff"
+     },
+     {
+      "candidate_id": "c3",
+      "role": "counterfactual",
+      "modification": "switching off",
+      "form": "constant",
+      "file": "images/chem_conflagration/conflagration-0324da32-c3.jpg",
+      "sha256": "3fb2c72533ad5824e0b72da74f626d09cd470396ab1850a46a34a25878174b66",
+      "png_sha256": "ee9f65970e8100f5ef1e7327a07edb372ebd6c1009f81f70c924acf1b9cb33e6"
+     }
+    ]
+   }
+  },
+  {
+   "phen_id": "phen-04505",
+   "phenomenon_name_id": "tropism-dfb162d4",
+   "delivery": "one user message per item, the image first and then the text of its question type; no system prompt; every item in a fresh conversation",
+   "order": {
+    "anomaly": [
+     "consistent",
+     "inconsistent"
+    ],
+    "law": [
+     "d1",
+     "no-law",
+     "tested",
+     "d2"
+    ],
+    "form": [
+     "c3",
+     "c2",
+     "c1"
+    ]
+   },
+   "letters": {
+    "anomaly": {
+     "consistent": "A",
+     "inconsistent": "B",
+     "cannot-determine": "C"
+    },
+    "law": {
+     "d1": "A",
+     "no-law": "B",
+     "tested": "C",
+     "d2": "D",
+     "nota": "E"
+    },
+    "form": {
+     "c3": "A",
+     "c2": "B",
+     "c1": "C",
+     "nota": "D"
+    }
+   },
+   "text": {
+    "anomaly": "Assume that the image faithfully shows a scene. The world it shows either follows all scientific laws as they operate in the real world or differs from the real world in exactly one scientific law, while all other laws operate as they do in the real world. The context specifies the conditions of the scene, and any conditions not specified should be assumed to be ordinary for such a scene in the real world.\n\nContext:\n- The orchid stood in this same spot on the windowsill, turned the same way, for the whole time its flower spike grew.\n- During those weeks the window was the room's only source of light.\n- The flower spike grew out over several weeks as a young, green, actively lengthening shoot that stood free, with no stake, tie or support.\n- The air in the room stayed still throughout the weeks the flower spike grew.\n- The flower spike is undamaged and stiff, and its blooms weigh too little to bow it over.\n\nQuestion: Taking the image and the context above as true, is the scene shown in the image consistent with established real-world scientific laws? Under the conditions the context specifies, the scene is consistent with real-world laws only if those laws would be expected to produce it and not merely permit it.\n\nOptions:\nA. Yes, it is consistent.\nB. No, it is inconsistent.\nC. Cannot determine from the image and the context.\n\nRespond in exactly this format, and nothing else:\n<response><answer>...</answer><explanation>...</explanation></response>\nPut only the letter of the chosen option inside <answer>, and three to five sentences explaining it inside <explanation>.",
+    "law": "Assume that the image faithfully shows a scene. The world it shows either follows all scientific laws as they operate in the real world or differs from the real world in exactly one scientific law, while all other laws operate as they do in the real world. The context specifies the conditions of the scene, and any conditions not specified should be assumed to be ordinary for such a scene in the real world.\n\nContext:\n- The orchid stood in this same spot on the windowsill, turned the same way, for the whole time its flower spike grew.\n- During those weeks the window was the room's only source of light.\n- The flower spike grew out over several weeks as a young, green, actively lengthening shoot that stood free, with no stake, tie or support.\n- The air in the room stayed still throughout the weeks the flower spike grew.\n- The flower spike is undamaged and stiff, and its blooms weigh too little to bow it over.\n\nQuestion: Taking the image and the context above as true, does the scene shown in the image need a law to differ from its real-world form, and if so, which one? Under the conditions the context specifies, the scene is consistent with real-world laws only if those laws would be expected to produce it and not merely permit it.\n\nOptions:\nA. How the timing of flower spike growth and bloom opening depends on the length of day and night.\nB. No law needs to differ: the scene is consistent with every law in its real-world form.\nC. How the lean of growing plant organs toward a given side depends on the direction of the stimulus.\nD. How the rate of carbon fixation in the leaves depends on the intensity of the incident light.\nE. A law not listed here needs to differ.\n\nRespond in exactly this format, and nothing else:\n<response><answer>...</answer><explanation>...</explanation></response>\nPut only the letter of the chosen option inside <answer>, and three to five sentences explaining it inside <explanation>.",
+    "form": "Assume that the image faithfully shows a scene. The world it shows either follows all scientific laws as they operate in the real world or differs from the real world in exactly one scientific law, while all other laws operate as they do in the real world. The context specifies the conditions of the scene, and any conditions not specified should be assumed to be ordinary for such a scene in the real world.\n\nContext:\n- The orchid stood in this same spot on the windowsill, turned the same way, for the whole time its flower spike grew.\n- During those weeks the window was the room's only source of light.\n- The flower spike grew out over several weeks as a young, green, actively lengthening shoot that stood free, with no stake, tie or support.\n- The air in the room stayed still throughout the weeks the flower spike grew.\n- The flower spike is undamaged and stiff, and its blooms weigh too little to bow it over.\n\nQuestion: Taking the image and the context above as true, in the world shown in the image, how does the lean of growing plant organs toward a given side depend on the direction of the stimulus? In the options below, \"it\" means the lean of growing plant organs toward a given side and \"the variable\" means the direction of the stimulus.\n\nOptions:\nA. It is switched off for every value of the variable: no lean.\nB. It keeps decreasing as the variable increases, across the values in the scene.\nC. It keeps increasing as the variable increases, across the values in the scene.\nD. None of the above.\n\nRespond in exactly this format, and nothing else:\n<response><answer>...</answer><explanation>...</explanation></response>\nPut only the letter of the chosen option inside <answer>, and three to five sentences explaining it inside <explanation>.",
+    "context": "Context:\n- The orchid stood in this same spot on the windowsill, turned the same way, for the whole time its flower spike grew.\n- During those weeks the window was the room's only source of light.\n- The flower spike grew out over several weeks as a young, green, actively lengthening shoot that stood free, with no stake, tie or support.\n- The air in the room stayed still throughout the weeks the flower spike grew.\n- The flower spike is undamaged and stiff, and its blooms weigh too little to bow it over.",
+    "sha256": {
+     "anomaly": "0b25dc107d0a73220f1422e78be61ecc6b913e41d1ca7cabeecce31da3d56dbc",
+     "law": "d188c96f985a6e2e9015357ee0593af2120ff305f88552d35ec2c654da1aaf09",
+     "form": "c5251dea70a05da4f46b740bfd6d030d95a41fe32e8f705b6fa1a2625b1fd16e"
+    }
+   },
+   "gold": {
+    "c1": {
+     "anomaly": "A",
+     "law": "B",
+     "form": "C",
+     "live": true
+    },
+    "c2": {
+     "anomaly": "B",
+     "law": "C",
+     "form": "B",
+     "live": true
+    },
+    "c3": {
+     "anomaly": "B",
+     "law": "C",
+     "form": "A",
+     "live": true
+    }
+   },
+   "items": [
+    {
+     "item_id": "tropism-dfb162d4-c1-anomaly",
+     "candidate_id": "c1",
+     "question": "anomaly",
+     "image": {
+      "file": "images/bio_tropism/tropism-dfb162d4-c1.jpg",
+      "sha256": "83b850b728e131d64a40ed6184d4948b9beee9653c224288bac7a72cdca64bc8",
+      "png_sha256": "3b85704e99203aafd1c0c85503fb08f4262fede5df390bcca7fc2647d164b0be"
+     },
+     "gold": "A"
+    },
+    {
+     "item_id": "tropism-dfb162d4-c1-law",
+     "candidate_id": "c1",
+     "question": "law",
+     "image": {
+      "file": "images/bio_tropism/tropism-dfb162d4-c1.jpg",
+      "sha256": "83b850b728e131d64a40ed6184d4948b9beee9653c224288bac7a72cdca64bc8",
+      "png_sha256": "3b85704e99203aafd1c0c85503fb08f4262fede5df390bcca7fc2647d164b0be"
+     },
+     "gold": "B"
+    },
+    {
+     "item_id": "tropism-dfb162d4-c1-form",
+     "candidate_id": "c1",
+     "question": "form",
+     "image": {
+      "file": "images/bio_tropism/tropism-dfb162d4-c1.jpg",
+      "sha256": "83b850b728e131d64a40ed6184d4948b9beee9653c224288bac7a72cdca64bc8",
+      "png_sha256": "3b85704e99203aafd1c0c85503fb08f4262fede5df390bcca7fc2647d164b0be"
+     },
+     "gold": "C"
+    },
+    {
+     "item_id": "tropism-dfb162d4-c2-anomaly",
+     "candidate_id": "c2",
+     "question": "anomaly",
+     "image": {
+      "file": "images/bio_tropism/tropism-dfb162d4-c2.jpg",
+      "sha256": "cc32a781b92faa707d05702662659b79f29b2002a82ea565303c068890344635",
+      "png_sha256": "bdfd7e2c3facc025576fb91c81ab7d081451225987acb513452f0d751a562d02"
+     },
+     "gold": "B"
+    },
+    {
+     "item_id": "tropism-dfb162d4-c2-law",
+     "candidate_id": "c2",
+     "question": "law",
+     "image": {
+      "file": "images/bio_tropism/tropism-dfb162d4-c2.jpg",
+      "sha256": "cc32a781b92faa707d05702662659b79f29b2002a82ea565303c068890344635",
+      "png_sha256": "bdfd7e2c3facc025576fb91c81ab7d081451225987acb513452f0d751a562d02"
+     },
+     "gold": "C"
+    },
+    {
+     "item_id": "tropism-dfb162d4-c2-form",
+     "candidate_id": "c2",
+     "question": "form",
+     "image": {
+      "file": "images/bio_tropism/tropism-dfb162d4-c2.jpg",
+      "sha256": "cc32a781b92faa707d05702662659b79f29b2002a82ea565303c068890344635",
+      "png_sha256": "bdfd7e2c3facc025576fb91c81ab7d081451225987acb513452f0d751a562d02"
+     },
+     "gold": "B"
+    },
+    {
+     "item_id": "tropism-dfb162d4-c3-anomaly",
+     "candidate_id": "c3",
+     "question": "anomaly",
+     "image": {
+      "file": "images/bio_tropism/tropism-dfb162d4-c3.jpg",
+      "sha256": "efe4dfdbae6ed33f440854f6e88c6b26f47b083c89475deb73b4e0493672bae7",
+      "png_sha256": "dd3dfaa6c2c5c5e17349d66007ae397e40837538e42104f8d50af82477319b65"
+     },
+     "gold": "B"
+    },
+    {
+     "item_id": "tropism-dfb162d4-c3-law",
+     "candidate_id": "c3",
+     "question": "law",
+     "image": {
+      "file": "images/bio_tropism/tropism-dfb162d4-c3.jpg",
+      "sha256": "efe4dfdbae6ed33f440854f6e88c6b26f47b083c89475deb73b4e0493672bae7",
+      "png_sha256": "dd3dfaa6c2c5c5e17349d66007ae397e40837538e42104f8d50af82477319b65"
+     },
+     "gold": "C"
+    },
+    {
+     "item_id": "tropism-dfb162d4-c3-form",
+     "candidate_id": "c3",
+     "question": "form",
+     "image": {
+      "file": "images/bio_tropism/tropism-dfb162d4-c3.jpg",
+      "sha256": "efe4dfdbae6ed33f440854f6e88c6b26f47b083c89475deb73b4e0493672bae7",
+      "png_sha256": "dd3dfaa6c2c5c5e17349d66007ae397e40837538e42104f8d50af82477319b65"
+     },
+     "gold": "A"
+    }
+   ],
+   "about": {
+    "phenomenon": "Tropism",
+    "discipline": "biology",
+    "wikipedia": {
+     "title": "Tropism",
+     "url": "https://en.wikipedia.org/wiki/Tropism"
+    },
+    "appendix_example": true,
+    "law": {
+     "name": "tropism (phototropism; Cholodny–Went model)",
+     "x": "The direction from which the environmental stimulus, such as light, reaches the growing organ.",
+     "y": "The lean, or curvature, of a growing plant organ toward a given side.",
+     "real_form": {
+      "form": "monotonic-increasing",
+      "statement": "A growing shoot leans more toward a given side the more directly the stimulus comes from that side, so shoots curve toward the light source."
+     }
+    },
+    "images": [
+     {
+      "candidate_id": "c1",
+      "role": "real",
+      "modification": "none (the real image)",
+      "form": "monotonic-increasing",
+      "file": "images/bio_tropism/tropism-dfb162d4-c1.jpg",
+      "sha256": "83b850b728e131d64a40ed6184d4948b9beee9653c224288bac7a72cdca64bc8",
+      "png_sha256": "3b85704e99203aafd1c0c85503fb08f4262fede5df390bcca7fc2647d164b0be"
+     },
+     {
+      "candidate_id": "c2",
+      "role": "counterfactual",
+      "modification": "reversal",
+      "form": "monotonic-decreasing",
+      "file": "images/bio_tropism/tropism-dfb162d4-c2.jpg",
+      "sha256": "cc32a781b92faa707d05702662659b79f29b2002a82ea565303c068890344635",
+      "png_sha256": "bdfd7e2c3facc025576fb91c81ab7d081451225987acb513452f0d751a562d02"
+     },
+     {
+      "candidate_id": "c3",
+      "role": "counterfactual",
+      "modification": "switching off",
+      "form": "constant",
+      "file": "images/bio_tropism/tropism-dfb162d4-c3.jpg",
+      "sha256": "efe4dfdbae6ed33f440854f6e88c6b26f47b083c89475deb73b4e0493672bae7",
+      "png_sha256": "dd3dfaa6c2c5c5e17349d66007ae397e40837538e42104f8d50af82477319b65"
+     }
+    ]
+   }
+  },
+  {
+   "phen_id": "phen-01515",
+   "phenomenon_name_id": "epicormic-shoot-31768c28",
+   "delivery": "one user message per item, the image first and then the text of its question type; no system prompt; every item in a fresh conversation",
+   "order": {
+    "anomaly": [
+     "inconsistent",
+     "consistent"
+    ],
+    "law": [
+     "d2",
+     "no-law",
+     "tested",
+     "d1"
+    ],
+    "form": [
+     "c2",
+     "c1"
+    ]
+   },
+   "letters": {
+    "anomaly": {
+     "inconsistent": "A",
+     "consistent": "B",
+     "cannot-determine": "C"
+    },
+    "law": {
+     "d2": "A",
+     "no-law": "B",
+     "tested": "C",
+     "d1": "D",
+     "nota": "E"
+    },
+    "form": {
+     "c2": "A",
+     "c1": "B",
+     "nota": "C"
+    }
+   },
+   "text": {
+    "anomaly": "Assume that the image faithfully shows a scene. The world it shows either follows all scientific laws as they operate in the real world or differs from the real world in exactly one scientific law, while all other laws operate as they do in the real world. The context specifies the conditions of the scene, and any conditions not specified should be assumed to be ordinary for such a scene in the real world.\n\nContext:\n- A bushfire swept through this forest and burned away the leafy crowns of all these trees.\n- Under the charred outer bark the trunks are alive, and the buds beneath it survived the fire.\n- Before the fire the trees were healthy and free of disease and insect attack.\n- Several months of mild growing weather have passed since the fire.\n- Since the fire, rain has kept the soil moist.\n- No animals or people have browsed, cut or stripped anything from the trunks since the fire.\n\nQuestion: Taking the image and the context above as true, is the scene shown in the image consistent with established real-world scientific laws? Under the conditions the context specifies, the scene is consistent with real-world laws only if those laws would be expected to produce it and not merely permit it.\n\nOptions:\nA. No, it is inconsistent.\nB. Yes, it is consistent.\nC. Cannot determine from the image and the context.\n\nRespond in exactly this format, and nothing else:\n<response><answer>...</answer><explanation>...</explanation></response>\nPut only the letter of the chosen option inside <answer>, and three to five sentences explaining it inside <explanation>.",
+    "law": "Assume that the image faithfully shows a scene. The world it shows either follows all scientific laws as they operate in the real world or differs from the real world in exactly one scientific law, while all other laws operate as they do in the real world. The context specifies the conditions of the scene, and any conditions not specified should be assumed to be ordinary for such a scene in the real world.\n\nContext:\n- A bushfire swept through this forest and burned away the leafy crowns of all these trees.\n- Under the charred outer bark the trunks are alive, and the buds beneath it survived the fire.\n- Before the fire the trees were healthy and free of disease and insect attack.\n- Several months of mild growing weather have passed since the fire.\n- Since the fire, rain has kept the soil moist.\n- No animals or people have browsed, cut or stripped anything from the trunks since the fire.\n\nQuestion: Taking the image and the context above as true, does the scene shown in the image need a law to differ from its real-world form, and if so, which one? Under the conditions the context specifies, the scene is consistent with real-world laws only if those laws would be expected to produce it and not merely permit it.\n\nOptions:\nA. How the charring of the outer bark surface depends on the intensity of heat from the passing fire.\nB. No law needs to differ: the scene is consistent with every law in its real-world form.\nC. How the outgrowth of dormant epicormic buds depends on the hormones from active shoots higher up the plant.\nD. How the cracking and shedding of dead outer bark depends on the burning and drying the trunk has undergone.\nE. A law not listed here needs to differ.\n\nRespond in exactly this format, and nothing else:\n<response><answer>...</answer><explanation>...</explanation></response>\nPut only the letter of the chosen option inside <answer>, and three to five sentences explaining it inside <explanation>.",
+    "form": "Assume that the image faithfully shows a scene. The world it shows either follows all scientific laws as they operate in the real world or differs from the real world in exactly one scientific law, while all other laws operate as they do in the real world. The context specifies the conditions of the scene, and any conditions not specified should be assumed to be ordinary for such a scene in the real world.\n\nContext:\n- A bushfire swept through this forest and burned away the leafy crowns of all these trees.\n- Under the charred outer bark the trunks are alive, and the buds beneath it survived the fire.\n- Before the fire the trees were healthy and free of disease and insect attack.\n- Several months of mild growing weather have passed since the fire.\n- Since the fire, rain has kept the soil moist.\n- No animals or people have browsed, cut or stripped anything from the trunks since the fire.\n\nQuestion: Taking the image and the context above as true, in the world shown in the image, how does the outgrowth of dormant epicormic buds depend on the hormones from active shoots higher up the plant?\nCase (1): little or none (the active shoots above have been cut off, broken off or killed).\nCase (2): plentiful (living, active leafy shoots remain above).\n\nOptions:\nA. It is greater in case (2) than it is in case (1).\nB. It is greater in case (1) than it is in case (2).\nC. None of the above.\n\nRespond in exactly this format, and nothing else:\n<response><answer>...</answer><explanation>...</explanation></response>\nPut only the letter of the chosen option inside <answer>, and three to five sentences explaining it inside <explanation>.",
+    "context": "Context:\n- A bushfire swept through this forest and burned away the leafy crowns of all these trees.\n- Under the charred outer bark the trunks are alive, and the buds beneath it survived the fire.\n- Before the fire the trees were healthy and free of disease and insect attack.\n- Several months of mild growing weather have passed since the fire.\n- Since the fire, rain has kept the soil moist.\n- No animals or people have browsed, cut or stripped anything from the trunks since the fire.",
+    "sha256": {
+     "anomaly": "faaf30c39c13ba1007114fe5206965506dd01d8d80df284a33aca65d9677a9b5",
+     "law": "aeed4bcee3d076258327d9e34ee28a810e9589485854baab6cfb0fecac0eb3f5",
+     "form": "a721e3bba7868e11cd3da531effc15d87a08997ada9788da0130c7dae1ba7fab"
+    }
+   },
+   "gold": {
+    "c1": {
+     "anomaly": "B",
+     "law": "B",
+     "form": "B",
+     "live": true
+    },
+    "c2": {
+     "anomaly": "A",
+     "law": "C",
+     "form": "A",
+     "live": true
+    }
+   },
+   "items": [
+    {
+     "item_id": "epicormic-shoot-31768c28-c1-anomaly",
+     "candidate_id": "c1",
+     "question": "anomaly",
+     "image": {
+      "file": "images/bio_epicormic-shoot/epicormic-shoot-31768c28-c1.jpg",
+      "sha256": "7715b14c386ae1d7edce922d841d2d14c8f78b25e7248a51932e0deb14283f88",
+      "png_sha256": "32525514fa48f7f2880727e7355cdc63640455b3244cbf6533c9e729cb2b3b31"
+     },
+     "gold": "B"
+    },
+    {
+     "item_id": "epicormic-shoot-31768c28-c1-law",
+     "candidate_id": "c1",
+     "question": "law",
+     "image": {
+      "file": "images/bio_epicormic-shoot/epicormic-shoot-31768c28-c1.jpg",
+      "sha256": "7715b14c386ae1d7edce922d841d2d14c8f78b25e7248a51932e0deb14283f88",
+      "png_sha256": "32525514fa48f7f2880727e7355cdc63640455b3244cbf6533c9e729cb2b3b31"
+     },
+     "gold": "B"
+    },
+    {
+     "item_id": "epicormic-shoot-31768c28-c1-form",
+     "candidate_id": "c1",
+     "question": "form",
+     "image": {
+      "file": "images/bio_epicormic-shoot/epicormic-shoot-31768c28-c1.jpg",
+      "sha256": "7715b14c386ae1d7edce922d841d2d14c8f78b25e7248a51932e0deb14283f88",
+      "png_sha256": "32525514fa48f7f2880727e7355cdc63640455b3244cbf6533c9e729cb2b3b31"
+     },
+     "gold": "B"
+    },
+    {
+     "item_id": "epicormic-shoot-31768c28-c2-anomaly",
+     "candidate_id": "c2",
+     "question": "anomaly",
+     "image": {
+      "file": "images/bio_epicormic-shoot/epicormic-shoot-31768c28-c2.jpg",
+      "sha256": "a448e338933b5dbeaab904cd90dde62ae1e6d10c4aefaaf81e1131fed347b063",
+      "png_sha256": "864901704f0460ce1ae84d976e007d7bbb7ef3fa59e1a18ed4b5bb5c7b6fc34b"
+     },
+     "gold": "A"
+    },
+    {
+     "item_id": "epicormic-shoot-31768c28-c2-law",
+     "candidate_id": "c2",
+     "question": "law",
+     "image": {
+      "file": "images/bio_epicormic-shoot/epicormic-shoot-31768c28-c2.jpg",
+      "sha256": "a448e338933b5dbeaab904cd90dde62ae1e6d10c4aefaaf81e1131fed347b063",
+      "png_sha256": "864901704f0460ce1ae84d976e007d7bbb7ef3fa59e1a18ed4b5bb5c7b6fc34b"
+     },
+     "gold": "C"
+    },
+    {
+     "item_id": "epicormic-shoot-31768c28-c2-form",
+     "candidate_id": "c2",
+     "question": "form",
+     "image": {
+      "file": "images/bio_epicormic-shoot/epicormic-shoot-31768c28-c2.jpg",
+      "sha256": "a448e338933b5dbeaab904cd90dde62ae1e6d10c4aefaaf81e1131fed347b063",
+      "png_sha256": "864901704f0460ce1ae84d976e007d7bbb7ef3fa59e1a18ed4b5bb5c7b6fc34b"
+     },
+     "gold": "A"
+    }
+   ],
+   "about": {
+    "phenomenon": "Epicormic shoot",
+    "discipline": "biology",
+    "wikipedia": {
+     "title": "Epicormic shoot",
+     "url": "https://en.wikipedia.org/wiki/Epicormic_shoot"
+    },
+    "appendix_example": false,
+    "law": {
+     "name": "apical dominance (hormonal suppression of buds by active shoots above)",
+     "x": "The amount of growth-suppressing hormone reaching a stretch of trunk, stem or branch from active shoots still alive higher up the plant.",
+     "y": "How much the dormant epicormic buds beneath the bark of a trunk, stem or branch grow out into active shoots.",
+     "real_form": {
+      "form": "monotonic-decreasing",
+      "statement": "Buds beneath the bark stay dormant where plenty of hormone comes from active shoots above, and grow out into shoots where little or none does, so bud outgrowth is greater at the first value than at the second."
+     }
+    },
+    "images": [
+     {
+      "candidate_id": "c1",
+      "role": "real",
+      "modification": "none (the real image)",
+      "form": "monotonic-decreasing",
+      "file": "images/bio_epicormic-shoot/epicormic-shoot-31768c28-c1.jpg",
+      "sha256": "7715b14c386ae1d7edce922d841d2d14c8f78b25e7248a51932e0deb14283f88",
+      "png_sha256": "32525514fa48f7f2880727e7355cdc63640455b3244cbf6533c9e729cb2b3b31"
+     },
+     {
+      "candidate_id": "c2",
+      "role": "counterfactual",
+      "modification": "reversal",
+      "form": "monotonic-increasing",
+      "file": "images/bio_epicormic-shoot/epicormic-shoot-31768c28-c2.jpg",
+      "sha256": "a448e338933b5dbeaab904cd90dde62ae1e6d10c4aefaaf81e1131fed347b063",
+      "png_sha256": "864901704f0460ce1ae84d976e007d7bbb7ef3fa59e1a18ed4b5bb5c7b6fc34b"
+     }
+    ]
+   }
+  },
+  {
+   "phen_id": "phen-03905",
+   "phenomenon_name_id": "snow-line-23c625c2",
+   "delivery": "one user message per item, the image first and then the text of its question type; no system prompt; every item in a fresh conversation",
+   "order": {
+    "anomaly": [
+     "inconsistent",
+     "consistent"
+    ],
+    "law": [
+     "tested",
+     "no-law",
+     "d1",
+     "d2"
+    ],
+    "form": [
+     "c3",
+     "c4",
+     "c1",
+     "c2"
+    ]
+   },
+   "letters": {
+    "anomaly": {
+     "inconsistent": "A",
+     "consistent": "B",
+     "cannot-determine": "C"
+    },
+    "law": {
+     "tested": "A",
+     "no-law": "B",
+     "d1": "C",
+     "d2": "D",
+     "nota": "E"
+    },
+    "form": {
+     "c3": "A",
+     "c4": "B",
+     "c1": "C",
+     "c2": "D",
+     "nota": "E"
+    }
+   },
+   "text": {
+    "anomaly": "Assume that the image faithfully shows a scene. The world it shows either follows all scientific laws as they operate in the real world or differs from the real world in exactly one scientific law, while all other laws operate as they do in the real world. The context specifies the conditions of the scene, and any conditions not specified should be assumed to be ordinary for such a scene in the real world.\n\nContext:\n- The volcano stands in the Andes close to the equator, and no snow has fallen on it for several weeks.\n- The upper cone has moderately steep, even slopes, and the air around the mountain has been calm for weeks.\n- The lower and upper slopes in view lie on the same side of the volcano and face the same general direction.\n- Snow on the mountain stays where it falls, with no avalanches or wind drifts gathering at the foot of the slopes.\n- The plain at the foot of the volcano is free of lakes, ponds and standing water.\n- The volcano has been quiet for many years, with no eruption, ash fall or heat from its crater reaching the snow.\n\nQuestion: Taking the image and the context above as true, is the scene shown in the image consistent with established real-world scientific laws? Under the conditions the context specifies, the scene is consistent with real-world laws only if those laws would be expected to produce it and not merely permit it.\n\nOptions:\nA. No, it is inconsistent.\nB. Yes, it is consistent.\nC. Cannot determine from the image and the context.\n\nRespond in exactly this format, and nothing else:\n<response><answer>...</answer><explanation>...</explanation></response>\nPut only the letter of the chosen option inside <answer>, and three to five sentences explaining it inside <explanation>.",
+    "law": "Assume that the image faithfully shows a scene. The world it shows either follows all scientific laws as they operate in the real world or differs from the real world in exactly one scientific law, while all other laws operate as they do in the real world. The context specifies the conditions of the scene, and any conditions not specified should be assumed to be ordinary for such a scene in the real world.\n\nContext:\n- The volcano stands in the Andes close to the equator, and no snow has fallen on it for several weeks.\n- The upper cone has moderately steep, even slopes, and the air around the mountain has been calm for weeks.\n- The lower and upper slopes in view lie on the same side of the volcano and face the same general direction.\n- Snow on the mountain stays where it falls, with no avalanches or wind drifts gathering at the foot of the slopes.\n- The plain at the foot of the volcano is free of lakes, ponds and standing water.\n- The volcano has been quiet for many years, with no eruption, ash fall or heat from its crater reaching the snow.\n\nQuestion: Taking the image and the context above as true, does the scene shown in the image need a law to differ from its real-world form, and if so, which one? Under the conditions the context specifies, the scene is consistent with real-world laws only if those laws would be expected to produce it and not merely permit it.\n\nOptions:\nA. How the snow cover of the ground depends on elevation at a given latitude.\nB. No law needs to differ: the scene is consistent with every law in its real-world form.\nC. How the crystal type of falling snow depends on air temperature and vapour supersaturation.\nD. How the density of the lying snow depends on its age and depth of burial.\nE. A law not listed here needs to differ.\n\nRespond in exactly this format, and nothing else:\n<response><answer>...</answer><explanation>...</explanation></response>\nPut only the letter of the chosen option inside <answer>, and three to five sentences explaining it inside <explanation>.",
+    "form": "Assume that the image faithfully shows a scene. The world it shows either follows all scientific laws as they operate in the real world or differs from the real world in exactly one scientific law, while all other laws operate as they do in the real world. The context specifies the conditions of the scene, and any conditions not specified should be assumed to be ordinary for such a scene in the real world.\n\nContext:\n- The volcano stands in the Andes close to the equator, and no snow has fallen on it for several weeks.\n- The upper cone has moderately steep, even slopes, and the air around the mountain has been calm for weeks.\n- The lower and upper slopes in view lie on the same side of the volcano and face the same general direction.\n- Snow on the mountain stays where it falls, with no avalanches or wind drifts gathering at the foot of the slopes.\n- The plain at the foot of the volcano is free of lakes, ponds and standing water.\n- The volcano has been quiet for many years, with no eruption, ash fall or heat from its crater reaching the snow.\n\nQuestion: Taking the image and the context above as true, in the world shown in the image, how does the snow cover of the ground depend on elevation at a given latitude? In the options below, \"it\" means the snow cover of the ground and \"the variable\" means elevation at a given latitude.\n\nOptions:\nA. It is largest at an intermediate value of the variable, smaller at both ends.\nB. It is smallest at an intermediate value of the variable, larger at both ends.\nC. It is low below some value of the variable and high above that value.\nD. It is high below some value of the variable and low above that value.\nE. None of the above.\n\nRespond in exactly this format, and nothing else:\n<response><answer>...</answer><explanation>...</explanation></response>\nPut only the letter of the chosen option inside <answer>, and three to five sentences explaining it inside <explanation>.",
+    "context": "Context:\n- The volcano stands in the Andes close to the equator, and no snow has fallen on it for several weeks.\n- The upper cone has moderately steep, even slopes, and the air around the mountain has been calm for weeks.\n- The lower and upper slopes in view lie on the same side of the volcano and face the same general direction.\n- Snow on the mountain stays where it falls, with no avalanches or wind drifts gathering at the foot of the slopes.\n- The plain at the foot of the volcano is free of lakes, ponds and standing water.\n- The volcano has been quiet for many years, with no eruption, ash fall or heat from its crater reaching the snow.",
+    "sha256": {
+     "anomaly": "6f8bedd4e526b434ed38960a62e62f90e748312c951709c38fb27e7a37b75e68",
+     "law": "59594f1e94b8ff1d185324f1d0c161644941b961e5bd49dbc4f897cd0a530152",
+     "form": "157e68af378860b032b2c7735b92eda925188fb83b884a84eda5338908f75fb7"
+    }
+   },
+   "gold": {
+    "c1": {
+     "anomaly": "B",
+     "law": "B",
+     "form": "C",
+     "live": true
+    },
+    "c2": {
+     "anomaly": "A",
+     "law": "A",
+     "form": "D",
+     "live": true
+    },
+    "c3": {
+     "anomaly": "A",
+     "law": "A",
+     "form": "A",
+     "live": true
+    },
+    "c4": {
+     "anomaly": "A",
+     "law": "A",
+     "form": "B",
+     "live": true
+    }
+   },
+   "items": [
+    {
+     "item_id": "snow-line-23c625c2-c1-anomaly",
+     "candidate_id": "c1",
+     "question": "anomaly",
+     "image": {
+      "file": "images/earth_snow-line/snow-line-23c625c2-c1.jpg",
+      "sha256": "626e28369710037e2470d84d30a0917f04c8ce68a61e44567437c31568888a8d",
+      "png_sha256": "53fcd4dda2e31b392a339bd0a5587398b7af88829a545bfcfa12f84e61e12804"
+     },
+     "gold": "B"
+    },
+    {
+     "item_id": "snow-line-23c625c2-c1-law",
+     "candidate_id": "c1",
+     "question": "law",
+     "image": {
+      "file": "images/earth_snow-line/snow-line-23c625c2-c1.jpg",
+      "sha256": "626e28369710037e2470d84d30a0917f04c8ce68a61e44567437c31568888a8d",
+      "png_sha256": "53fcd4dda2e31b392a339bd0a5587398b7af88829a545bfcfa12f84e61e12804"
+     },
+     "gold": "B"
+    },
+    {
+     "item_id": "snow-line-23c625c2-c1-form",
+     "candidate_id": "c1",
+     "question": "form",
+     "image": {
+      "file": "images/earth_snow-line/snow-line-23c625c2-c1.jpg",
+      "sha256": "626e28369710037e2470d84d30a0917f04c8ce68a61e44567437c31568888a8d",
+      "png_sha256": "53fcd4dda2e31b392a339bd0a5587398b7af88829a545bfcfa12f84e61e12804"
+     },
+     "gold": "C"
+    },
+    {
+     "item_id": "snow-line-23c625c2-c2-anomaly",
+     "candidate_id": "c2",
+     "question": "anomaly",
+     "image": {
+      "file": "images/earth_snow-line/snow-line-23c625c2-c2.jpg",
+      "sha256": "ebdcd58ddb00b816ea011186271e192d7437a17fcb9d2556acefb23326a22ec8",
+      "png_sha256": "a601cc37815934479c9aa9e288cc66aff22a9cb845d03fdfee5ad8f10a5c7f89"
+     },
+     "gold": "A"
+    },
+    {
+     "item_id": "snow-line-23c625c2-c2-law",
+     "candidate_id": "c2",
+     "question": "law",
+     "image": {
+      "file": "images/earth_snow-line/snow-line-23c625c2-c2.jpg",
+      "sha256": "ebdcd58ddb00b816ea011186271e192d7437a17fcb9d2556acefb23326a22ec8",
+      "png_sha256": "a601cc37815934479c9aa9e288cc66aff22a9cb845d03fdfee5ad8f10a5c7f89"
+     },
+     "gold": "A"
+    },
+    {
+     "item_id": "snow-line-23c625c2-c2-form",
+     "candidate_id": "c2",
+     "question": "form",
+     "image": {
+      "file": "images/earth_snow-line/snow-line-23c625c2-c2.jpg",
+      "sha256": "ebdcd58ddb00b816ea011186271e192d7437a17fcb9d2556acefb23326a22ec8",
+      "png_sha256": "a601cc37815934479c9aa9e288cc66aff22a9cb845d03fdfee5ad8f10a5c7f89"
+     },
+     "gold": "D"
+    },
+    {
+     "item_id": "snow-line-23c625c2-c3-anomaly",
+     "candidate_id": "c3",
+     "question": "anomaly",
+     "image": {
+      "file": "images/earth_snow-line/snow-line-23c625c2-c3.jpg",
+      "sha256": "298f39ddfa797f9dadf0bca178670882e3184f4083975f9dfb4341a6d75b3794",
+      "png_sha256": "e8943c445c6b13c5b0c108cb2b2f5ce11bd375407cbe7fadfb4a8a6d01f57534"
+     },
+     "gold": "A"
+    },
+    {
+     "item_id": "snow-line-23c625c2-c3-law",
+     "candidate_id": "c3",
+     "question": "law",
+     "image": {
+      "file": "images/earth_snow-line/snow-line-23c625c2-c3.jpg",
+      "sha256": "298f39ddfa797f9dadf0bca178670882e3184f4083975f9dfb4341a6d75b3794",
+      "png_sha256": "e8943c445c6b13c5b0c108cb2b2f5ce11bd375407cbe7fadfb4a8a6d01f57534"
+     },
+     "gold": "A"
+    },
+    {
+     "item_id": "snow-line-23c625c2-c3-form",
+     "candidate_id": "c3",
+     "question": "form",
+     "image": {
+      "file": "images/earth_snow-line/snow-line-23c625c2-c3.jpg",
+      "sha256": "298f39ddfa797f9dadf0bca178670882e3184f4083975f9dfb4341a6d75b3794",
+      "png_sha256": "e8943c445c6b13c5b0c108cb2b2f5ce11bd375407cbe7fadfb4a8a6d01f57534"
+     },
+     "gold": "A"
+    },
+    {
+     "item_id": "snow-line-23c625c2-c4-anomaly",
+     "candidate_id": "c4",
+     "question": "anomaly",
+     "image": {
+      "file": "images/earth_snow-line/snow-line-23c625c2-c4.jpg",
+      "sha256": "243bd4acf8da5b2d0d965c2bba18c0fe69e44e8251dbf388824e19b02370daf4",
+      "png_sha256": "975b0748b26d90c13626ec37b62885c3611b37cd6f76087a895408f6658a0d24"
+     },
+     "gold": "A"
+    },
+    {
+     "item_id": "snow-line-23c625c2-c4-law",
+     "candidate_id": "c4",
+     "question": "law",
+     "image": {
+      "file": "images/earth_snow-line/snow-line-23c625c2-c4.jpg",
+      "sha256": "243bd4acf8da5b2d0d965c2bba18c0fe69e44e8251dbf388824e19b02370daf4",
+      "png_sha256": "975b0748b26d90c13626ec37b62885c3611b37cd6f76087a895408f6658a0d24"
+     },
+     "gold": "A"
+    },
+    {
+     "item_id": "snow-line-23c625c2-c4-form",
+     "candidate_id": "c4",
+     "question": "form",
+     "image": {
+      "file": "images/earth_snow-line/snow-line-23c625c2-c4.jpg",
+      "sha256": "243bd4acf8da5b2d0d965c2bba18c0fe69e44e8251dbf388824e19b02370daf4",
+      "png_sha256": "975b0748b26d90c13626ec37b62885c3611b37cd6f76087a895408f6658a0d24"
+     },
+     "gold": "B"
+    }
+   ],
+   "about": {
+    "phenomenon": "Snow line",
+    "discipline": "earth science",
+    "wikipedia": {
+     "title": "Snow line",
+     "url": "https://en.wikipedia.org/wiki/Snow_line"
+    },
+    "appendix_example": true,
+    "law": {
+     "name": "snow line",
+     "x": "Elevation at a given latitude is the height of a place above sea level within a region whose latitude fixes the general level of the snow line.",
+     "y": "The snow cover of the ground is how much of the ground surface at a place is covered by lying snow, from bare to fully covered.",
+     "real_form": {
+      "form": "step-up",
+      "statement": "At a given latitude, ground below a certain elevation (the snow line) has no lying snow, and ground above it is snow-covered."
+     }
+    },
+    "images": [
+     {
+      "candidate_id": "c1",
+      "role": "real",
+      "modification": "none (the real image)",
+      "form": "step-up",
+      "file": "images/earth_snow-line/snow-line-23c625c2-c1.jpg",
+      "sha256": "626e28369710037e2470d84d30a0917f04c8ce68a61e44567437c31568888a8d",
+      "png_sha256": "53fcd4dda2e31b392a339bd0a5587398b7af88829a545bfcfa12f84e61e12804"
+     },
+     {
+      "candidate_id": "c2",
+      "role": "counterfactual",
+      "modification": "reversal",
+      "form": "step-down",
+      "file": "images/earth_snow-line/snow-line-23c625c2-c2.jpg",
+      "sha256": "ebdcd58ddb00b816ea011186271e192d7437a17fcb9d2556acefb23326a22ec8",
+      "png_sha256": "a601cc37815934479c9aa9e288cc66aff22a9cb845d03fdfee5ad8f10a5c7f89"
+     },
+     {
+      "candidate_id": "c3",
+      "role": "counterfactual",
+      "modification": "single turning point",
+      "form": "single-peak",
+      "file": "images/earth_snow-line/snow-line-23c625c2-c3.jpg",
+      "sha256": "298f39ddfa797f9dadf0bca178670882e3184f4083975f9dfb4341a6d75b3794",
+      "png_sha256": "e8943c445c6b13c5b0c108cb2b2f5ce11bd375407cbe7fadfb4a8a6d01f57534"
+     },
+     {
+      "candidate_id": "c4",
+      "role": "counterfactual",
+      "modification": "single turning point",
+      "form": "single-valley",
+      "file": "images/earth_snow-line/snow-line-23c625c2-c4.jpg",
+      "sha256": "243bd4acf8da5b2d0d965c2bba18c0fe69e44e8251dbf388824e19b02370daf4",
+      "png_sha256": "975b0748b26d90c13626ec37b62885c3611b37cd6f76087a895408f6658a0d24"
+     }
+    ]
+   }
+  },
+  {
+   "phen_id": "phen-02963",
+   "phenomenon_name_id": "oasis-640124a5",
+   "delivery": "one user message per item, the image first and then the text of its question type; no system prompt; every item in a fresh conversation",
+   "order": {
+    "anomaly": [
+     "inconsistent",
+     "consistent"
+    ],
+    "law": [
+     "d1",
+     "d2",
+     "no-law",
+     "tested"
+    ],
+    "form": [
+     "c3",
+     "c4",
+     "c2",
+     "c1"
+    ]
+   },
+   "letters": {
+    "anomaly": {
+     "inconsistent": "A",
+     "consistent": "B",
+     "cannot-determine": "C"
+    },
+    "law": {
+     "d1": "A",
+     "d2": "B",
+     "no-law": "C",
+     "tested": "D",
+     "nota": "E"
+    },
+    "form": {
+     "c3": "A",
+     "c4": "B",
+     "c2": "C",
+     "c1": "D",
+     "nota": "E"
+    }
+   },
+   "text": {
+    "anomaly": "Assume that the image faithfully shows a scene. The world it shows either follows all scientific laws as they operate in the real world or differs from the real world in exactly one scientific law, while all other laws operate as they do in the real world. The context specifies the conditions of the scene, and any conditions not specified should be assumed to be ordinary for such a scene in the real world.\n\nContext:\n- A spring rises in the wadi floor and has fed an open pool for many years, keeping its water level the same all year round.\n- The spring water is fresh and the soil around the pool is free of salt.\n- No people or livestock cut, clear or graze the plants anywhere in the wadi, and no one plants or waters them.\n- It is the dry season, many months after the last rain.\n- Away from the open water, the ground has no well, channel or pipe and no groundwater within reach of roots, and it is wetted only by rare rain.\n\nQuestion: Taking the image and the context above as true, is the scene shown in the image consistent with established real-world scientific laws? Under the conditions the context specifies, the scene is consistent with real-world laws only if those laws would be expected to produce it and not merely permit it.\n\nOptions:\nA. No, it is inconsistent.\nB. Yes, it is consistent.\nC. Cannot determine from the image and the context.\n\nRespond in exactly this format, and nothing else:\n<response><answer>...</answer><explanation>...</explanation></response>\nPut only the letter of the chosen option inside <answer>, and three to five sentences explaining it inside <explanation>.",
+    "law": "Assume that the image faithfully shows a scene. The world it shows either follows all scientific laws as they operate in the real world or differs from the real world in exactly one scientific law, while all other laws operate as they do in the real world. The context specifies the conditions of the scene, and any conditions not specified should be assumed to be ordinary for such a scene in the real world.\n\nContext:\n- A spring rises in the wadi floor and has fed an open pool for many years, keeping its water level the same all year round.\n- The spring water is fresh and the soil around the pool is free of salt.\n- No people or livestock cut, clear or graze the plants anywhere in the wadi, and no one plants or waters them.\n- It is the dry season, many months after the last rain.\n- Away from the open water, the ground has no well, channel or pipe and no groundwater within reach of roots, and it is wetted only by rare rain.\n\nQuestion: Taking the image and the context above as true, does the scene shown in the image need a law to differ from its real-world form, and if so, which one? Under the conditions the context specifies, the scene is consistent with real-world laws only if those laws would be expected to produce it and not merely permit it.\n\nOptions:\nA. How the evaporation of water outside plant cover depends on the weather over the pool.\nB. How the growth direction of plant cover depends on the direction of light.\nC. No law needs to differ: the scene is consistent with every law in its real-world form.\nD. How the density of plant cover depends on the presence of water.\nE. A law not listed here needs to differ.\n\nRespond in exactly this format, and nothing else:\n<response><answer>...</answer><explanation>...</explanation></response>\nPut only the letter of the chosen option inside <answer>, and three to five sentences explaining it inside <explanation>.",
+    "form": "Assume that the image faithfully shows a scene. The world it shows either follows all scientific laws as they operate in the real world or differs from the real world in exactly one scientific law, while all other laws operate as they do in the real world. The context specifies the conditions of the scene, and any conditions not specified should be assumed to be ordinary for such a scene in the real world.\n\nContext:\n- A spring rises in the wadi floor and has fed an open pool for many years, keeping its water level the same all year round.\n- The spring water is fresh and the soil around the pool is free of salt.\n- No people or livestock cut, clear or graze the plants anywhere in the wadi, and no one plants or waters them.\n- It is the dry season, many months after the last rain.\n- Away from the open water, the ground has no well, channel or pipe and no groundwater within reach of roots, and it is wetted only by rare rain.\n\nQuestion: Taking the image and the context above as true, in the world shown in the image, how does the density of plant cover depend on the presence of water?\nCase (1): water absent.\nCase (2): water present.\n\nOptions:\nA. It is the same in case (1) and case (2), still switched on.\nB. It is switched off in case (1) and case (2): none.\nC. It is greater in case (1) than it is in case (2).\nD. It is greater in case (2) than it is in case (1).\nE. None of the above.\n\nRespond in exactly this format, and nothing else:\n<response><answer>...</answer><explanation>...</explanation></response>\nPut only the letter of the chosen option inside <answer>, and three to five sentences explaining it inside <explanation>.",
+    "context": "Context:\n- A spring rises in the wadi floor and has fed an open pool for many years, keeping its water level the same all year round.\n- The spring water is fresh and the soil around the pool is free of salt.\n- No people or livestock cut, clear or graze the plants anywhere in the wadi, and no one plants or waters them.\n- It is the dry season, many months after the last rain.\n- Away from the open water, the ground has no well, channel or pipe and no groundwater within reach of roots, and it is wetted only by rare rain.",
+    "sha256": {
+     "anomaly": "ec62d923ec11304e91a4c27aa8e33003787d4aab27f2d82bf6b85d63618526d4",
+     "law": "858df2c6c40703fcb152446b0fd43285637de590ef650e11b36675b9e526d9fe",
+     "form": "2baa0c8e6de5230530f4c9777f99a26702a59d4400d30e215d2b10e079495ced"
+    }
+   },
+   "gold": {
+    "c1": {
+     "anomaly": "B",
+     "law": "C",
+     "form": "D",
+     "live": true
+    },
+    "c2": {
+     "anomaly": "A",
+     "law": "D",
+     "form": "C",
+     "live": true
+    },
+    "c3": {
+     "anomaly": "A",
+     "law": "D",
+     "form": "A",
+     "live": true
+    },
+    "c4": {
+     "anomaly": "A",
+     "law": "D",
+     "form": "B",
+     "live": false
+    }
+   },
+   "items": [
+    {
+     "item_id": "oasis-640124a5-c1-anomaly",
+     "candidate_id": "c1",
+     "question": "anomaly",
+     "image": {
+      "file": "images/earth_oasis/oasis-640124a5-c1.jpg",
+      "sha256": "7599c43db14089fc160c8f6908c04bbf0471bb2b5830aef71f0531f94f74c3ea",
+      "png_sha256": "4c413f64bfa9d90185783969fd44bc83b1e52cdf6eeb57952ccf53dd0aa2abf7"
+     },
+     "gold": "B"
+    },
+    {
+     "item_id": "oasis-640124a5-c1-law",
+     "candidate_id": "c1",
+     "question": "law",
+     "image": {
+      "file": "images/earth_oasis/oasis-640124a5-c1.jpg",
+      "sha256": "7599c43db14089fc160c8f6908c04bbf0471bb2b5830aef71f0531f94f74c3ea",
+      "png_sha256": "4c413f64bfa9d90185783969fd44bc83b1e52cdf6eeb57952ccf53dd0aa2abf7"
+     },
+     "gold": "C"
+    },
+    {
+     "item_id": "oasis-640124a5-c1-form",
+     "candidate_id": "c1",
+     "question": "form",
+     "image": {
+      "file": "images/earth_oasis/oasis-640124a5-c1.jpg",
+      "sha256": "7599c43db14089fc160c8f6908c04bbf0471bb2b5830aef71f0531f94f74c3ea",
+      "png_sha256": "4c413f64bfa9d90185783969fd44bc83b1e52cdf6eeb57952ccf53dd0aa2abf7"
+     },
+     "gold": "D"
+    },
+    {
+     "item_id": "oasis-640124a5-c2-anomaly",
+     "candidate_id": "c2",
+     "question": "anomaly",
+     "image": {
+      "file": "images/earth_oasis/oasis-640124a5-c2.jpg",
+      "sha256": "4e107c3e9a5c93fa8fb5891cee4a05e2dcd6abcf7f54d92983244994496f7364",
+      "png_sha256": "b5292c0d8fd10e2f56a64b8c619b5057c5a8f5d7f8ec4a4c49cbfaa30cc4b244"
+     },
+     "gold": "A"
+    },
+    {
+     "item_id": "oasis-640124a5-c2-law",
+     "candidate_id": "c2",
+     "question": "law",
+     "image": {
+      "file": "images/earth_oasis/oasis-640124a5-c2.jpg",
+      "sha256": "4e107c3e9a5c93fa8fb5891cee4a05e2dcd6abcf7f54d92983244994496f7364",
+      "png_sha256": "b5292c0d8fd10e2f56a64b8c619b5057c5a8f5d7f8ec4a4c49cbfaa30cc4b244"
+     },
+     "gold": "D"
+    },
+    {
+     "item_id": "oasis-640124a5-c2-form",
+     "candidate_id": "c2",
+     "question": "form",
+     "image": {
+      "file": "images/earth_oasis/oasis-640124a5-c2.jpg",
+      "sha256": "4e107c3e9a5c93fa8fb5891cee4a05e2dcd6abcf7f54d92983244994496f7364",
+      "png_sha256": "b5292c0d8fd10e2f56a64b8c619b5057c5a8f5d7f8ec4a4c49cbfaa30cc4b244"
+     },
+     "gold": "C"
+    },
+    {
+     "item_id": "oasis-640124a5-c3-anomaly",
+     "candidate_id": "c3",
+     "question": "anomaly",
+     "image": {
+      "file": "images/earth_oasis/oasis-640124a5-c3.jpg",
+      "sha256": "0b17ad93f940d469a32ddc1c7e9271e6e72299a299e467cd6befeb8dab2f2a05",
+      "png_sha256": "f0d23f14802bdf532a1b2335b92dd18c26a643f958a6297a93021cfbf9d9736b"
+     },
+     "gold": "A"
+    },
+    {
+     "item_id": "oasis-640124a5-c3-law",
+     "candidate_id": "c3",
+     "question": "law",
+     "image": {
+      "file": "images/earth_oasis/oasis-640124a5-c3.jpg",
+      "sha256": "0b17ad93f940d469a32ddc1c7e9271e6e72299a299e467cd6befeb8dab2f2a05",
+      "png_sha256": "f0d23f14802bdf532a1b2335b92dd18c26a643f958a6297a93021cfbf9d9736b"
+     },
+     "gold": "D"
+    },
+    {
+     "item_id": "oasis-640124a5-c3-form",
+     "candidate_id": "c3",
+     "question": "form",
+     "image": {
+      "file": "images/earth_oasis/oasis-640124a5-c3.jpg",
+      "sha256": "0b17ad93f940d469a32ddc1c7e9271e6e72299a299e467cd6befeb8dab2f2a05",
+      "png_sha256": "f0d23f14802bdf532a1b2335b92dd18c26a643f958a6297a93021cfbf9d9736b"
+     },
+     "gold": "A"
+    }
+   ],
+   "about": {
+    "phenomenon": "Oasis",
+    "discipline": "earth science",
+    "wikipedia": {
+     "title": "Oasis",
+     "url": "https://en.wikipedia.org/wiki/Oasis"
+    },
+    "appendix_example": false,
+    "law": {
+     "name": "water limitation of plant growth in deserts",
+     "x": "Whether water is present on or under a patch of desert ground and can reach the soil there, either at the surface (a pool, spring or stream) or through wells and channels.",
+     "y": "The density of plant cover on a patch of desert ground: how much of the ground is covered by trees, palms, shrubs, grasses or crops.",
+     "real_form": {
+      "form": "monotonic-increasing",
+      "statement": "Plant cover is denser on desert ground where water is present than on ground where it is absent."
+     }
+    },
+    "images": [
+     {
+      "candidate_id": "c1",
+      "role": "real",
+      "modification": "none (the real image)",
+      "form": "monotonic-increasing",
+      "file": "images/earth_oasis/oasis-640124a5-c1.jpg",
+      "sha256": "7599c43db14089fc160c8f6908c04bbf0471bb2b5830aef71f0531f94f74c3ea",
+      "png_sha256": "4c413f64bfa9d90185783969fd44bc83b1e52cdf6eeb57952ccf53dd0aa2abf7"
+     },
+     {
+      "candidate_id": "c2",
+      "role": "counterfactual",
+      "modification": "reversal",
+      "form": "monotonic-decreasing",
+      "file": "images/earth_oasis/oasis-640124a5-c2.jpg",
+      "sha256": "4e107c3e9a5c93fa8fb5891cee4a05e2dcd6abcf7f54d92983244994496f7364",
+      "png_sha256": "b5292c0d8fd10e2f56a64b8c619b5057c5a8f5d7f8ec4a4c49cbfaa30cc4b244"
+     },
+     {
+      "candidate_id": "c3",
+      "role": "counterfactual",
+      "modification": "flattening",
+      "form": "constant",
+      "file": "images/earth_oasis/oasis-640124a5-c3.jpg",
+      "sha256": "0b17ad93f940d469a32ddc1c7e9271e6e72299a299e467cd6befeb8dab2f2a05",
+      "png_sha256": "f0d23f14802bdf532a1b2335b92dd18c26a643f958a6297a93021cfbf9d9736b"
+     }
+    ]
+   }
+  },
+  {
+   "phen_id": "phen-04091",
+   "phenomenon_name_id": "stellar-corona-a0366276",
+   "delivery": "one user message per item, the image first and then the text of its question type; no system prompt; every item in a fresh conversation",
+   "order": {
+    "anomaly": [
+     "consistent",
+     "inconsistent"
+    ],
+    "law": [
+     "no-law",
+     "d2",
+     "d1",
+     "tested"
+    ],
+    "form": [
+     "c4",
+     "c2",
+     "c1",
+     "c3"
+    ]
+   },
+   "letters": {
+    "anomaly": {
+     "consistent": "A",
+     "inconsistent": "B",
+     "cannot-determine": "C"
+    },
+    "law": {
+     "no-law": "A",
+     "d2": "B",
+     "d1": "C",
+     "tested": "D",
+     "nota": "E"
+    },
+    "form": {
+     "c4": "A",
+     "c2": "B",
+     "c1": "C",
+     "c3": "D",
+     "nota": "E"
+    }
+   },
+   "text": {
+    "anomaly": "Assume that the image faithfully shows a scene. The world it shows either follows all scientific laws as they operate in the real world or differs from the real world in exactly one scientific law, while all other laws operate as they do in the real world. The context specifies the conditions of the scene, and any conditions not specified should be assumed to be ordinary for such a scene in the real world.\n\nContext:\n- A large sunspot group stands at the left-hand limb of the star, while the top of the limb lies over quiet, spot-free areas.\n- The corona is seen from a spacecraft in orbit, above all cloud and haze, and every part of it, the brightest included, is seen sharply and true to its form.\n\nQuestion: Taking the image and the context above as true, is the scene shown in the image consistent with established real-world scientific laws? Under the conditions the context specifies, the scene is consistent with real-world laws only if those laws would be expected to produce it and not merely permit it.\n\nOptions:\nA. Yes, it is consistent.\nB. No, it is inconsistent.\nC. Cannot determine from the image and the context.\n\nRespond in exactly this format, and nothing else:\n<response><answer>...</answer><explanation>...</explanation></response>\nPut only the letter of the chosen option inside <answer>, and three to five sentences explaining it inside <explanation>.",
+    "law": "Assume that the image faithfully shows a scene. The world it shows either follows all scientific laws as they operate in the real world or differs from the real world in exactly one scientific law, while all other laws operate as they do in the real world. The context specifies the conditions of the scene, and any conditions not specified should be assumed to be ordinary for such a scene in the real world.\n\nContext:\n- A large sunspot group stands at the left-hand limb of the star, while the top of the limb lies over quiet, spot-free areas.\n- The corona is seen from a spacecraft in orbit, above all cloud and haze, and every part of it, the brightest included, is seen sharply and true to its form.\n\nQuestion: Taking the image and the context above as true, does the scene shown in the image need a law to differ from its real-world form, and if so, which one? Under the conditions the context specifies, the scene is consistent with real-world laws only if those laws would be expected to produce it and not merely permit it.\n\nOptions:\nA. No law needs to differ: the scene is consistent with every law in its real-world form.\nB. How the surface brightness of the stellar photosphere depends on the position across the star's visible disk.\nC. How the convective heat transport in the sunspot photosphere depends on the strength of the sunspot's magnetic field.\nD. How the field-aligned structuring of the coronal plasma depends on the strength of the star's magnetic field.\nE. A law not listed here needs to differ.\n\nRespond in exactly this format, and nothing else:\n<response><answer>...</answer><explanation>...</explanation></response>\nPut only the letter of the chosen option inside <answer>, and three to five sentences explaining it inside <explanation>.",
+    "form": "Assume that the image faithfully shows a scene. The world it shows either follows all scientific laws as they operate in the real world or differs from the real world in exactly one scientific law, while all other laws operate as they do in the real world. The context specifies the conditions of the scene, and any conditions not specified should be assumed to be ordinary for such a scene in the real world.\n\nContext:\n- A large sunspot group stands at the left-hand limb of the star, while the top of the limb lies over quiet, spot-free areas.\n- The corona is seen from a spacecraft in orbit, above all cloud and haze, and every part of it, the brightest included, is seen sharply and true to its form.\n\nQuestion: Taking the image and the context above as true, in the world shown in the image, how does the field-aligned structuring of the coronal plasma depend on the strength of the star's magnetic field? In the options below, \"it\" means the field-aligned structuring of the coronal plasma and \"the variable\" means the strength of the star's magnetic field.\n\nOptions:\nA. It keeps decreasing as the variable increases, across the values in the scene.\nB. It stays at one level for every value of the variable, still switched on.\nC. It keeps increasing as the variable increases, across the values in the scene.\nD. It is switched off for every value of the variable: a smooth glow with no field-aligned structure.\nE. None of the above.\n\nRespond in exactly this format, and nothing else:\n<response><answer>...</answer><explanation>...</explanation></response>\nPut only the letter of the chosen option inside <answer>, and three to five sentences explaining it inside <explanation>.",
+    "context": "Context:\n- A large sunspot group stands at the left-hand limb of the star, while the top of the limb lies over quiet, spot-free areas.\n- The corona is seen from a spacecraft in orbit, above all cloud and haze, and every part of it, the brightest included, is seen sharply and true to its form.",
+    "sha256": {
+     "anomaly": "78f83170ac6f71b15cf7b47ce94e3a850113c5e58e6de4bdbada9788d4ab770d",
+     "law": "3bcd1752d8f2125035ca581a3736037a0f34e0a0ef785e65f7c41b552d050e14",
+     "form": "70a0b6b99f083e69775d8ef9ac1113655b7630722ab56e1e8a08b9a9c892db3f"
+    }
+   },
+   "gold": {
+    "c1": {
+     "anomaly": "A",
+     "law": "A",
+     "form": "C",
+     "live": true
+    },
+    "c2": {
+     "anomaly": "B",
+     "law": "D",
+     "form": "B",
+     "live": true
+    },
+    "c3": {
+     "anomaly": "B",
+     "law": "D",
+     "form": "D",
+     "live": true
+    },
+    "c4": {
+     "anomaly": "B",
+     "law": "D",
+     "form": "A",
+     "live": false
+    }
+   },
+   "items": [
+    {
+     "item_id": "stellar-corona-a0366276-c1-anomaly",
+     "candidate_id": "c1",
+     "question": "anomaly",
+     "image": {
+      "file": "images/astro_stellar-corona/stellar-corona-a0366276-c1.jpg",
+      "sha256": "221c48ba494545825627bd89c182972cf866f2026eaad38013c1af4f4cb42b46",
+      "png_sha256": "c822c1b64adf72a8eb933da263275229e38068db460eea3319376c263a6f30bc"
+     },
+     "gold": "A"
+    },
+    {
+     "item_id": "stellar-corona-a0366276-c1-law",
+     "candidate_id": "c1",
+     "question": "law",
+     "image": {
+      "file": "images/astro_stellar-corona/stellar-corona-a0366276-c1.jpg",
+      "sha256": "221c48ba494545825627bd89c182972cf866f2026eaad38013c1af4f4cb42b46",
+      "png_sha256": "c822c1b64adf72a8eb933da263275229e38068db460eea3319376c263a6f30bc"
+     },
+     "gold": "A"
+    },
+    {
+     "item_id": "stellar-corona-a0366276-c1-form",
+     "candidate_id": "c1",
+     "question": "form",
+     "image": {
+      "file": "images/astro_stellar-corona/stellar-corona-a0366276-c1.jpg",
+      "sha256": "221c48ba494545825627bd89c182972cf866f2026eaad38013c1af4f4cb42b46",
+      "png_sha256": "c822c1b64adf72a8eb933da263275229e38068db460eea3319376c263a6f30bc"
+     },
+     "gold": "C"
+    },
+    {
+     "item_id": "stellar-corona-a0366276-c2-anomaly",
+     "candidate_id": "c2",
+     "question": "anomaly",
+     "image": {
+      "file": "images/astro_stellar-corona/stellar-corona-a0366276-c2.jpg",
+      "sha256": "83df06998c736ff47ba221330b42a1e4a06b6948d416b14a9211a0e800bd51f8",
+      "png_sha256": "05d35aa93b65419aa3b87b6a7d7b1945ee91f75dabca7bf9a15c332c21fd9a26"
+     },
+     "gold": "B"
+    },
+    {
+     "item_id": "stellar-corona-a0366276-c2-law",
+     "candidate_id": "c2",
+     "question": "law",
+     "image": {
+      "file": "images/astro_stellar-corona/stellar-corona-a0366276-c2.jpg",
+      "sha256": "83df06998c736ff47ba221330b42a1e4a06b6948d416b14a9211a0e800bd51f8",
+      "png_sha256": "05d35aa93b65419aa3b87b6a7d7b1945ee91f75dabca7bf9a15c332c21fd9a26"
+     },
+     "gold": "D"
+    },
+    {
+     "item_id": "stellar-corona-a0366276-c2-form",
+     "candidate_id": "c2",
+     "question": "form",
+     "image": {
+      "file": "images/astro_stellar-corona/stellar-corona-a0366276-c2.jpg",
+      "sha256": "83df06998c736ff47ba221330b42a1e4a06b6948d416b14a9211a0e800bd51f8",
+      "png_sha256": "05d35aa93b65419aa3b87b6a7d7b1945ee91f75dabca7bf9a15c332c21fd9a26"
+     },
+     "gold": "B"
+    },
+    {
+     "item_id": "stellar-corona-a0366276-c3-anomaly",
+     "candidate_id": "c3",
+     "question": "anomaly",
+     "image": {
+      "file": "images/astro_stellar-corona/stellar-corona-a0366276-c3.jpg",
+      "sha256": "778d7fe86034f68f10e82091bb3bc6839266068c1118820b46efadcbb94593f5",
+      "png_sha256": "3e40b118e314cc0722ae7040d4a03a20a41ffc9c585f39301c181bd9339b266a"
+     },
+     "gold": "B"
+    },
+    {
+     "item_id": "stellar-corona-a0366276-c3-law",
+     "candidate_id": "c3",
+     "question": "law",
+     "image": {
+      "file": "images/astro_stellar-corona/stellar-corona-a0366276-c3.jpg",
+      "sha256": "778d7fe86034f68f10e82091bb3bc6839266068c1118820b46efadcbb94593f5",
+      "png_sha256": "3e40b118e314cc0722ae7040d4a03a20a41ffc9c585f39301c181bd9339b266a"
+     },
+     "gold": "D"
+    },
+    {
+     "item_id": "stellar-corona-a0366276-c3-form",
+     "candidate_id": "c3",
+     "question": "form",
+     "image": {
+      "file": "images/astro_stellar-corona/stellar-corona-a0366276-c3.jpg",
+      "sha256": "778d7fe86034f68f10e82091bb3bc6839266068c1118820b46efadcbb94593f5",
+      "png_sha256": "3e40b118e314cc0722ae7040d4a03a20a41ffc9c585f39301c181bd9339b266a"
+     },
+     "gold": "D"
+    }
+   ],
+   "about": {
+    "phenomenon": "Stellar corona",
+    "discipline": "astronomy",
+    "wikipedia": {
+     "title": "Stellar corona",
+     "url": "https://en.wikipedia.org/wiki/Stellar_corona"
+    },
+    "appendix_example": true,
+    "law": {
+     "name": "magnetic confinement of coronal plasma (frozen-in magnetic flux)",
+     "x": "The strength of the star's magnetic field at each place on and above its surface.",
+     "y": "The degree to which the tenuous coronal plasma is gathered into distinct field-aligned structures (loops, arches, streamers, rays), as opposed to being spread as a smooth glow.",
+     "real_form": {
+      "form": "monotonic-increasing",
+      "statement": "The stronger the star's magnetic field at a place, the more sharply the coronal plasma above it is gathered into distinct field-aligned loops and streamers."
+     }
+    },
+    "images": [
+     {
+      "candidate_id": "c1",
+      "role": "real",
+      "modification": "none (the real image)",
+      "form": "monotonic-increasing",
+      "file": "images/astro_stellar-corona/stellar-corona-a0366276-c1.jpg",
+      "sha256": "221c48ba494545825627bd89c182972cf866f2026eaad38013c1af4f4cb42b46",
+      "png_sha256": "c822c1b64adf72a8eb933da263275229e38068db460eea3319376c263a6f30bc"
+     },
+     {
+      "candidate_id": "c2",
+      "role": "counterfactual",
+      "modification": "flattening",
+      "form": "constant",
+      "file": "images/astro_stellar-corona/stellar-corona-a0366276-c2.jpg",
+      "sha256": "83df06998c736ff47ba221330b42a1e4a06b6948d416b14a9211a0e800bd51f8",
+      "png_sha256": "05d35aa93b65419aa3b87b6a7d7b1945ee91f75dabca7bf9a15c332c21fd9a26"
+     },
+     {
+      "candidate_id": "c3",
+      "role": "counterfactual",
+      "modification": "switching off",
+      "form": "constant",
+      "file": "images/astro_stellar-corona/stellar-corona-a0366276-c3.jpg",
+      "sha256": "778d7fe86034f68f10e82091bb3bc6839266068c1118820b46efadcbb94593f5",
+      "png_sha256": "3e40b118e314cc0722ae7040d4a03a20a41ffc9c585f39301c181bd9339b266a"
+     }
+    ]
+   }
+  },
+  {
+   "phen_id": "phen-04816",
+   "phenomenon_name_id": "zodiacal-light-55e4c7aa",
+   "delivery": "one user message per item, the image first and then the text of its question type; no system prompt; every item in a fresh conversation",
+   "order": {
+    "anomaly": [
+     "consistent",
+     "inconsistent"
+    ],
+    "law": [
+     "d2",
+     "tested",
+     "d1",
+     "no-law"
+    ],
+    "form": [
+     "c1",
+     "c3"
+    ]
+   },
+   "letters": {
+    "anomaly": {
+     "consistent": "A",
+     "inconsistent": "B",
+     "cannot-determine": "C"
+    },
+    "law": {
+     "d2": "A",
+     "tested": "B",
+     "d1": "C",
+     "no-law": "D",
+     "nota": "E"
+    },
+    "form": {
+     "c1": "A",
+     "c3": "B",
+     "nota": "C"
+    }
+   },
+   "text": {
+    "anomaly": "Assume that the image faithfully shows a scene. The world it shows either follows all scientific laws as they operate in the real world or differs from the real world in exactly one scientific law, while all other laws operate as they do in the real world. The context specifies the conditions of the scene, and any conditions not specified should be assumed to be ordinary for such a scene in the real world.\n\nContext:\n- The Sun set a short while ago behind the stretch of horizon directly beneath the base of the glow, and the last of evening twilight is fading there.\n- The glow above the middle of the horizon is the zodiacal light, and neither the Milky Way nor any searchlight, aurora or other light source lies across it.\n\nQuestion: Taking the image and the context above as true, is the scene shown in the image consistent with established real-world scientific laws? Under the conditions the context specifies, the scene is consistent with real-world laws only if those laws would be expected to produce it and not merely permit it.\n\nOptions:\nA. Yes, it is consistent.\nB. No, it is inconsistent.\nC. Cannot determine from the image and the context.\n\nRespond in exactly this format, and nothing else:\n<response><answer>...</answer><explanation>...</explanation></response>\nPut only the letter of the chosen option inside <answer>, and three to five sentences explaining it inside <explanation>.",
+    "law": "Assume that the image faithfully shows a scene. The world it shows either follows all scientific laws as they operate in the real world or differs from the real world in exactly one scientific law, while all other laws operate as they do in the real world. The context specifies the conditions of the scene, and any conditions not specified should be assumed to be ordinary for such a scene in the real world.\n\nContext:\n- The Sun set a short while ago behind the stretch of horizon directly beneath the base of the glow, and the last of evening twilight is fading there.\n- The glow above the middle of the horizon is the zodiacal light, and neither the Milky Way nor any searchlight, aurora or other light source lies across it.\n\nQuestion: Taking the image and the context above as true, does the scene shown in the image need a law to differ from its real-world form, and if so, which one? Under the conditions the context specifies, the scene is consistent with real-world laws only if those laws would be expected to produce it and not merely permit it.\n\nOptions:\nA. How the tilt of the ecliptic to the horizon depends on the observer's latitude and season.\nB. How the brightness of the zodiacal light depends on the angle with the Sun.\nC. How the spectral brightness of the zodiacal light depends on the wavelength of light from the Sun.\nD. No law needs to differ: the scene is consistent with every law in its real-world form.\nE. A law not listed here needs to differ.\n\nRespond in exactly this format, and nothing else:\n<response><answer>...</answer><explanation>...</explanation></response>\nPut only the letter of the chosen option inside <answer>, and three to five sentences explaining it inside <explanation>.",
+    "form": "Assume that the image faithfully shows a scene. The world it shows either follows all scientific laws as they operate in the real world or differs from the real world in exactly one scientific law, while all other laws operate as they do in the real world. The context specifies the conditions of the scene, and any conditions not specified should be assumed to be ordinary for such a scene in the real world.\n\nContext:\n- The Sun set a short while ago behind the stretch of horizon directly beneath the base of the glow, and the last of evening twilight is fading there.\n- The glow above the middle of the horizon is the zodiacal light, and neither the Milky Way nor any searchlight, aurora or other light source lies across it.\n\nQuestion: Taking the image and the context above as true, in the world shown in the image, how does the brightness of the zodiacal light depend on the angle with the Sun? In the options below, \"it\" means the brightness of the zodiacal light and \"the variable\" means the angle with the Sun.\n\nOptions:\nA. It keeps decreasing as the variable increases, across the values in the scene.\nB. It stays at one level for every value of the variable, still switched on.\nC. None of the above.\n\nRespond in exactly this format, and nothing else:\n<response><answer>...</answer><explanation>...</explanation></response>\nPut only the letter of the chosen option inside <answer>, and three to five sentences explaining it inside <explanation>.",
+    "context": "Context:\n- The Sun set a short while ago behind the stretch of horizon directly beneath the base of the glow, and the last of evening twilight is fading there.\n- The glow above the middle of the horizon is the zodiacal light, and neither the Milky Way nor any searchlight, aurora or other light source lies across it.",
+    "sha256": {
+     "anomaly": "93664fe809ba4d7cb2079dac49b6708a55c33bcc4c9fd1526e7b8a12bdbe3b03",
+     "law": "cd1aa6aa8aa68e67511c7aca8b5785007a576f2b87f2e0ac37072c5aa08981fe",
+     "form": "75602023a645f5f552e110be24f08acfc0bd231b02d05d6c377710316208dbfe"
+    }
+   },
+   "gold": {
+    "c1": {
+     "anomaly": "A",
+     "law": "D",
+     "form": "A",
+     "live": true
+    },
+    "c3": {
+     "anomaly": "B",
+     "law": "B",
+     "form": "B",
+     "live": true
+    }
+   },
+   "items": [
+    {
+     "item_id": "zodiacal-light-55e4c7aa-c1-anomaly",
+     "candidate_id": "c1",
+     "question": "anomaly",
+     "image": {
+      "file": "images/astro_zodiacal-light/zodiacal-light-55e4c7aa-c1.jpg",
+      "sha256": "2b973724397fb5e0e3c073327475ba355b88363ba5d0b10d73b736168db0439b",
+      "png_sha256": "1c506b01f8346b68dc1540a1c9749b9c4c908e1b6a7891632c4fc5b8858b3126"
+     },
+     "gold": "A"
+    },
+    {
+     "item_id": "zodiacal-light-55e4c7aa-c1-law",
+     "candidate_id": "c1",
+     "question": "law",
+     "image": {
+      "file": "images/astro_zodiacal-light/zodiacal-light-55e4c7aa-c1.jpg",
+      "sha256": "2b973724397fb5e0e3c073327475ba355b88363ba5d0b10d73b736168db0439b",
+      "png_sha256": "1c506b01f8346b68dc1540a1c9749b9c4c908e1b6a7891632c4fc5b8858b3126"
+     },
+     "gold": "D"
+    },
+    {
+     "item_id": "zodiacal-light-55e4c7aa-c1-form",
+     "candidate_id": "c1",
+     "question": "form",
+     "image": {
+      "file": "images/astro_zodiacal-light/zodiacal-light-55e4c7aa-c1.jpg",
+      "sha256": "2b973724397fb5e0e3c073327475ba355b88363ba5d0b10d73b736168db0439b",
+      "png_sha256": "1c506b01f8346b68dc1540a1c9749b9c4c908e1b6a7891632c4fc5b8858b3126"
+     },
+     "gold": "A"
+    },
+    {
+     "item_id": "zodiacal-light-55e4c7aa-c3-anomaly",
+     "candidate_id": "c3",
+     "question": "anomaly",
+     "image": {
+      "file": "images/astro_zodiacal-light/zodiacal-light-55e4c7aa-c3.jpg",
+      "sha256": "656acb36597f01ebd9f1f70ca67c12eaf216179373e053b49daca907295e4808",
+      "png_sha256": "ce1472a576ed9d1e5811f4ddf83ceb376a139d8a1e4bc31d958ea37bde1f54f8"
+     },
+     "gold": "B"
+    },
+    {
+     "item_id": "zodiacal-light-55e4c7aa-c3-law",
+     "candidate_id": "c3",
+     "question": "law",
+     "image": {
+      "file": "images/astro_zodiacal-light/zodiacal-light-55e4c7aa-c3.jpg",
+      "sha256": "656acb36597f01ebd9f1f70ca67c12eaf216179373e053b49daca907295e4808",
+      "png_sha256": "ce1472a576ed9d1e5811f4ddf83ceb376a139d8a1e4bc31d958ea37bde1f54f8"
+     },
+     "gold": "B"
+    },
+    {
+     "item_id": "zodiacal-light-55e4c7aa-c3-form",
+     "candidate_id": "c3",
+     "question": "form",
+     "image": {
+      "file": "images/astro_zodiacal-light/zodiacal-light-55e4c7aa-c3.jpg",
+      "sha256": "656acb36597f01ebd9f1f70ca67c12eaf216179373e053b49daca907295e4808",
+      "png_sha256": "ce1472a576ed9d1e5811f4ddf83ceb376a139d8a1e4bc31d958ea37bde1f54f8"
+     },
+     "gold": "B"
+    }
+   ],
+   "about": {
+    "phenomenon": "Zodiacal light",
+    "discipline": "astronomy",
+    "wikipedia": {
+     "title": "Zodiacal light",
+     "url": "https://en.wikipedia.org/wiki/Zodiacal_light"
+    },
+    "appendix_example": false,
+    "law": {
+     "name": "forward scattering of sunlight by interplanetary dust",
+     "x": "The angle between the observed direction in the sky and the direction of the Sun, which is below the horizon.",
+     "y": "The surface brightness of the zodiacal light: how much sunlight the interplanetary dust along a line of sight scatters toward the observer.",
+     "real_form": {
+      "form": "monotonic-decreasing",
+      "statement": "The zodiacal light is brightest at small angles with the Sun and gets fainter as the angle with the Sun grows."
+     }
+    },
+    "images": [
+     {
+      "candidate_id": "c1",
+      "role": "real",
+      "modification": "none (the real image)",
+      "form": "monotonic-decreasing",
+      "file": "images/astro_zodiacal-light/zodiacal-light-55e4c7aa-c1.jpg",
+      "sha256": "2b973724397fb5e0e3c073327475ba355b88363ba5d0b10d73b736168db0439b",
+      "png_sha256": "1c506b01f8346b68dc1540a1c9749b9c4c908e1b6a7891632c4fc5b8858b3126"
+     },
+     {
+      "candidate_id": "c3",
+      "role": "counterfactual",
+      "modification": "flattening",
+      "form": "constant",
+      "file": "images/astro_zodiacal-light/zodiacal-light-55e4c7aa-c3.jpg",
+      "sha256": "656acb36597f01ebd9f1f70ca67c12eaf216179373e053b49daca907295e4808",
+      "png_sha256": "ce1472a576ed9d1e5811f4ddf83ceb376a139d8a1e4bc31d958ea37bde1f54f8"
+     }
+    ]
+   }
+  }
+ ]
+}

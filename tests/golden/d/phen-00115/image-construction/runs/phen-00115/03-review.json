@@ -1,0 +1,46 @@
+{
+ "phen_id": "phen-00115",
+ "form_id": "",
+ "language": "",
+ "reviewer": "",
+ "submitted": "2026-10-14T21:00:52.475185Z",
+ "submissions": 1,
+ "snapshot": "gpt-image-2.5-sunburst-2026-09-08",
+ "variants": [
+  {
+   "candidate_id": "c1",
+   "is_real": true,
+   "verdict": "works",
+   "state": "live",
+   "image": {
+    "file": "02-editing/c1/1.png",
+    "sha256": "cf855bf64d7e2ea4c6a86d10152176d922a9008a3f5825b460b82b205d297025",
+    "k": 1,
+    "generation_id": "req_d813ca23e5cb4a2dac486e271a92fcaf",
+    "served": "gpt-image-2.5-sunburst-2026-09-08"
+   }
+  },
+  {
+   "candidate_id": "c2",
+   "is_real": false,
+   "verdict": "works",
+   "state": "live",
+   "image": {
+    "file": "02-editing/c2/1.png",
+    "sha256": "0bbf91e9ac23b31c75da6773b0d2f132767c81b49439e3f36225c23184504fe1",
+    "k": 1,
+    "generation_id": "req_41234f10bebc42ea92672ecaf5b9fa52",
+    "served": "gpt-image-2.5-sunburst-2026-09-08"
+   },
+   "redrawn": {
+    "accepted_by": "the author, on the recommendations of a model review",
+    "at": "20261016T230628Z",
+    "why": "the judge found the image not fully drawn; drawn again and found drawn"
+   }
+  }
+ ],
+ "scene": "accepted",
+ "held": [],
+ "comment": "",
+ "read": "20261016T115944Z"
+}

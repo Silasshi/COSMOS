@@ -1,0 +1,1109 @@
+[
+ {
+  "rank": 1,
+  "original_image_id": "c35b186dcd9cf49865c203044a0d4f39d990c6aa66cd057f5b5df3e0f4b9f083",
+  "file": "c35b186dcd9cf498.jpg",
+  "total": 5,
+  "criteria": {
+   "is_phenomenon": {
+    "score": 2,
+    "evidence": "A large primary rainbow arcs over the hills with a fainter secondary arc outside it; single wide-angle exposure, no overlaid text, a person with arms raised stands beneath."
+   },
+   "feature_visible": {
+    "score": 2,
+    "evidence": "The primary arc's red-to-violet stripes are clear and large against dark grey cloud; the secondary arc is fainter but visible at upper left and right."
+   },
+   "x_establishable": {
+    "score": 2,
+    "evidence": "Wavelength by r1: red outer band and violet/blue inner band of the primary arc, green/yellow in the middle, all visible against the dark cloud."
+   }
+  },
+  "counterfactual_terrain": {
+   "holds": true,
+   "reason": "The arc is in open sky against dark cloud, so reversing the colour order across its width would fit, with no terrain needed to carry it."
+  },
+  "unsure": 0,
+  "rejected": "",
+  "check_errors": []
+ },
+ {
+  "rank": 2,
+  "original_image_id": "4c997a1b43386ffd0bd375d1693f7517b4d2e14f4e870c177480c06f2edc189b",
+  "file": "4c997a1b43386ffd.jpg",
+  "total": 5,
+  "criteria": {
+   "is_phenomenon": {
+    "score": 2,
+    "evidence": "A single-exposure photo of a real rainbow arc with continuous red-to-violet stripes against grey rain sky; no text, not a composite."
+   },
+   "feature_visible": {
+    "score": 2,
+    "evidence": "The arc is large, sharp and fills the frame diagonally, with orange/red on the outer edge, then yellow, green, blue, violet inside; faint supernumerary-like pastel bands also appear inside."
+   },
+   "x_establishable": {
+    "score": 2,
+    "evidence": "Hue of bands via r1: red/orange outer edge (longest wavelength) and blue/violet inner edge (shortest), green/yellow in between."
+   }
+  },
+  "counterfactual_terrain": {
+   "holds": true,
+   "reason": "The arc is a free band of sky with continuous stripes; the colour order could be reversed across its width without needing any particular terrain."
+  },
+  "unsure": 0,
+  "rejected": "",
+  "check_errors": []
+ },
+ {
+  "rank": 3,
+  "original_image_id": "ea9365aa99a493a55ebbafe35b0dad78327a03068f353e7ae8c88ef41b318674",
+  "file": "ea9365aa99a493a5.jpg",
+  "total": 5,
+  "criteria": {
+   "is_phenomenon": {
+    "score": 2,
+    "evidence": "A single-exposure photo shows a smooth multicoloured arc across the grey sky, with a faint secondary or supernumerary pastel band just below the main arc, above pine trees."
+   },
+   "feature_visible": {
+    "score": 2,
+    "evidence": "The arc spans the full frame width, with a clear red/orange-to-green/blue sequence. Colours are pale but easy to inspect."
+   },
+   "x_establishable": {
+    "score": 2,
+    "evidence": "Route r1: the hue of the bands is visible: red/orange along the upper outer edge of the arc, green in the middle, blue along the lower inner edge."
+   }
+  },
+  "counterfactual_terrain": {
+   "holds": true,
+   "reason": "The arc is an open sky band, so the colour order could be reversed across its width with nothing in the scene blocking it. The trees sit below the arc."
+  },
+  "unsure": 0,
+  "rejected": "",
+  "check_errors": []
+ },
+ {
+  "rank": 4,
+  "original_image_id": "a88bae1e65292f6167f270c33708de2c2b9044747d78d5cd4d2788aee116f9fe",
+  "file": "a88bae1e65292f61.jpg",
+  "total": 5,
+  "criteria": {
+   "is_phenomenon": {
+    "score": 2,
+    "evidence": "A real single-exposure photograph with a multicoloured rainbow arc across the grey sky above the sea, red outer edge to violet inner; no text or overlay (raindrops on lens/window only)."
+   },
+   "feature_visible": {
+    "score": 2,
+    "evidence": "The arc is clearly visible spanning the frame from left edge to right edge, colour bands distinguishable, though pale and thin; raindrops on the lens speckle the sky but do not hide it."
+   },
+   "x_establishable": {
+    "score": 2,
+    "evidence": "Wavelength by r1: the red/orange outer band and the blue/violet inner band of the arc are visible along the arc."
+   }
+  },
+  "counterfactual_terrain": {
+   "holds": true,
+   "reason": "The rainbow sits in open sky and the colour order across its width could be reversed without needing any ground feature; the sky carries it."
+  },
+  "unsure": 0,
+  "rejected": "",
+  "check_errors": []
+ },
+ {
+  "rank": 5,
+  "original_image_id": "2c4e1f549e5c6faa77f9f488f2381bfae44b5614f2c4b39c7a71515349346c55",
+  "file": "2c4e1f549e5c6faa.jpg",
+  "total": 5,
+  "criteria": {
+   "is_phenomenon": {
+    "score": 2,
+    "evidence": "A real single-exposure photograph of a rainbow arching over the road and fields against dark rain clouds; colour bands from red to violet visible, with a faint secondary arc hint."
+   },
+   "feature_visible": {
+    "score": 2,
+    "evidence": "The arc spans the left-centre of the frame from the left edge to the trees at right, with distinct, inspectable colour bands, though pastel."
+   },
+   "x_establishable": {
+    "score": 2,
+    "evidence": "Hue of bands along the arc: red/orange outer edge (longer wavelength) and blue/violet inner edge (shorter wavelength), visible by route r1."
+   }
+  },
+  "counterfactual_terrain": {
+   "holds": true,
+   "reason": "The arc is carried by open sky, so swapping the colour order across its width would still be drawn on the same sky with nothing blocking it."
+  },
+  "unsure": 0,
+  "rejected": "",
+  "check_errors": []
+ },
+ {
+  "rank": 6,
+  "original_image_id": "0959edf5f8a8bb5fee5da00c70a967afe82ef262cf8ee9df14e7b5c424981ea1",
+  "file": "0959edf5f8a8bb5f.jpg",
+  "total": 5,
+  "criteria": {
+   "is_phenomenon": {
+    "score": 2,
+    "evidence": "A single-exposure photo of a rainbow segment rising diagonally from the horizon over the sea against grey rain sky, with the red-yellow-green-blue-violet sequence visible; no text."
+   },
+   "feature_visible": {
+    "score": 2,
+    "evidence": "The broad coloured band fills the centre of the frame with clear orange/yellow, green, blue and violet stripes, though it is a straight-looking leg segment with soft edges."
+   },
+   "x_establishable": {
+    "score": 2,
+    "evidence": "Hue of bands across the arc by r1: orange/red on the lower-left outer side, green in the middle, blue/violet on the upper-right inner side."
+   }
+  },
+  "counterfactual_terrain": {
+   "holds": true,
+   "reason": "The rainbow is carried by open sky, so reversing the colour order would still fit the same band with no ground or objects constraining it."
+  },
+  "unsure": 0,
+  "rejected": "",
+  "check_errors": []
+ },
+ {
+  "rank": 7,
+  "original_image_id": "7cd50a7dbbba27d538b249d1e698407f4802333c154e39d2200659bfe5645553",
+  "file": "7cd50a7dbbba27d5.jpg",
+  "total": 5,
+  "criteria": {
+   "is_phenomenon": {
+    "score": 2,
+    "evidence": "A single rainbow arc rises diagonally from behind the suburban houses against dark grey rain clouds, showing the full colour sequence in one exposure."
+   },
+   "feature_visible": {
+    "score": 2,
+    "evidence": "The coloured arc is clear and sharp over most of the frame height, with red on the outer edge and blue/violet on the inner edge; only one leg is in the frame."
+   },
+   "x_establishable": {
+    "score": 2,
+    "evidence": "Hue of each band along the arc gives wavelength by r1: red/orange outer band (longer) and blue/violet inner band (shorter), with green in the middle."
+   }
+  },
+  "counterfactual_terrain": {
+   "holds": true,
+   "reason": "The arc is carried by open sky, so reversing the colour order would still fit with nothing in the scene blocking it."
+  },
+  "unsure": 0,
+  "rejected": "",
+  "check_errors": []
+ },
+ {
+  "rank": 8,
+  "original_image_id": "8e23878468c0e6709034b954985bfef1f02bed269af1aa284e97ba2742d01f64",
+  "file": "8e23878468c0e670.jpg",
+  "total": 5,
+  "criteria": {
+   "is_phenomenon": {
+    "score": 2,
+    "evidence": "A single-exposure photo of a real rainbow arc segment rising from the treeline against dark grey rain cloud, with the full colour sequence visible and brighter sky on one side; no overlay text."
+   },
+   "feature_visible": {
+    "score": 2,
+    "evidence": "The coloured band is large, sharp and spans most of the frame height, with red/orange on the outer left edge through yellow, green to blue/violet on the inner side."
+   },
+   "x_establishable": {
+    "score": 2,
+    "evidence": "r1 visible: red/orange outer-left band (longer wavelength) and blue/violet inner-right band (shorter wavelength), green/yellow in the middle, all along the arc."
+   }
+  },
+  "counterfactual_terrain": {
+   "holds": true,
+   "reason": "The arc is a free band in the sky; swapping the colour order only recolours the stripes across its width, and the sky background carries it fine."
+  },
+  "unsure": 0,
+  "rejected": "",
+  "check_errors": []
+ },
+ {
+  "rank": 9,
+  "original_image_id": "bd18706af71b51d49e148d5283bf321f45c22dafd747f2751f4aa67b3f2cfc1d",
+  "file": "bd18706af71b51d4.jpg",
+  "total": 5,
+  "criteria": {
+   "is_phenomenon": {
+    "score": 2,
+    "evidence": "A single-exposure photo shows a real rainbow arc rising from the sea horizon against dark grey rain clouds, with the spectral colour sequence visible; brighter sky inside the arc."
+   },
+   "feature_visible": {
+    "score": 2,
+    "evidence": "The arc is clearly visible across the centre of the frame, red outer edge and blue/violet inner edge distinguishable, though somewhat faint toward its upper right end."
+   },
+   "x_establishable": {
+    "score": 2,
+    "evidence": "Route r1: the hue of bands along the arc (red/orange outer, green middle, blue/violet inner) are visible, giving longer vs shorter wavelengths."
+   }
+  },
+  "counterfactual_terrain": {
+   "holds": true,
+   "reason": "The arc lies over open dark sky and sea, so reversing the colour order across its width needs only the sky band, which can carry it."
+  },
+  "unsure": 0,
+  "rejected": "",
+  "check_errors": []
+ },
+ {
+  "rank": 10,
+  "original_image_id": "f196c18390fb0c6e3495156aa7792cda8890f7afbca25173883e18d8a7833baa",
+  "file": "f196c18390fb0c6e.jpg",
+  "total": 5,
+  "criteria": {
+   "is_phenomenon": {
+    "score": 2,
+    "evidence": "A single real photograph shows a rainbow arc descending diagonally from the top left through dark storm clouds to the buildings on the right. Its colours run from red to violet in sequence."
+   },
+   "feature_visible": {
+    "score": 2,
+    "evidence": "The band is bright, sharp and wide. Its stripes are clearly visible against the dark grey-blue sky over most of the frame, from the top left down to the rooftops."
+   },
+   "x_establishable": {
+    "score": 2,
+    "evidence": "Route r1 gives the wavelength by hue. Red/orange is on the outer (right) edge of the band and blue/violet on the inner (left) edge of the same arc."
+   }
+  },
+  "counterfactual_terrain": {
+   "holds": true,
+   "reason": "The rainbow is in open sky. Swapping the colour order only recolours the band, which is wide and sharp enough to carry it."
+  },
+  "unsure": 0,
+  "rejected": "",
+  "check_errors": []
+ },
+ {
+  "rank": 11,
+  "original_image_id": "6653a1d1c33f706292cce67a07082bd12473fc5cb10481aaa43154fe7b575c46",
+  "file": "6653a1d1c33f7062.jpg",
+  "total": 4,
+  "criteria": {
+   "is_phenomenon": {
+    "score": 2,
+    "evidence": "A real photograph shows a rainbow arc rising from the bay at left, with a second twinned/reflection arc beside it, showing the red-to-violet stripes. The source says contrast enhanced, but the arc is still clearly there."
+   },
+   "feature_visible": {
+    "score": 2,
+    "evidence": "The arc spans the frame from the water near the left to the top right. The colour bands are visible, most clearly in the lower left leg, though the image is soft and blurred."
+   },
+   "x_establishable": {
+    "score": 2,
+    "evidence": "Band hues are visible along the arc (r1): red/orange on the outer or upper edge and green/blue-violet toward the inner edge, best seen at the lower-left leg."
+   }
+  },
+  "counterfactual_terrain": {
+   "holds": true,
+   "reason": "The arc is a band across open sky, so swapping the colour order simply recolours the same stripes, and the sky and arc layout carry it."
+  },
+  "unsure": 0,
+  "rejected": "",
+  "check_errors": []
+ },
+ {
+  "rank": 12,
+  "original_image_id": "c5d4c7b29742016fa484dc7742474e27617c2ed49735cdd3d232a0a35df443e0",
+  "file": "c5d4c7b29742016f.jpg",
+  "total": 4,
+  "criteria": {
+   "is_phenomenon": {
+    "score": 2,
+    "evidence": "A real photograph shows a rainbow arc in the mist below Takakkaw Falls, with the colour bands curving across the lower frame in front of the cliff and trees. No added text."
+   },
+   "feature_visible": {
+    "score": 2,
+    "evidence": "The arc runs from lower left to the right edge with clear red-to-violet banding. It is somewhat pale and partly cut off by the frame and trees, but it is plainly inspectable."
+   },
+   "x_establishable": {
+    "score": 2,
+    "evidence": "Route r1: the hue of the bands is visible along the arc. Red or orange is on the outer edge and blue or violet on the inner edge, so wavelength values can be read."
+   }
+  },
+  "counterfactual_terrain": {
+   "holds": true,
+   "reason": "The arc is a continuous band across the mist and sky, so swapping the colour order only recolours the same stripes. Nothing in the terrain blocks that."
+  },
+  "unsure": 0,
+  "rejected": "",
+  "check_errors": []
+ },
+ {
+  "rank": 13,
+  "original_image_id": "dcb6db0fd7afa7897bc588ea6018bd3fe8adf55848788ea51b95558b514f4618",
+  "file": "dcb6db0fd7afa789.jpg",
+  "total": 4,
+  "criteria": {
+   "is_phenomenon": {
+    "score": 2,
+    "evidence": "A real single-exposure photo of a primary rainbow arc against dark rain cloud above city roofs and a hill; no text or composite visible."
+   },
+   "feature_visible": {
+    "score": 2,
+    "evidence": "The arc is clearly visible over a long run with a coloured band sequence, though somewhat pale and thin; faint at the top right."
+   },
+   "x_establishable": {
+    "score": 2,
+    "evidence": "Band hues along the arc: red/orange outer edge (long wavelength), green middle, blue/violet inner edge (short wavelength) are readable on the arc."
+   }
+  },
+  "counterfactual_terrain": {
+   "holds": true,
+   "reason": "Swapping the colour order only recolours the arc's stripes, which sit against plain dark sky and hills, so the layout carries it."
+  },
+  "unsure": 0,
+  "rejected": "",
+  "check_errors": []
+ },
+ {
+  "rank": 14,
+  "original_image_id": "e4f94ea99fd2a7aae260839a56fc9b0374b38d74b1692b3f4fba5e247a94126a",
+  "file": "e4f94ea99fd2a7aa.jpg",
+  "total": 4,
+  "criteria": {
+   "is_phenomenon": {
+    "score": 2,
+    "evidence": "A real photograph of a rainbow arc: a bright primary bow with red outer edge and blue/violet inner edge, plus a faint secondary arc to its left, against a grey-purple rain sky."
+   },
+   "feature_visible": {
+    "score": 2,
+    "evidence": "The primary arc's coloured stripes are clearly visible from the base at the bottom up to the top right; the secondary arc is faint but visible."
+   },
+   "x_establishable": {
+    "score": 2,
+    "evidence": "Hue sequence across the primary arc's width gives wavelength by r1: red/orange on the outer edge, yellow/green in the middle, blue/violet on the inner edge."
+   }
+  },
+  "counterfactual_terrain": {
+   "holds": true,
+   "reason": "The arc is carried by open sky, so swapping the colour order across the band's width needs no ground or objects; the sky background is uniform enough to carry it."
+  },
+  "unsure": 0,
+  "rejected": "",
+  "check_errors": []
+ },
+ {
+  "rank": 15,
+  "original_image_id": "a561f79aac7e1fa03ba8dec646cedc1ef48d0abca9c170ed08c12044c9faeb11",
+  "file": "a561f79aac7e1fa0.jpg",
+  "total": 4,
+  "criteria": {
+   "is_phenomenon": {
+    "score": 2,
+    "evidence": "A full, smooth semicircular rainbow arches across the dark grey sky above the trees, with brighter sky inside the arc. It looks like a single exposure. The wide aspect ratio could suggest a panorama, but nothing in the frame shows stitching. No text is present."
+   },
+   "feature_visible": {
+    "score": 2,
+    "evidence": "The whole arc is traceable from the left edge to the lower right. The colour banding runs from red/orange on the outer edge to green and blue/violet on the inner edge. The bands are fairly faint and narrow against the grey sky."
+   },
+   "x_establishable": {
+    "score": 2,
+    "evidence": "Route r1: the hue of the bands along the arc is visible, with red/orange on the outer edge and blue/violet on the inner edge."
+   }
+  },
+  "counterfactual_terrain": {
+   "holds": true,
+   "reason": "The arc spans open sky against a dark cloud backdrop. Swapping the colour order, so that red sits inside and violet outside, would need only the same band positions, and the sky carries that."
+  },
+  "unsure": 0,
+  "rejected": "",
+  "check_errors": []
+ },
+ {
+  "rank": 16,
+  "original_image_id": "0497ecbf726c5e5d1246006e4daaa72cd8cc0646f8461f7c0737c724b019c502",
+  "file": "0497ecbf726c5e5d.jpg",
+  "total": 4,
+  "criteria": {
+   "is_phenomenon": {
+    "score": 2,
+    "evidence": "A single-exposure photo of a rainbow arc curving across the sky from upper left to lower right against a dark grey rain cloud, with blue sky and light clouds on the left."
+   },
+   "feature_visible": {
+    "score": 2,
+    "evidence": "The coloured arc is plainly visible along its whole length, with red on the outer edge, then yellow and green, and a bluish inner edge. It is fairly thin and the colours are pastel."
+   },
+   "x_establishable": {
+    "score": 2,
+    "evidence": "Route r1: the hue of the bands in the arc gives wavelength. Red/orange is the outer edge and blue/violet is the inner edge. The two ends are listed as separate values."
+   }
+  },
+  "counterfactual_terrain": {
+   "holds": true,
+   "reason": "The arc is a continuous band across empty sky, so reversing the colour order would simply recolour the same band. No ground or objects are needed to carry it."
+  },
+  "unsure": 0,
+  "rejected": "",
+  "check_errors": []
+ },
+ {
+  "rank": 17,
+  "original_image_id": "4fc93974e879732dd11712ea41ac8eb8c4e5a366ead594c8ba59281138e9a663",
+  "file": "4fc93974e879732d.jpg",
+  "total": 4,
+  "criteria": {
+   "is_phenomenon": {
+    "score": 2,
+    "evidence": "A single-exposure photograph of a real rainbow arc spanning the sky above the Vehicle Assembly Building, with the sequence of spectral bands against dark rain cloud and brighter sky inside the arc."
+   },
+   "feature_visible": {
+    "score": 2,
+    "evidence": "The arc is faint but runs continuously from the left horizon over the building to the right of the flagpole. Its red outer band and green and blue-violet inner bands can be told apart."
+   },
+   "x_establishable": {
+    "score": 2,
+    "evidence": "Route r1 by hue: red/orange outer band, green middle band and blue/violet inner band along the arc left of and right of the building."
+   }
+  },
+  "counterfactual_terrain": {
+   "holds": true,
+   "reason": "The arc lies in open sky over the lawn and building. Reversing the colour order only recolours the bands, so the same arc position carries it and no terrain blocks it."
+  },
+  "unsure": 0,
+  "rejected": "",
+  "check_errors": []
+ },
+ {
+  "rank": 18,
+  "original_image_id": "000c8a392e0d61b055ef0cfba2b99960dfac3fc03bd3270b61a931e9993f6220",
+  "file": "000c8a392e0d61b0.jpg",
+  "total": 4,
+  "criteria": {
+   "is_phenomenon": {
+    "score": 2,
+    "evidence": "A single photograph shows a real rainbow leg rising from the tree line into the grey rain sky, left of the flagpole. It is not a depiction or composite. The 'HOUR MINUTE SECOND' lettering on the countdown clock is ordinary writing on an object in the scene."
+   },
+   "feature_visible": {
+    "score": 2,
+    "evidence": "The arc is a smooth curved band with parallel stripes, red/orange on the outer edge through yellow and green to blue on the inner edge. It is somewhat faint and only one leg is in frame, but the colour sequence is plain against the dark sky."
+   },
+   "x_establishable": {
+    "score": 2,
+    "evidence": "Route r1 (visible): the hue of each band can be read directly. The outer edge of the arc is red/orange (long wavelength) and the inner edge is blue/violet (short wavelength), with green and yellow between them."
+   }
+  },
+  "counterfactual_terrain": {
+   "holds": true,
+   "reason": "Swapping the colour order would only recolour the stripes of the arc against the open grey sky. The sky region carries the arc either way, so the terrain still supports it."
+  },
+  "unsure": 0,
+  "rejected": "",
+  "check_errors": []
+ },
+ {
+  "rank": 19,
+  "original_image_id": "41a0ac2839aac58a12231370b677ddac6cb9bc5600436b821ddbb0ebc17fe177",
+  "file": "41a0ac2839aac58a.jpg",
+  "total": 4,
+  "criteria": {
+   "is_phenomenon": {
+    "score": 2,
+    "evidence": "A real single-exposure photo shows a primary rainbow arc rising left of centre against dark grey sky, plus a faint secondary arc to its right; no text or composite."
+   },
+   "feature_visible": {
+    "score": 2,
+    "evidence": "The primary arc shows a clear colour sequence from red/orange to green/blue and is sharp enough to inspect, though it is thin and partly hidden behind trees at its base; the secondary is faint."
+   },
+   "x_establishable": {
+    "score": 2,
+    "evidence": "Hue of the bands along the primary arc (red outer, green middle, blue/violet inner) gives wavelength by r1; the secondary arc also shows reversed order faintly."
+   }
+  },
+  "counterfactual_terrain": {
+   "holds": true,
+   "reason": "The arc stands against open grey sky, so reversing the colour order across its width can be carried by the same band without needing any particular ground."
+  },
+  "unsure": 0,
+  "rejected": "",
+  "check_errors": []
+ },
+ {
+  "rank": 20,
+  "original_image_id": "ec03fc9e4f9babbef1a4996e764235a994c9906de51e63fd6d3056c5f97a792f",
+  "file": "ec03fc9e4f9babbe.jpg",
+  "total": 3,
+  "criteria": {
+   "is_phenomenon": {
+    "score": 2,
+    "evidence": "A real single-exposure photo shows a faint rainbow arc at upper right against dark grey rain clouds, with orange/red outer edge and bluish-green inner side visible."
+   },
+   "feature_visible": {
+    "score": 1,
+    "evidence": "The arc is faint and thin, only a partial segment from the cloud base up to the top-right corner; colours are pale but discernible."
+   },
+   "x_establishable": {
+    "score": 2,
+    "evidence": "r1 visible: red/orange outer band and green/blue inner band of the arc at upper right; the colours are faint so the distinction is modest."
+   }
+  },
+  "counterfactual_terrain": {
+   "holds": true,
+   "reason": "The arc is set against a broad dark cloud sky, so reversing the colour order across its width could be carried by the same arc with no new terrain needed."
+  },
+  "unsure": 1,
+  "rejected": "",
+  "check_errors": []
+ },
+ {
+  "rank": 21,
+  "original_image_id": "6fa8f6ed9a863f4fe4c7e412b3de6b8cd349260016e40507a391c9258b3d9558",
+  "file": "6fa8f6ed9a863f4f.jpg",
+  "total": 3,
+  "criteria": {
+   "is_phenomenon": {
+    "score": 2,
+    "evidence": "A single rainbow leg with continuous red-to-violet stripes descends through grey sky toward the sea; single exposure, no overlaid text."
+   },
+   "feature_visible": {
+    "score": 1,
+    "evidence": "Only one faint, partial leg is visible, narrow and pastel, fading near the top and bottom; no full arc curvature."
+   },
+   "x_establishable": {
+    "score": 2,
+    "evidence": "r1 values: longer wavelength (red/orange) on one outer edge of the band, shorter wavelength (blue/violet) on the other edge, along the rainbow leg."
+   }
+  },
+  "counterfactual_terrain": {
+   "holds": true,
+   "reason": "The band lies against plain grey sky and hills, so reversing the colour order would still show on the same band."
+  },
+  "unsure": 1,
+  "rejected": "",
+  "check_errors": []
+ },
+ {
+  "rank": 22,
+  "original_image_id": "0871e0d958e2e1b1f2a4c11af7eb8c1dca928ec9b5abea996e7ce02b09b64b12",
+  "file": "0871e0d958e2e1b1.jpg",
+  "total": 3,
+  "criteria": {
+   "is_phenomenon": {
+    "score": 2,
+    "evidence": "A real rainbow arc is visible in the upper left, passing through the clouds and descending toward the horizon behind the launch pad; single exposure photograph, no text."
+   },
+   "feature_visible": {
+    "score": 1,
+    "evidence": "The arc is faint, pastel and narrow, partly lost against the bright cloud; the colour bands are discernible but small and low contrast, and only a segment is visible."
+   },
+   "x_establishable": {
+    "score": 2,
+    "evidence": "Hue bands of the rainbow arc (red outer, blue/violet inner) in the upper left sky, route r1, visible; the bands are faint but present."
+   }
+  },
+  "counterfactual_terrain": {
+   "holds": true,
+   "reason": "Swapping the colour order only reverses the hues across the arc's width; the sky arc itself can carry the reversed bands with no terrain needed."
+  },
+  "unsure": 1,
+  "rejected": "",
+  "check_errors": []
+ },
+ {
+  "rank": 23,
+  "original_image_id": "a2d002da28678f052be2405e11c7491728ea8d58817224b46a573eb8c0664d86",
+  "file": "a2d002da28678f05.jpg",
+  "total": 3,
+  "criteria": {
+   "is_phenomenon": {
+    "score": 2,
+    "evidence": "A single-exposure photo shows a real rainbow arc in the blue sky left of the steam plume, with a faint colour sequence over the forested hill; no overlaid text."
+   },
+   "feature_visible": {
+    "score": 1,
+    "evidence": "The arc is visible but faint and pale, partly fading toward the left and hidden by the steam on the right; the secondary bow is barely perceptible."
+   },
+   "x_establishable": {
+    "score": 2,
+    "evidence": "Band hues are visible along the arc (red/orange outer edge, green and yellow, blue/violet inner edge) over the sky above the forested hill, route r1."
+   }
+  },
+  "counterfactual_terrain": {
+   "holds": true,
+   "reason": "The arc is a band across open sky; reversing the colour order would still fit in the same sky area with nothing needed from the ground."
+  },
+  "unsure": 1,
+  "rejected": "",
+  "check_errors": []
+ },
+ {
+  "rank": 24,
+  "original_image_id": "887b865d10dc5dcaca9cb92113c643c1a93c66b34555e09728a6d0bffac68868",
+  "file": "887b865d10dc5dca.jpg",
+  "total": 3,
+  "criteria": {
+   "is_phenomenon": {
+    "score": 2,
+    "evidence": "A single-exposure photo shows a real rainbow arc spanning the sky above the horizon and trees, with a faint secondary/fainter leg on the left; no text or composite visible."
+   },
+   "feature_visible": {
+    "score": 1,
+    "evidence": "The arc is faint and pale, with low saturation. Its coloured stripes are visible but marginal, especially on the left leg."
+   },
+   "x_establishable": {
+    "score": 2,
+    "evidence": "Route r1: hue bands of the arc are visible, with red on the outer edge and blue or violet on the inner edge, though the colours are faint."
+   }
+  },
+  "counterfactual_terrain": {
+   "holds": true,
+   "reason": "The arc is in open sky, so reversing the colour order across its width needs only the sky, and nothing in the ground or objects has to carry it."
+  },
+  "unsure": 1,
+  "rejected": "",
+  "check_errors": []
+ },
+ {
+  "rank": 25,
+  "original_image_id": "86fb54e7f9ba74b7991f73eae79e9d0c2dff82077256a1247ff48c65786e552f",
+  "file": "86fb54e7f9ba74b7.jpg",
+  "total": 3,
+  "criteria": {
+   "is_phenomenon": {
+    "score": 2,
+    "evidence": "A single-exposure photograph of a large rainbow arc over grass, water and trees against dark rain clouds; no confusable matches."
+   },
+   "feature_visible": {
+    "score": 1,
+    "evidence": "The arc is complete but very faint and narrow in a dark grey sky; the colour bands are hard to tell apart, only pale pink/orange and green tints show."
+   },
+   "x_establishable": {
+    "score": 2,
+    "evidence": "Hue of the bands along the arc by r1 is only weakly visible: reddish/orange on the outer edge and greenish/bluish inside, listed as visible values."
+   }
+  },
+  "counterfactual_terrain": {
+   "holds": true,
+   "reason": "Swapping the colour order only needs the sky arc, which is open sky and can carry reversed bands; no ground feature is needed."
+  },
+  "unsure": 1,
+  "rejected": "",
+  "check_errors": []
+ },
+ {
+  "rank": 26,
+  "original_image_id": "22507652747e87eca334daccc122d3ecfa9806f275855de0d3f49e05838b544e",
+  "file": "22507652747e87ec.jpg",
+  "total": 3,
+  "criteria": {
+   "is_phenomenon": {
+    "score": 2,
+    "evidence": "A real single-exposure photo of a rainbow leg arching down from the grey rain sky to the treeline left of centre, with red-to-violet banding visible though faint."
+   },
+   "feature_visible": {
+    "score": 1,
+    "evidence": "The arc is a long, soft, fairly faint band; the colour sequence is visible but pastel and only one leg is in frame, so it is somewhat marginal."
+   },
+   "x_establishable": {
+    "score": 2,
+    "evidence": "r1 visible: the red/orange outer band and the blue/violet inner band along the rainbow's length are read by hue; the hues are subtle."
+   }
+  },
+  "counterfactual_terrain": {
+   "holds": true,
+   "reason": "Swapping the colour order only recolours the band across its width, which is a continuous strip in open sky, so nothing in the scene blocks it."
+  },
+  "unsure": 1,
+  "rejected": "",
+  "check_errors": []
+ },
+ {
+  "rank": 27,
+  "original_image_id": "a8fa3f19e30c760f5ca8463830d389d3b3ff53c931036ab8a186fc335ed14a5f",
+  "file": "a8fa3f19e30c760f.jpg",
+  "total": 3,
+  "criteria": {
+   "is_phenomenon": {
+    "score": 1,
+    "evidence": "A faint multicoloured arc spans the sky above the red icebreaker and the buildings. The frame is an extreme panorama of about 3.5:1, which suggests stitched exposures. The source does not say so, so I cannot confirm it is a single exposure."
+   },
+   "feature_visible": {
+    "score": 1,
+    "evidence": "The full arc is traceable from the left horizon over the ship to the right, but it is pale and thin against the blue sky and clouds. The colour banding is only faintly visible."
+   },
+   "x_establishable": {
+    "score": 2,
+    "evidence": "Route r1: the outer edge of the arc is reddish/orange and the inner edge is bluish/violet, read from the band hues across the arc in the sky above the ship."
+   }
+  },
+  "counterfactual_terrain": {
+   "holds": true,
+   "reason": "The arc is carried by open sky, so reversing the colour order across its width needs no particular ground or objects."
+  },
+  "unsure": 2,
+  "rejected": "",
+  "check_errors": []
+ },
+ {
+  "rank": 28,
+  "original_image_id": "80ef6010654cb152984ca8ae7869a5c5ce97d35dcc9eb407290259ac0b7ba16d",
+  "file": "80ef6010654cb152.jpg",
+  "total": 3,
+  "criteria": {
+   "is_phenomenon": {
+    "score": 1,
+    "evidence": "A thin, faint multicoloured arc crosses the upper-right sky above the ruined walls, which fits a rainbow. The source title says 'rainbow edit', so it may have been added or boosted, and the picture alone cannot settle that."
+   },
+   "feature_visible": {
+    "score": 1,
+    "evidence": "The arc is narrow and pale, and the bands are hard to tell apart. It fades out toward the top and ends behind the stonework, so it is visible but marginal."
+   },
+   "x_establishable": {
+    "score": 2,
+    "evidence": "Route r1: the hue of the bands in the arc across the upper-right sky. Red or orange sits on the outer edge (longer wavelength) and blue or violet on the inner edge (shorter), though both are faint."
+   }
+  },
+  "counterfactual_terrain": {
+   "holds": true,
+   "reason": "The arc runs across open sky, so reversing the colour order along its width would need nothing from the ground or the buildings."
+  },
+  "unsure": 2,
+  "rejected": "",
+  "check_errors": []
+ },
+ {
+  "rank": 29,
+  "original_image_id": "0d8f997a500a70fa76317c7968cdd29122eeb1dac85aed390d7b84ae5fb1d7bb",
+  "file": "0d8f997a500a70fa.jpg",
+  "total": 2,
+  "criteria": {
+   "is_phenomenon": {
+    "score": 1,
+    "evidence": "A faint moonbow arc with a hint of colour rises from the waterfall's spray at lower left, but the night exposure is clearly long (stars, smooth water) and the colours are faint, so it matches the listed confusable of a long-exposure moonbow photo; it can't be confirmed as a true spectral rainbow."
+   },
+   "feature_visible": {
+    "score": 1,
+    "evidence": "The arc is small, faint and low in the frame beside the spray at lower left; the colour banding is only just discernible."
+   },
+   "x_establishable": {
+    "score": 2,
+    "evidence": "Only a faint colour sequence in the small arc at lower left near the fall's spray; hues are weak, so values are marginally readable (red outer, blue/violet inner)."
+   }
+  },
+  "counterfactual_terrain": {
+   "holds": true,
+   "reason": "Swapping the colour order only recolours the arc's stripes in the same spray area; the arc itself carries it."
+  },
+  "unsure": 2,
+  "rejected": "",
+  "check_errors": []
+ },
+ {
+  "rank": 30,
+  "original_image_id": "630c91b84f4e510983b4b7e0144fc9fbcab44ca2518df0a58d260f0cea89f676",
+  "file": "630c91b84f4e5109.jpg",
+  "total": 2,
+  "criteria": {
+   "is_phenomenon": {
+    "score": 1,
+    "evidence": "A faint rainbow-like tinge of pastel colour appears over the white falling water at lower centre; it is a single photograph, but the arc is very weak and its shape and colour sequence can hardly be told apart."
+   },
+   "feature_visible": {
+    "score": 1,
+    "evidence": "The coloured band is faint, partly washed out by white water and rock, and no clear arc with parallel stripes can be inspected."
+   },
+   "x_establishable": {
+    "score": 2,
+    "evidence": "The faint bands of the bow over the water at lower centre carry hue (reddish/orange vs bluish) by r1, though the colours are weak."
+   }
+  },
+  "counterfactual_terrain": {
+   "holds": true,
+   "reason": "The spray over the falls at lower centre could carry the reversed colour order, since the bow lies on water mist."
+  },
+  "unsure": 2,
+  "rejected": "",
+  "check_errors": []
+ },
+ {
+  "rank": 31,
+  "original_image_id": "da253d07b64afd142d0770c4dd30002212f042e474cc27c957b1e37dcdf9d94b",
+  "file": "da253d07b64afd14.jpg",
+  "total": 2,
+  "criteria": {
+   "is_phenomenon": {
+    "score": 1,
+    "evidence": "A short rainbow segment is in the sky at top centre and its reflection shows in the lake at bottom, but the image is heavily saturated and HDR-processed, so it may be an edited image; it is hard to tell."
+   },
+   "feature_visible": {
+    "score": 1,
+    "evidence": "Only a small fragment of the arc is visible in the sky (about 80 px wide) and a smaller piece is reflected in the water, so the full arc is not shown, though the colour bands are visible."
+   },
+   "x_establishable": {
+    "score": 2,
+    "evidence": "Hue of the bands in the sky arc fragment (red/orange on the outer side, green, blue/violet on the inner side) and in the lake reflection give wavelength by r1."
+   }
+  },
+  "counterfactual_terrain": {
+   "holds": true,
+   "reason": "Swapping the colour order would only recolour the bands within the sky arc and its lake reflection, and the sky and water can carry that."
+  },
+  "unsure": 2,
+  "rejected": "",
+  "check_errors": []
+ },
+ {
+  "rank": 32,
+  "original_image_id": "3ef6361cb27cac399a061e11327def50e15355d8c3ab9eadbfe618c143a52c02",
+  "file": "3ef6361cb27cac39.jpg",
+  "total": 2,
+  "criteria": {
+   "is_phenomenon": {
+    "score": 1,
+    "evidence": "A very faint hint of a spray bow may be present across the waterfall mid-height, but it is barely distinguishable; cannot tell confidently it is a rainbow."
+   },
+   "feature_visible": {
+    "score": 1,
+    "evidence": "Faint, small pastel colour arc at the waterfall around mid-height; marginal, not inspectable as a clear arc."
+   },
+   "x_establishable": {
+    "score": 0,
+    "evidence": "No clearly distinguishable coloured bands visible to read hues; the source description only says 'rainbow' without giving a wavelength value, so none listed."
+   }
+  },
+  "counterfactual_terrain": {
+   "holds": true,
+   "reason": "The waterfall spray at mid-height could carry a bow whose colour order is reversed; the layout is the same, so the swap is possible."
+  },
+  "unsure": 2,
+  "rejected": "",
+  "check_errors": []
+ },
+ {
+  "rank": 33,
+  "original_image_id": "0ed11782413e40161fd31d0f78bc21f00d2c7af09e90996edf764b61d949ef06",
+  "file": "0ed11782413e4016.jpg",
+  "total": 2,
+  "criteria": {
+   "is_phenomenon": {
+    "score": 0,
+    "evidence": "The picture shows a red-only arc in a red sky, matching the confusable 'Monochrome or red rainbow at sunset'; the multicoloured spectral sequence is absent."
+   },
+   "feature_visible": {
+    "score": 1,
+    "evidence": "A faint curved arc is visible in the upper left, but it shows only red with no colour sequence across its width."
+   },
+   "x_establishable": {
+    "score": 0,
+    "evidence": "The only hue is red across the whole arc, so there are no distinct bands to compare. The source description states no wavelength values, so none are listed."
+   }
+  },
+  "counterfactual_terrain": {
+   "holds": true,
+   "reason": "The wide open sky above the trees and house has room for an arc with the colour order swapped, so nothing in the layout blocks it."
+  },
+  "unsure": 1,
+  "rejected": "",
+  "check_errors": []
+ },
+ {
+  "rank": 34,
+  "original_image_id": "1208b7d690d095d3f175eb320209a0af1bc13ab8222ba27a5e52aae5e6f2c309",
+  "file": "1208b7d690d095d3.jpg",
+  "total": 1,
+  "criteria": {
+   "is_phenomenon": {
+    "score": 0,
+    "evidence": "The concentric coloured rings surround the small shadow of the aircraft on the cloud below. That is a glory, which is listed as a confusable. The source description calls it a rainbow, but the picture shows a glory."
+   },
+   "feature_visible": {
+    "score": 1,
+    "evidence": "The coloured rings are visible but soft and pastel. They are also small and form concentric rings, not a rainbow arc with a red-to-violet band sequence."
+   },
+   "x_establishable": {
+    "score": 2,
+    "evidence": "The ring hues (orange/red outer, blue/green inner) could give wavelength by the visible route. The structure is a glory, not a rainbow, so I list the values only tentatively."
+   }
+  },
+  "counterfactual_terrain": {
+   "holds": true,
+   "reason": "The rings lie on a broad, uniform cloud deck. Swapping the colour order would still fit the ring bands, so nothing in the scene blocks it."
+  },
+  "unsure": 1,
+  "rejected": "",
+  "check_errors": []
+ },
+ {
+  "rank": 35,
+  "original_image_id": "c36c095133c65be0102f31119e6baaab60b0a02ab677ecb6b1f296fa826d92bc",
+  "file": "c36c095133c65be0.jpg",
+  "total": 1,
+  "criteria": {
+   "is_phenomenon": {
+    "score": 0,
+    "evidence": "This is a painting (Koch's Noah's sacrifice landscape), not a photograph; the rainbow arc is a painted depiction, which the sheet lists as a confusable (paintings, illustrations)."
+   },
+   "feature_visible": {
+    "score": 1,
+    "evidence": "A faint painted rainbow arc curves across the upper left sky, but it is pale and the colour bands are barely distinguishable."
+   },
+   "x_establishable": {
+    "score": 0,
+    "evidence": "No reliable values listed: the painted arc's hues are too faint to read as bands, and the source description is empty."
+   }
+  },
+  "counterfactual_terrain": {
+   "holds": true,
+   "reason": "The painted arc sits in open sky, so reversing its colour order would need no other part of the scene to change."
+  },
+  "unsure": 1,
+  "rejected": "",
+  "check_errors": []
+ },
+ {
+  "rank": 36,
+  "original_image_id": "acb86db9b7bbfbfdf60a3ec44f870645d9c17c5624ca9acc850c0d55c64e2856",
+  "file": "acb86db9b7bbfbfd.jpg",
+  "total": 1,
+  "criteria": {
+   "is_phenomenon": {
+    "score": 0,
+    "evidence": "Glory and fogbow, both confusables."
+   },
+   "feature_visible": {
+    "score": 1,
+    "evidence": "Faint, small ring."
+   },
+   "x_establishable": {
+    "score": 0,
+    "evidence": "None."
+   }
+  },
+  "counterfactual_terrain": {
+   "holds": false,
+   "reason": "No rainbow arc."
+  },
+  "unsure": 2,
+  "rejected": "",
+  "check_errors": []
+ },
+ {
+  "rank": 37,
+  "original_image_id": "58c8700d5f2da532a0028c7da7fae9db7ebc1f778e731c7900d8b131f42c615b",
+  "file": "58c8700d5f2da532.jpg",
+  "total": 1,
+  "criteria": {
+   "is_phenomenon": {
+    "score": 0,
+    "evidence": "This is an oil painting (visible canvas texture and painterly brushwork), not a photograph; paintings are listed confusables (drawings, paintings, illustrations). The rainbow in the mist and the faint arc at upper left are depicted, not photographed."
+   },
+   "feature_visible": {
+    "score": 1,
+    "evidence": "A small rainbow fragment is visible in the mist at centre-left and a faint arc at upper left, but both are small and pale."
+   },
+   "x_establishable": {
+    "score": 0,
+    "evidence": "None listed: the picture is a painting, so no real scene hue values are established, though the rainbow bands would carry hue."
+   }
+  },
+  "counterfactual_terrain": {
+   "holds": true,
+   "reason": "The rainbow arcs sit in mist and sky areas that could carry a reversed colour order just as well."
+  },
+  "unsure": 1,
+  "rejected": "",
+  "check_errors": []
+ },
+ {
+  "rank": 38,
+  "original_image_id": "09f5aeedd9cc6baf9a236d43b901f4fab303690f201e9ab434a0df0c42c757d5",
+  "file": "09f5aeedd9cc6baf.jpg",
+  "total": 1,
+  "criteria": {
+   "is_phenomenon": {
+    "score": 0,
+    "evidence": "This is an oil painting (Frederic Edwin Church, The Aegean Sea), not a photograph of a real rainbow; it matches the confusable 'Drawings, paintings, illustrations'."
+   },
+   "feature_visible": {
+    "score": 1,
+    "evidence": "Two rainbow arcs are painted at right over the bay, but they are depicted and faint/translucent, not an actual optical rainbow."
+   },
+   "x_establishable": {
+    "score": 0,
+    "evidence": "Painted band hues exist on the rainbow arcs, but as a painting it is not a real scene; no reliable wavelength values are listed."
+   }
+  },
+  "counterfactual_terrain": {
+   "holds": true,
+   "reason": "The arcs hang over open bay and sky, so reversed colour order could be painted there without needing any terrain."
+  },
+  "unsure": 1,
+  "rejected": "",
+  "check_errors": []
+ },
+ {
+  "rank": 39,
+  "original_image_id": "57a817f17f2c741055f53213e13c8f46366b3e75883fc4ee602efc3737abe11c",
+  "file": "57a817f17f2c7410.jpg",
+  "total": 1,
+  "criteria": {
+   "is_phenomenon": {
+    "score": 0,
+    "evidence": "No rainbow arc anywhere in the sky; scene is a beach coastline with paragliders. 'Rainbow Beach' is only a place name, and the title is not evidence. The coloured sand cliffs and blue-green sea are not a spectral arc."
+   },
+   "feature_visible": {
+    "score": 0,
+    "evidence": "No multicoloured arc of spectral light is visible; the sky is blue with thin cloud. The red and yellow paraglider wings are not a rainbow."
+   },
+   "x_establishable": {
+    "score": 0,
+    "evidence": "No rainbow bands are present, so no wavelength values can be listed by any route; the source description is empty."
+   }
+  },
+  "counterfactual_terrain": {
+   "holds": false,
+   "reason": "There is no arc to swap; the sky opposite the sun has no rain or spray, so no place in this picture could carry a reversed colour sequence of a rainbow."
+  },
+  "unsure": 1,
+  "rejected": "",
+  "check_errors": []
+ },
+ {
+  "rank": 40,
+  "original_image_id": "023d7766a4a506256214b01cfa32fdd9977e80dd24bd411292e0afcc1cb4b28c",
+  "file": "023d7766a4a50625.png",
+  "total": 1,
+  "criteria": {
+   "is_phenomenon": {
+    "score": 0,
+    "evidence": "It is a historical engraved diagram of light paths in a raindrop (points A, B, C, D, E, with dotted arcs), not a photograph of a rainbow. This matches the confusable 'diagrams of light paths in a raindrop'."
+   },
+   "feature_visible": {
+    "score": 0,
+    "evidence": "There is no multicoloured arc of spectral light. The image is black ink on white, and the dotted arcs only mark geometry."
+   },
+   "x_establishable": {
+    "score": 0,
+    "evidence": "No hues or wavelengths are visible anywhere, since the image is monochrome. The source description states no value of x, so nothing is listed."
+   }
+  },
+  "counterfactual_terrain": {
+   "holds": false,
+   "reason": "The diagram has no coloured bands. At the dotted arcs where the stripes would have to appear, there is only black ink on white, so nothing could carry a swapped colour order."
+  },
+  "unsure": 1,
+  "rejected": "text in picture",
+  "check_errors": []
+ },
+ {
+  "rank": 41,
+  "original_image_id": "1f21803caf2a800f6ffeed16c01866a1a66298f6f3edc3f6838adfbdbc5a8b14",
+  "file": "1f21803caf2a800f.jpg",
+  "total": 3,
+  "criteria": {
+   "is_phenomenon": {
+    "score": 2,
+    "evidence": "A real rainbow arc crosses the cloudy sky from upper left down to the horizon behind the flag, with a faint secondary arc above; single exposure photo."
+   },
+   "feature_visible": {
+    "score": 1,
+    "evidence": "The arc is fairly faint and pastel, thin against the bright cloud; colours (green, yellow, red) are discernible but low contrast, and it is partly lost in the upper left."
+   },
+   "x_establishable": {
+    "score": 2,
+    "evidence": "Hue bands of the primary arc (red/orange outer, green middle, blue/violet inner) listed under r1."
+   }
+  },
+  "counterfactual_terrain": {
+   "holds": true,
+   "reason": "Swapping the colour order only recolours the arc across the sky, which has ample space; no terrain is needed to carry it."
+  },
+  "unsure": 1,
+  "rejected": "text in picture",
+  "check_errors": []
+ }
+]

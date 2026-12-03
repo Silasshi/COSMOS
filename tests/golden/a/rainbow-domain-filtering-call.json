@@ -1,0 +1,49 @@
+{
+ "timestamp_utc": "2026-09-05T22:18:49Z",
+ "step": "data-filtering.domain-filtering",
+ "model_requested": "claude-opus-5",
+ "model_actual": "claude-opus-5",
+ "prompt_version": "v3.1 (2026-09-06)",
+ "prompt_sha256": "f8ca8b900995089ad6f3092e508a38ef82aec06c8ad594d03e82e7081e55c8fe",
+ "input_sha256s": [
+  "c842a28ed01a07c2981aad0bb7bd263b55888bf12f38d00b57c879acb3c8f7eb"
+ ],
+ "output_sha256": "091adffbaa37a1dcc013abe41b6ab8a76e4bc78883f077331d2f522d25e645ca",
+ "output_text": "{\"verdict\":\"admit\",\"discipline\":\"physics\"}",
+ "response_id": "5da51a2b-a7d2-469d-8fb4-da74f8f7a245",
+ "round": 1,
+ "phen_id": "phen-03486",
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 14214,
+  "cache_read_input_tokens": 1902,
+  "output_tokens": 110,
+  "output_tokens_details": {
+   "thinking_tokens": 31
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 14214,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "not_available",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 110,
+    "cache_read_input_tokens": 1902,
+    "cache_creation_input_tokens": 14214,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 14214
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard"
+ }
+}

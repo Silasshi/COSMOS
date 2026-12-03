@@ -1,0 +1,200 @@
+{
+ "payload": {
+  "verdict": "designable",
+  "death": "",
+  "reason": "The bow in this scene runs from red on its outer edge to blue on its inner edge, and the hue of each band gives its wavelength. A reversed bow, a uniformly white bow and a bow with green on its inner edge can each be drawn as an edit and told apart. One stipulated sentence rules out each real cause that could produce the same picture.",
+  "modification": {
+   "class": "relation"
+  },
+  "candidates": [
+   {
+    "id": "c1",
+    "menu_id": "m1",
+    "role": "gold",
+    "reason": "This is the real law. Its picture is the unedited scene, with red on the outer edge and blue on the inner edge of the bow.",
+    "constant": "",
+    "pivot": "",
+    "refs": [
+     "q5",
+     "q6",
+     "q7"
+    ],
+    "x_star_values": [],
+    "blocked_by": []
+   },
+   {
+    "id": "c2",
+    "menu_id": "m2",
+    "role": "gold",
+    "reason": "Swapping the colour order (blue outside, red inside) can be drawn along the visible arc and reads opposite to the real bow on both edges. k1 rules out both look-alike cases: a secondary bow seen alone, and an ice halo.",
+    "constant": "",
+    "pivot": "",
+    "refs": [
+     "q1",
+     "q5",
+     "q6"
+    ],
+    "x_star_values": [],
+    "blocked_by": [
+     "k1",
+     "k1"
+    ]
+   },
+   {
+    "id": "c3",
+    "menu_id": "m3",
+    "role": "gold",
+    "reason": "A colourless, uniform arc can be drawn in place of the banded one and differs from every other picture. k1 and k2 rule out moonbows, fogbows, red bows at sunset and washed-out bows.",
+    "constant": "the refractive index of water at the green, middle-wavelength band of the bow",
+    "pivot": "",
+    "refs": [
+     "q4"
+    ],
+    "x_star_values": [],
+    "blocked_by": [
+     "k2",
+     "k1",
+     "k2",
+     "k1"
+    ]
+   },
+   {
+    "id": "c4",
+    "menu_id": "m5",
+    "role": "gold",
+    "reason": "If the index were highest at green, the green band would sit on the inner edge and red and violet would overlap into a blend on the outer edge. This can be drawn and differs from the real, reversed and white pictures. k3 rules out supernumerary bands and sea spray.",
+    "constant": "",
+    "pivot": "the wavelength of the green band, in the middle of the bow's colours",
+    "refs": [
+     "q4"
+    ],
+    "x_star_values": [],
+    "blocked_by": [
+     "k3",
+     "k3"
+    ]
+   }
+  ],
+  "x": {
+   "route": "r1",
+   "values": [
+    {
+     "value": "blue or violet (shortest wavelength)",
+     "refs": [
+      "q3"
+     ]
+    },
+    {
+     "value": "green (middle wavelength)",
+     "refs": [
+      "q4"
+     ]
+    },
+    {
+     "value": "red or orange (longest wavelength)",
+     "refs": [
+      "q2"
+     ]
+    }
+   ],
+   "threshold_basis": {
+    "sides": [],
+    "refs": [],
+    "sentences": []
+   },
+   "scene_fact": {
+    "context": "",
+    "sentences": [],
+    "refs": []
+   },
+   "high_side": "",
+   "peak_side": {
+    "side": "",
+    "context": ""
+   }
+  },
+  "context": [
+   {
+    "id": "k1",
+    "text": "The arc is the primary rainbow, standing in falling rain beneath a dark rain cloud on the side of the sky opposite the Sun.",
+    "source": "stipulation",
+    "sentences": [],
+    "refs": [
+     "q13",
+     "q10"
+    ],
+    "serves": [
+     "anomaly-counterfactual",
+     "form-counterfactual"
+    ]
+   },
+   {
+    "id": "k2",
+    "text": "It is daytime, and the afternoon Sun stands well above the horizon, lighting the rain with white daylight.",
+    "source": "stipulation",
+    "sentences": [],
+    "refs": [
+     "q12"
+    ],
+    "serves": [
+     "anomaly-counterfactual",
+     "form-counterfactual"
+    ]
+   },
+   {
+    "id": "k3",
+    "text": "The rain comes down as heavy, large drops of fresh water over an inland city on a river.",
+    "source": "stipulation",
+    "sentences": [],
+    "refs": [
+     "q13"
+    ],
+    "serves": [
+     "anomaly-counterfactual",
+     "form-counterfactual"
+    ]
+   }
+  ],
+  "editing": {
+   "edit_regions": [
+    {
+     "of": "q1",
+     "cells": [
+      "A1",
+      "B1",
+      "B2",
+      "B3",
+      "C3",
+      "C4",
+      "D4",
+      "C5",
+      "D5"
+     ]
+    }
+   ],
+   "scene_invariants": [
+    "q13",
+    "q16"
+   ],
+   "x_cues": [
+    "q12"
+   ],
+   "paired": []
+  }
+ },
+ "check_errors": [],
+ "verdict": "designable",
+ "death": "",
+ "reason": "The bow in this scene runs from red on its outer edge to blue on its inner edge, and the hue of each band gives its wavelength. A reversed bow, a uniformly white bow and a bow with green on its inner edge can each be drawn as an edit and told apart. One stipulated sentence rules out each real cause that could produce the same picture.",
+ "checks": {
+  "real_check": [],
+  "set_aside": [],
+  "demoted": {
+   "c4": "dropped: the real image does not rule it out"
+  },
+  "to_reason": [
+   "c2",
+   "c3"
+  ]
+ }
+}

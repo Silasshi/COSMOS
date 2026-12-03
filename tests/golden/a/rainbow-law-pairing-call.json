@@ -1,0 +1,49 @@
+{
+ "timestamp_utc": "2026-09-06T03:39:53Z",
+ "step": "data-filtering.law-pairing",
+ "model_requested": "claude-opus-5",
+ "model_actual": "claude-opus-5",
+ "prompt_version": "v3.2 (2026-09-06)",
+ "prompt_sha256": "dec0c3afb6785c9866f1cbb2a515c6ff3bdeff80196267db4bae31cb4e323f5d",
+ "input_sha256s": [
+  "b21b39e896757e04d81aec1d7c2df80f9459b5ab53ce28386c3a26c7040c7a41"
+ ],
+ "output_sha256": "95ff325470b585cd2211c26d07ec343dfe27bbb17f928574871b5a4b6a2bc409",
+ "output_text": "{\"verdict\":\"paired\",\"defining_feature\":\"a multicoloured circular arc of spectral light in the sky\",\"variable\":\"its wavelength\",\"variable_quote\":\"Furthermore, the amount by which light is refracted depends upon its wavelength, and hence its colour.\",\"justification\":\"The quoted sentence states that how much light is refracted—and hence which colour appears where in the bow—is set by the light's wavelength.\",\"other_candidates\":[\"refractive index of the droplet material\",\"size of the water droplets\",\"number of internal reflections in the droplet\"]}",
+ "response_id": "da3cd930-c6ee-4c66-8302-be1c0d8d1828",
+ "round": 1,
+ "phen_id": "phen-03486",
+ "usage": {
+  "input_tokens": 2,
+  "cache_creation_input_tokens": 14227,
+  "cache_read_input_tokens": 1657,
+  "output_tokens": 465,
+  "output_tokens_details": {
+   "thinking_tokens": 161
+  },
+  "server_tool_use": {
+   "web_search_requests": 0,
+   "web_fetch_requests": 0
+  },
+  "service_tier": "standard",
+  "cache_creation": {
+   "ephemeral_1h_input_tokens": 14227,
+   "ephemeral_5m_input_tokens": 0
+  },
+  "inference_geo": "not_available",
+  "iterations": [
+   {
+    "input_tokens": 2,
+    "output_tokens": 465,
+    "cache_read_input_tokens": 1657,
+    "cache_creation_input_tokens": 14227,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 14227
+    },
+    "type": "message"
+   }
+  ],
+  "speed": "standard"
+ }
+}

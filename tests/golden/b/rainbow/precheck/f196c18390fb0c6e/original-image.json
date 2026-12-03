@@ -1,0 +1,137 @@
+{
+ "file_title": "Rainbow over Unterer Rheinweg, Basel, Switzerland julesvernex2-2.jpg",
+ "source": "local",
+ "origin": "local:rainbow-basel.licensing.json",
+ "source_url": "https://commons.wikimedia.org/wiki/File:Rainbow_over_Unterer_Rheinweg,_Basel,_Switzerland_julesvernex2-2.jpg",
+ "file_url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Rainbow_over_Unterer_Rheinweg%2C_Basel%2C_Switzerland_julesvernex2-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+ "thumb_url": "candidates/f196c18390fb0c6e.jpg",
+ "mime": "image/jpeg",
+ "width": 1920,
+ "height": 2880,
+ "sha1": "30a110d6236603cd92ce148b9cf3ad1bb51ae2f3",
+ "license": "CC-BY-SA",
+ "license_short": "CC-BY-SA-4.0",
+ "license_evidence_url": "https://commons.wikimedia.org/wiki/File:Rainbow_over_Unterer_Rheinweg,_Basel,_Switzerland_julesvernex2-2.jpg",
+ "author": "Jules Verne Times Two",
+ "title": "Rainbow over Unterer Rheinweg, Basel, Switzerland julesvernex2-2.jpg",
+ "description": "",
+ "credit": "licensing record rainbow-basel.licensing.json; verification: verified",
+ "original_image_id": "f196c18390fb0c6e3495156aa7792cda8890f7afbca25173883e18d8a7833baa",
+ "local_file": "f196c18390fb0c6e.jpg",
+ "dhash": 25797817138041079399938262122369440860964562762933752015880349350196934963398,
+ "expectations": {
+  "phenomenon_summary": {
+   "lead_verbatim": "A rainbow is an optical phenomenon caused by refraction, internal reflection and dispersion of light in water droplets resulting in a continuous spectrum of light appearing in the sky. The rainbow takes the form of a multicoloured circular arc. Rainbows caused by sunlight always appear in the section of sky directly opposite the sun.",
+   "plain": "A rainbow is a curved band of colours, from red through yellow and green to blue and violet. It appears in rain, mist or spray on the side of the sky opposite the sun."
+  },
+  "feature_appearance": "A smooth, evenly curved arc made of parallel coloured stripes running along its length. Across its width the stripes go in a continuous sequence of red, orange, yellow, green, blue and violet. The colours blend into each other with no hard edges, and they are often less saturated than paint or a screen. Usually only part of a circle is visible: a semicircle or less arching up from the ground or the horizon, or just one leg or segment rising from the landscape or water. From aircraft, cliffs or close to spray, it can sometimes be a full circle. The band is narrow compared with the arc. The whole bow spans a very large part of the sky, so wide-angle shots show landscape, trees, buildings or a waterfall under it. Close-up spray bows look small but have the same shape and colour sequence. It is translucent: clouds, hills or rain show through it. It usually stands against dark rain clouds or grey rain, with brighter sky inside the arc than outside. In spray, it hangs in the mist near a waterfall, fountain, hose or sprinkler, or in waves breaking at sea, with the sun behind the camera. Shadows in the scene point toward the bow.",
+  "extra_manifestations": [
+   "Secondary (double) rainbow: a fainter, wider concentric arc outside the main one, with its colours in the opposite order",
+   "Alexander's band: a noticeably darker strip of sky between the primary and secondary arcs",
+   "Brighter sky inside the primary arc than outside it",
+   "Supernumerary bands: narrow, faint pastel pink, purple and green stripes just inside the main arc",
+   "Reflected rainbow: a mirror image of the arc in a lake, sea or puddle below the horizon",
+   "Reflection rainbow: an extra, more steeply arched bow crossing the normal one at the horizon, above a large calm water surface",
+   "Twinned rainbow: two arcs that split from a single base, with the same colour order",
+   "Spray bow: a small arc in waterfall, fountain, hose or sea spray in the foreground"
+  ],
+  "confusables": [
+   "Circumhorizontal arc ('fire rainbow'): a nearly flat, brightly coloured band low in the sky below a high sun, often in wispy ice clouds; made by ice crystals, not water drops",
+   "Circumzenithal arc: a short coloured arc high overhead above the sun, bowed the other way like an upside-down smile; an ice halo",
+   "22-degree halo: a pale ring around the sun or moon (not opposite it), mostly white with a faint reddish inner edge",
+   "Sun dogs: bright coloured spots on either side of the sun",
+   "Glory: small concentric coloured rings around the shadow of an aircraft or person on cloud or fog below",
+   "Iridescent or nacreous clouds: patches of pastel colour inside clouds near the sun, not an arc",
+   "Fogbow: a broad, almost white arc in fog with barely any colour",
+   "Monochrome or red rainbow at sunset: an arc that is red or orange only",
+   "Moonbow that looks white, or a long-exposure moonbow photo",
+   "Lens flare: coloured rings or streaks starting from the sun inside the frame",
+   "Spectra cast by a prism, crystal or window glass onto walls or floors; colours on CDs, oil films or soap bubbles",
+   "Stitched panoramas or composites of a rainbow, and edited images with saturation boosted or bows added",
+   "Drawings, paintings, illustrations, renderings, rainbow flags, logos, coloured lighting, painted rainbows on walls or roads",
+   "Diagrams of light paths in a raindrop; simulated or computed rainbow images",
+   "Laboratory flask or cylinder demonstrations projected onto a screen, if they are taken to be sky rainbows"
+  ],
+  "queries": [
+   "rainbow",
+   "rainbow over landscape after rain",
+   "double rainbow",
+   "full circle rainbow from aircraft",
+   "rainbow at waterfall spray",
+   "rainbow in fountain mist",
+   "rainbow over sea",
+   "rainbow against dark storm clouds",
+   "primary and secondary rainbow Alexander's band",
+   "rainbow reflected in lake"
+  ],
+  "categories": [
+   "Rainbows",
+   "Double rainbows",
+   "Rainbows in waterfalls",
+   "Full-circle rainbows",
+   "Supernumerary rainbows"
+  ],
+  "rater_guide": {
+   "what_it_is": "A rainbow is a coloured arc that forms when sunlight passes into raindrops or spray, bounces off the back of each drop and comes out again. It is seen opposite the sun.",
+   "law": "Each colour of light (wavelength) is bent by a different amount in the drops. That is why the colours separate into distinct bands across the arc.",
+   "good_photo_shows": "A single, ordinary photo of a real rainbow where at least two bands can be clearly seen. One must be at the red/orange edge and one at the blue/violet edge, each a separate stripe along the arc.",
+   "does_not_count": "Flat 'fire rainbows' or rings around the sun, whitish fogbows, red-only sunset bows, prism or flare colours, panoramas, edited or composite images, and drawings or flags."
+  }
+ },
+ "screening": {
+  "criteria": {
+   "is_phenomenon": {
+    "score": 2,
+    "evidence": "A single real photograph shows a rainbow arc descending diagonally from the top left through dark storm clouds to the buildings on the right. Its colours run from red to violet in sequence."
+   },
+   "feature_visible": {
+    "score": 2,
+    "evidence": "The band is bright, sharp and wide. Its stripes are clearly visible against the dark grey-blue sky over most of the frame, from the top left down to the rooftops."
+   },
+   "x_establishable": {
+    "score": 2,
+    "evidence": "Route r1 gives the wavelength by hue. Red/orange is on the outer (right) edge of the band and blue/violet on the inner (left) edge of the same arc."
+   }
+  },
+  "has_text": false,
+  "false_colour": false,
+  "false_colour_basis": "",
+  "content": "A bright rainbow arcs diagonally from the upper left down to the rooftops right of centre. It sits against dark storm clouds, above a riverside row of buildings and the water. Its outer, lower-right edge is red/orange, its middle is yellow and green, and its inner, upper-left edge is blue/violet.",
+  "x_values_seen": [
+   {
+    "value": "longer wavelength (red/orange)",
+    "where": "outer edge of the rainbow band, the right/lower side of the arc",
+    "route": "r1",
+    "how": "visible",
+    "side": "",
+    "basis": "red-orange hue of the band"
+   },
+   {
+    "value": "middle wavelength (green/yellow)",
+    "where": "middle of the band",
+    "route": "r1",
+    "how": "visible",
+    "side": "",
+    "basis": "green-yellow hue"
+   },
+   {
+    "value": "shorter wavelength (blue/violet)",
+    "where": "inner edge of the band, the left/upper side of the arc",
+    "route": "r1",
+    "how": "visible",
+    "side": "",
+    "basis": "blue-violet hue"
+   }
+  ],
+  "context_places": [],
+  "total": 5,
+  "reason": "A large, clear, real rainbow against dark clouds with no text, and the colour sequence is plain to read.",
+  "counterfactual_terrain": {
+   "holds": true,
+   "reason": "The rainbow is in open sky. Swapping the colour order only recolours the band, which is wide and sharp enough to carry it."
+  }
+ },
+ "reading": {
+  "facts_file": "02d-reading/f196c18390fb0c6e/facts.json"
+ }
+}

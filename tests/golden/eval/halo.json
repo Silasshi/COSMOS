@@ -1,0 +1,2365 @@
+{
+ "package": {
+  "phenomenon_name_id": "22-halo-6f49a33e",
+  "phen_id": "phen-00010",
+  "state": "assembled",
+  "identity": {},
+  "seed": "e6f0bd59230da77ff9ac5a387435aaac2035d004b5090704ec60c9899c1432cf",
+  "order": {
+   "anomaly": [
+    "consistent",
+    "inconsistent"
+   ],
+   "law": [
+    "d2",
+    "no-law",
+    "tested",
+    "d1"
+   ],
+   "form": [
+    "c2",
+    "c4",
+    "c1",
+    "c3"
+   ]
+  },
+  "letters": {
+   "anomaly": {
+    "consistent": "A",
+    "inconsistent": "B",
+    "cannot-determine": "C"
+   },
+   "law": {
+    "d2": "A",
+    "no-law": "B",
+    "tested": "C",
+    "d1": "D",
+    "nota": "E"
+   },
+   "form": {
+    "c2": "A",
+    "c4": "B",
+    "c1": "C",
+    "c3": "D",
+    "nota": "E"
+   }
+  },
+  "text": {
+   "anomaly": "Assume that the image faithfully shows a scene. The world it shows either follows all scientific laws as they operate in the real world or differs from the real world in exactly one scientific law, while all other laws operate as they do in the real world. The context specifies the conditions of the scene, and any conditions not specified should be assumed to be ordinary for such a scene in the real world.\n\nContext:\n- The ring, about 22 degrees in radius around the Sun, forms in a thin, even veil of ice crystals high in the sky, and the air holds no volcanic haze.\n\nQuestion: Taking the image and the context above as true, is the scene shown in the image consistent with established real-world scientific laws? Under the conditions the context specifies, the scene is consistent with real-world laws only if those laws would be expected to produce it and not merely permit it.\n\nOptions:\nA. Yes, it is consistent.\nB. No, it is inconsistent.\nC. Cannot determine from the image and the context.\n\nRespond in exactly this format, and nothing else:\n<response><answer>...</answer><explanation>...</explanation></response>\nPut only the letter of the chosen option inside <answer>, and three to five sentences explaining it inside <explanation>.",
+   "law": "Assume that the image faithfully shows a scene. The world it shows either follows all scientific laws as they operate in the real world or differs from the real world in exactly one scientific law, while all other laws operate as they do in the real world. The context specifies the conditions of the scene, and any conditions not specified should be assumed to be ordinary for such a scene in the real world.\n\nContext:\n- The ring, about 22 degrees in radius around the Sun, forms in a thin, even veil of ice crystals high in the sky, and the air holds no volcanic haze.\n\nQuestion: Taking the image and the context above as true, does the scene shown in the image need a law to differ from its real-world form, and if so, which one? Under the conditions the context specifies, the scene is consistent with real-world laws only if those laws would be expected to produce it and not merely permit it.\n\nOptions:\nA. How the transmittance of an ice face depends on the angle of the incoming light.\nB. No law needs to differ: the scene is consistent with every law in its real-world form.\nC. How the refractive index of ice depends on the wavelength of the light.\nD. How the scattering strength of air depends on the wavelength of the light.\nE. A law not listed here needs to differ.\n\nRespond in exactly this format, and nothing else:\n<response><answer>...</answer><explanation>...</explanation></response>\nPut only the letter of the chosen option inside <answer>, and three to five sentences explaining it inside <explanation>.",
+   "form": "Assume that the image faithfully shows a scene. The world it shows either follows all scientific laws as they operate in the real world or differs from the real world in exactly one scientific law, while all other laws operate as they do in the real world. The context specifies the conditions of the scene, and any conditions not specified should be assumed to be ordinary for such a scene in the real world.\n\nContext:\n- The ring, about 22 degrees in radius around the Sun, forms in a thin, even veil of ice crystals high in the sky, and the air holds no volcanic haze.\n\nQuestion: Taking the image and the context above as true, in the world shown in the image, how does the refractive index of ice depend on the wavelength of the light? In the options below, \"it\" means the refractive index of ice and \"the variable\" means the wavelength of the light.\n\nOptions:\nA. It keeps increasing as the variable increases, across the values in the scene.\nB. It is smallest at an intermediate value of the variable, larger at both ends.\nC. It keeps decreasing as the variable increases, across the values in the scene.\nD. It is largest at an intermediate value of the variable, smaller at both ends.\nE. None of the above.\n\nRespond in exactly this format, and nothing else:\n<response><answer>...</answer><explanation>...</explanation></response>\nPut only the letter of the chosen option inside <answer>, and three to five sentences explaining it inside <explanation>.",
+   "context": "Context:\n- The ring, about 22 degrees in radius around the Sun, forms in a thin, even veil of ice crystals high in the sky, and the air holds no volcanic haze.",
+   "sha256": {
+    "anomaly": "e39af9eeb1d83c5c15129a5b52adc06fbdfcff44d1ca32513349c8189cf34994",
+    "law": "b42964534242472511482495873eb8b46d096b54d47457e39cf4617f036555c3",
+    "form": "850a285d6847a382292ec78bfe7b482b5f911b0d2b0ee57de86654b2ba0fb612"
+   }
+  },
+  "delivery": "one user message per item, the image first and then the text of its question type; no system prompt; every item in a fresh conversation",
+  "gold": {
+   "c1": {
+    "anomaly": "A",
+    "law": "B",
+    "form": "C",
+    "live": true
+   },
+   "c2": {
+    "anomaly": "B",
+    "law": "C",
+    "form": "A",
+    "live": true
+   },
+   "c3": {
+    "anomaly": "B",
+    "law": "C",
+    "form": "D",
+    "live": true
+   },
+   "c4": {
+    "anomaly": "B",
+    "law": "C",
+    "form": "B",
+    "live": true
+   }
+  },
+  "items": [
+   {
+    "item_id": "22-halo-6f49a33e-c1-anomaly",
+    "candidate_id": "c1",
+    "question": "anomaly",
+    "image": {
+     "file": "image-construction/runs/phen-00010/02-editing/c1/1.png",
+     "sha256": "c2274da5db16436baf64447dae5eea9dbc72dc7267c8aac7a1c164e684fbf8c5",
+     "served": "gpt-image-2.5-sunburst-2026-09-08"
+    },
+    "gold": "A"
+   },
+   {
+    "item_id": "22-halo-6f49a33e-c1-law",
+    "candidate_id": "c1",
+    "question": "law",
+    "image": {
+     "file": "image-construction/runs/phen-00010/02-editing/c1/1.png",
+     "sha256": "c2274da5db16436baf64447dae5eea9dbc72dc7267c8aac7a1c164e684fbf8c5",
+     "served": "gpt-image-2.5-sunburst-2026-09-08"
+    },
+    "gold": "B"
+   },
+   {
+    "item_id": "22-halo-6f49a33e-c1-form",
+    "candidate_id": "c1",
+    "question": "form",
+    "image": {
+     "file": "image-construction/runs/phen-00010/02-editing/c1/1.png",
+     "sha256": "c2274da5db16436baf64447dae5eea9dbc72dc7267c8aac7a1c164e684fbf8c5",
+     "served": "gpt-image-2.5-sunburst-2026-09-08"
+    },
+    "gold": "C"
+   },
+   {
+    "item_id": "22-halo-6f49a33e-c2-anomaly",
+    "candidate_id": "c2",
+    "question": "anomaly",
+    "image": {
+     "file": "image-construction/runs/phen-00010/02-editing/c2/1.png",
+     "sha256": "df8375694682f93743e26e013627aa7bad573ba042d3bf5c7ea9e14255e2f245",
+     "served": "gpt-image-2.5-sunburst-2026-09-08"
+    },
+    "gold": "B"
+   },
+   {
+    "item_id": "22-halo-6f49a33e-c2-law",
+    "candidate_id": "c2",
+    "question": "law",
+    "image": {
+     "file": "image-construction/runs/phen-00010/02-editing/c2/1.png",
+     "sha256": "df8375694682f93743e26e013627aa7bad573ba042d3bf5c7ea9e14255e2f245",
+     "served": "gpt-image-2.5-sunburst-2026-09-08"
+    },
+    "gold": "C"
+   },
+   {
+    "item_id": "22-halo-6f49a33e-c2-form",
+    "candidate_id": "c2",
+    "question": "form",
+    "image": {
+     "file": "image-construction/runs/phen-00010/02-editing/c2/1.png",
+     "sha256": "df8375694682f93743e26e013627aa7bad573ba042d3bf5c7ea9e14255e2f245",
+     "served": "gpt-image-2.5-sunburst-2026-09-08"
+    },
+    "gold": "A"
+   },
+   {
+    "item_id": "22-halo-6f49a33e-c3-anomaly",
+    "candidate_id": "c3",
+    "question": "anomaly",
+    "image": {
+     "file": "image-construction/runs/phen-00010/02-editing/c3/1.png",
+     "sha256": "67e2c4025d06b23cc637ed2081345c2dc8dd3b8aa93bda405702b05871d2847c",
+     "served": "gpt-image-2.5-sunburst-2026-09-08"
+    },
+    "gold": "B"
+   },
+   {
+    "item_id": "22-halo-6f49a33e-c3-law",
+    "candidate_id": "c3",
+    "question": "law",
+    "image": {
+     "file": "image-construction/runs/phen-00010/02-editing/c3/1.png",
+     "sha256": "67e2c4025d06b23cc637ed2081345c2dc8dd3b8aa93bda405702b05871d2847c",
+     "served": "gpt-image-2.5-sunburst-2026-09-08"
+    },
+    "gold": "C"
+   },
+   {
+    "item_id": "22-halo-6f49a33e-c3-form",
+    "candidate_id": "c3",
+    "question": "form",
+    "image": {
+     "file": "image-construction/runs/phen-00010/02-editing/c3/1.png",
+     "sha256": "67e2c4025d06b23cc637ed2081345c2dc8dd3b8aa93bda405702b05871d2847c",
+     "served": "gpt-image-2.5-sunburst-2026-09-08"
+    },
+    "gold": "D"
+   },
+   {
+    "item_id": "22-halo-6f49a33e-c4-anomaly",
+    "candidate_id": "c4",
+    "question": "anomaly",
+    "image": {
+     "file": "image-construction/runs/phen-00010/02-editing/c4/1.png",
+     "sha256": "5112d348a69d3f5be8c991c57cb309fbe92081a8a49b2881d73c0aa0c4dc8c54",
+     "served": "gpt-image-2.5-sunburst-2026-09-08"
+    },
+    "gold": "B"
+   },
+   {
+    "item_id": "22-halo-6f49a33e-c4-law",
+    "candidate_id": "c4",
+    "question": "law",
+    "image": {
+     "file": "image-construction/runs/phen-00010/02-editing/c4/1.png",
+     "sha256": "5112d348a69d3f5be8c991c57cb309fbe92081a8a49b2881d73c0aa0c4dc8c54",
+     "served": "gpt-image-2.5-sunburst-2026-09-08"
+    },
+    "gold": "C"
+   },
+   {
+    "item_id": "22-halo-6f49a33e-c4-form",
+    "candidate_id": "c4",
+    "question": "form",
+    "image": {
+     "file": "image-construction/runs/phen-00010/02-editing/c4/1.png",
+     "sha256": "5112d348a69d3f5be8c991c57cb309fbe92081a8a49b2881d73c0aa0c4dc8c54",
+     "served": "gpt-image-2.5-sunburst-2026-09-08"
+    },
+    "gold": "B"
+   }
+  ]
+ },
+ "card": {
+  "phenomenon_name_id": "22-halo-6f49a33e",
+  "phenomenon": {
+   "verdict": "designable",
+   "death": "",
+   "reason": "The page gives the refractive index of ice for red and blue light, so there is a definite dependence. Each wavelength can be read from the hue of the light, and the result shows in a photograph as the order of colours across the halo ring.",
+   "law": {
+    "y": {
+     "statement": "The refractive index of the ice crystals for light of a given colour.",
+     "phrase": "the refractive index of ice"
+    },
+    "x": {
+     "statement": "The wavelength of the sunlight or moonlight passing through the crystals, from long (red) to short (blue-violet).",
+     "phrase": "the wavelength of the light",
+     "type": "continuous",
+     "values": []
+    },
+    "f": {
+     "statement": "Ice has a higher refractive index for shorter wavelengths, so blue light has a higher index than red light.",
+     "form": "monotonic-decreasing",
+     "support": {
+      "grounded": true,
+      "quote": "21.54° for red light ( n {\\displaystyle n} = 1.306) and 22.37° for blue light ( n {\\displaystyle n} = 1.317)"
+     }
+    },
+    "law_name": "dispersion (normal dispersion of ice)",
+    "chain": [
+     {
+      "law": "dispersion of ice",
+      "quantity": "refractive index of ice for each wavelength",
+      "step": "each wavelength of light meets a different refractive index in the ice"
+     },
+     {
+      "law": "Snell's law of refraction through the 60° prism angle, at minimum deviation",
+      "quantity": "angle of minimum deviation for each wavelength",
+      "step": "a higher refractive index gives a larger minimum deviation as light passes through two faces of the crystal"
+     },
+     {
+      "law": "pile-up of rays from randomly oriented crystals near the minimum deviation",
+      "quantity": "angular radius of the bright inner edge of the ring for each colour, giving the order of colours across the ring",
+      "step": "each colour forms its own ring at its own minimum-deviation radius, so the colours sit at different distances from the Sun or Moon"
+     }
+    ],
+    "target_observation": "the arrangement of colours across the width of the halo ring"
+   },
+   "exceptions": {
+    "sentences": [
+     "This wavelength-dependent variation in refraction causes the inner edge of the circle to be reddish while the outer edge is bluish.",
+     "More specifically, the angle of minimum deviation is 21.84° on average ( n {\\displaystyle n} = 1.31); 21.54° for red light ( n {\\displaystyle n} = 1.306) and 22.37° for blue light ( n {\\displaystyle n} = 1.317).",
+     "For a majority of rotation angles, the average of outgoing ray angles for red hovers around 22° and is slightly higher for blue."
+    ],
+    "items": [
+     {
+      "id": "e1",
+      "qualifier": "For a majority of rotation angles",
+      "void": "number",
+      "counterexample": "",
+      "cause": ""
+     },
+     {
+      "id": "e2",
+      "qualifier": "slightly higher",
+      "void": "number",
+      "counterexample": "",
+      "cause": ""
+     },
+     {
+      "id": "e3",
+      "qualifier": "hovers around",
+      "void": "number",
+      "counterexample": "",
+      "cause": ""
+     },
+     {
+      "id": "e4",
+      "qualifier": "on average",
+      "void": "number",
+      "counterexample": "",
+      "cause": ""
+     }
+    ]
+   },
+   "questionnaire": [
+    {
+     "id": "q1",
+     "kind": "locate",
+     "of": "",
+     "question": "Which cells contain part of the ring of light around the Sun or Moon?",
+     "options": [],
+     "serves": "target",
+     "x_class": "",
+     "sides": false
+    },
+    {
+     "id": "q2",
+     "kind": "locate",
+     "of": "",
+     "question": "Which cells contain the reddest-tinted light anywhere in the sky around the Sun or Moon?",
+     "options": [],
+     "serves": "x-value",
+     "x_class": "longest-wavelength light (the reddest hue in the picture)",
+     "sides": false
+    },
+    {
+     "id": "q3",
+     "kind": "locate",
+     "of": "",
+     "question": "Which cells contain the bluest-tinted light anywhere in the sky around the Sun or Moon, other than plain blue sky?",
+     "options": [],
+     "serves": "x-value",
+     "x_class": "shortest-wavelength light (the bluest or most violet hue in the picture)",
+     "sides": false
+    },
+    {
+     "id": "q4",
+     "kind": "locate",
+     "of": "",
+     "question": "Which cells contain the Sun or Moon, or the glare where it is hidden?",
+     "options": [],
+     "serves": "adjacent",
+     "x_class": "",
+     "sides": false
+    },
+    {
+     "id": "q5",
+     "kind": "whole",
+     "of": "",
+     "question": "What colour is the inner edge of the ring, the edge nearer the Sun or Moon?",
+     "options": [
+      "red or orange",
+      "yellow",
+      "green",
+      "blue or violet",
+      "purple or magenta",
+      "white or colourless",
+      "there is no ring",
+      "unclear"
+     ],
+     "serves": "target",
+     "x_class": "",
+     "sides": false
+    },
+    {
+     "id": "q6",
+     "kind": "whole",
+     "of": "",
+     "question": "What colour is the outer edge of the ring, the edge farther from the Sun or Moon?",
+     "options": [
+      "red or orange",
+      "yellow",
+      "green",
+      "blue or violet",
+      "purple or magenta",
+      "white or colourless",
+      "there is no ring",
+      "unclear"
+     ],
+     "serves": "target",
+     "x_class": "",
+     "sides": false
+    },
+    {
+     "id": "q7",
+     "kind": "whole",
+     "of": "",
+     "question": "Going outward from the Sun or Moon across the width of the ring, in what order do the colours appear?",
+     "options": [
+      "red nearest, then yellow, then green and blue farther out",
+      "red at the inner edge, then whitish with no further distinct colours",
+      "blue nearest, then green, then yellow and red farther out",
+      "blue at the inner edge, then whitish with no further distinct colours",
+      "green nearest, with red and blue mixed (purplish) farther out",
+      "red and blue mixed (purplish) nearest, with green farther out",
+      "no colour separation: the ring is uniformly white",
+      "there is no ring",
+      "unclear"
+     ],
+     "serves": "target",
+     "x_class": "",
+     "sides": false
+    },
+    {
+     "id": "q8",
+     "kind": "per-cell",
+     "of": "q1",
+     "question": "In this cell, what colour is the band of the ring nearest the Sun or Moon?",
+     "options": [
+      "red or orange",
+      "yellow",
+      "green",
+      "blue or violet",
+      "purple or magenta",
+      "white or colourless",
+      "unclear"
+     ],
+     "serves": "target",
+     "x_class": "",
+     "sides": false
+    },
+    {
+     "id": "q9",
+     "kind": "per-cell",
+     "of": "q1",
+     "question": "In this cell, what colour is the band of the ring farthest from the Sun or Moon?",
+     "options": [
+      "red or orange",
+      "yellow",
+      "green",
+      "blue or violet",
+      "purple or magenta",
+      "white or colourless",
+      "unclear"
+     ],
+     "serves": "target",
+     "x_class": "",
+     "sides": false
+    },
+    {
+     "id": "q10",
+     "kind": "whole",
+     "of": "",
+     "question": "How does the sky just inside the ring compare in brightness with the sky just outside it?",
+     "options": [
+      "darker inside",
+      "brighter inside",
+      "about the same",
+      "there is no ring",
+      "unclear"
+     ],
+     "serves": "adjacent",
+     "x_class": "",
+     "sides": false
+    },
+    {
+     "id": "q11",
+     "kind": "whole",
+     "of": "",
+     "question": "Which edge of the ring is sharper?",
+     "options": [
+      "the inner edge, nearer the Sun or Moon",
+      "the outer edge",
+      "both equally sharp",
+      "both diffuse",
+      "there is no ring",
+      "unclear"
+     ],
+     "serves": "adjacent",
+     "x_class": "",
+     "sides": false
+    },
+    {
+     "id": "q12",
+     "kind": "whole",
+     "of": "",
+     "question": "Which other bright spots or arcs appear in the sky besides the ring?",
+     "options": [
+      "bright spots to the left and right of the Sun or Moon, at about the ring's distance",
+      "an arc touching the top or bottom of the ring",
+      "a second, larger ring",
+      "a horizontal white band through the Sun or Moon",
+      "several of these",
+      "none",
+      "unclear"
+     ],
+     "serves": "paired",
+     "x_class": "",
+     "sides": false
+    },
+    {
+     "id": "q13",
+     "kind": "whole",
+     "of": "",
+     "question": "On any bright spot or arc beside the ring, which side shows red?",
+     "options": [
+      "the side nearer the Sun or Moon",
+      "the side farther from the Sun or Moon",
+      "no red is visible on it",
+      "there is no such spot or arc",
+      "unclear"
+     ],
+     "serves": "paired",
+     "x_class": "",
+     "sides": false
+    },
+    {
+     "id": "q14",
+     "kind": "whole",
+     "of": "",
+     "question": "Is the light source at the centre of the ring the Sun or the Moon?",
+     "options": [
+      "the Sun",
+      "the Moon",
+      "unclear"
+     ],
+     "serves": "other-cause",
+     "x_class": "",
+     "sides": false
+    },
+    {
+     "id": "q15",
+     "kind": "whole",
+     "of": "",
+     "question": "What lies over the ring that could whiten or hide its colours?",
+     "options": [
+      "thick cloud over part of the ring",
+      "thick cloud over all of the ring",
+      "a burnt-out white glare spreading from the Sun or Moon",
+      "nothing",
+      "unclear"
+     ],
+     "serves": "other-cause",
+     "x_class": "",
+     "sides": false
+    },
+    {
+     "id": "q16",
+     "kind": "whole",
+     "of": "",
+     "question": "What does the cloud around the ring look like?",
+     "options": [
+      "a thin, even milky veil",
+      "thin wispy streaks",
+      "patchy puffy cloud",
+      "thick grey cloud",
+      "clear sky with no cloud",
+      "unclear"
+     ],
+     "serves": "adjacent",
+     "x_class": "",
+     "sides": false
+    },
+    {
+     "id": "q17",
+     "kind": "whole",
+     "of": "",
+     "question": "What sits against the ring in the picture?",
+     "options": [
+      "landscape or buildings along the bottom of the frame",
+      "trees or other objects in front of part of the ring",
+      "only sky",
+      "unclear"
+     ],
+     "serves": "adjacent",
+     "x_class": "",
+     "sides": false
+    }
+   ],
+   "menu": [
+    {
+     "id": "m1",
+     "subtype": "none",
+     "form": "monotonic-decreasing",
+     "x_star": "",
+     "null": "",
+     "is_real": true,
+     "hits": [],
+     "target_present": true,
+     "predicted": [
+      {
+       "q": "q5",
+       "allowed": [
+        "red or orange",
+        "yellow"
+       ]
+      },
+      {
+       "q": "q6",
+       "allowed": [
+        "blue or violet",
+        "white or colourless"
+       ]
+      },
+      {
+       "q": "q7",
+       "allowed": [
+        "red nearest, then yellow, then green and blue farther out",
+        "red at the inner edge, then whitish with no further distinct colours"
+       ]
+      }
+     ],
+     "look": [
+      {
+       "q": "q5",
+       "answers": [
+        "red or orange"
+       ]
+      },
+      {
+       "q": "q7",
+       "answers": [
+        "red nearest, then yellow, then green and blue farther out",
+        "red at the inner edge, then whitish with no further distinct colours"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "m2",
+     "subtype": "reverse",
+     "form": "monotonic-increasing",
+     "x_star": "",
+     "null": "",
+     "is_real": false,
+     "hits": [
+      {
+       "case": "mechanism",
+       "what": "Bishop's ring: a ring about 10–30° wide around the Sun, bluish-white inside and reddish-brown on its outer edge",
+       "cause": "diffraction by fine volcanic aerosol high in the atmosphere",
+       "excluded_by": "a ring in a thin cirrostratus ice-crystal veil, with no volcanic haze in the air"
+      },
+      {
+       "case": "mechanism",
+       "what": "a cloud corona: bluish-white inner glow with red on the outer edge of the ring",
+       "cause": "diffraction by small water droplets in the cloud",
+       "excluded_by": "a ring of about 22° radius formed in an ice-crystal cirrostratus veil"
+      }
+     ],
+     "target_present": true,
+     "predicted": [
+      {
+       "q": "q5",
+       "allowed": [
+        "blue or violet"
+       ]
+      },
+      {
+       "q": "q6",
+       "allowed": [
+        "red or orange",
+        "white or colourless"
+       ]
+      },
+      {
+       "q": "q7",
+       "allowed": [
+        "blue nearest, then green, then yellow and red farther out",
+        "blue at the inner edge, then whitish with no further distinct colours"
+       ]
+      }
+     ],
+     "look": []
+    },
+    {
+     "id": "m3",
+     "subtype": "flatten",
+     "form": "constant",
+     "x_star": "",
+     "null": "",
+     "is_real": false,
+     "hits": [
+      {
+       "case": "mechanism",
+       "what": "a whitish, colourless halo whose colours are smeared together",
+       "cause": "irregular, imperfect or very small ice crystals blurring the colours",
+       "excluded_by": "a bright, sharp-edged halo in a thin, even cirrostratus veil"
+      },
+      {
+       "case": "mechanism",
+       "what": "a white-looking moon ring",
+       "cause": "moonlight too dim for colour vision",
+       "excluded_by": "a halo around the Sun in daylight, photographed in colour"
+      },
+      {
+       "case": "mechanism",
+       "what": "a ring that looks white because it is burnt out in the photograph",
+       "cause": "camera overexposure of the bright sky near the Sun",
+       "excluded_by": "a properly exposed photograph with the ring not saturated"
+      }
+     ],
+     "target_present": true,
+     "predicted": [
+      {
+       "q": "q5",
+       "allowed": [
+        "white or colourless"
+       ]
+      },
+      {
+       "q": "q6",
+       "allowed": [
+        "white or colourless"
+       ]
+      },
+      {
+       "q": "q7",
+       "allowed": [
+        "no colour separation: the ring is uniformly white"
+       ]
+      }
+     ],
+     "look": []
+    },
+    {
+     "id": "m4",
+     "subtype": "switch-off",
+     "form": "constant",
+     "x_star": "",
+     "null": "1, the same as the surrounding air",
+     "is_real": false,
+     "hits": [
+      {
+       "case": "mechanism",
+       "what": "a sky with a cirrus veil around the Sun but no halo",
+       "cause": "ice crystals lacking clean prism faces, or too few crystals",
+       "excluded_by": "a thin cirrostratus veil of clear hexagonal column crystals"
+      }
+     ],
+     "target_present": false,
+     "predicted": [
+      {
+       "q": "q5",
+       "allowed": [
+        "there is no ring"
+       ]
+      },
+      {
+       "q": "q6",
+       "allowed": [
+        "there is no ring"
+       ]
+      },
+      {
+       "q": "q7",
+       "allowed": [
+        "there is no ring"
+       ]
+      }
+     ],
+     "look": []
+    },
+    {
+     "id": "m5",
+     "subtype": "peak",
+     "form": "single-peak",
+     "x_star": "",
+     "null": "",
+     "is_real": false,
+     "hits": [],
+     "target_present": true,
+     "predicted": [
+      {
+       "q": "q5",
+       "allowed": [
+        "purple or magenta"
+       ]
+      },
+      {
+       "q": "q6",
+       "allowed": [
+        "green"
+       ]
+      },
+      {
+       "q": "q7",
+       "allowed": [
+        "red and blue mixed (purplish) nearest, with green farther out"
+       ]
+      }
+     ],
+     "look": []
+    },
+    {
+     "id": "m6",
+     "subtype": "peak",
+     "form": "single-valley",
+     "x_star": "",
+     "null": "",
+     "is_real": false,
+     "hits": [],
+     "target_present": true,
+     "predicted": [
+      {
+       "q": "q5",
+       "allowed": [
+        "green"
+       ]
+      },
+      {
+       "q": "q6",
+       "allowed": [
+        "purple or magenta",
+        "white or colourless"
+       ]
+      },
+      {
+       "q": "q7",
+       "allowed": [
+        "green nearest, with red and blue mixed (purplish) farther out"
+       ]
+      }
+     ],
+     "look": []
+    }
+   ],
+   "routes": [
+    {
+     "id": "r1",
+     "source": "visible",
+     "how": "The hue of the light at each place shows its wavelength: red and orange are the longest wavelengths, then yellow and green, and blue and violet are the shortest.",
+     "known_without_y": "Colour is seen directly and identifies the wavelength, whatever its position in the sky; a spectroscope would give the same reading.",
+     "statement_kind": "",
+     "axis": ""
+    }
+   ],
+   "values_needed": {
+    "values": "One ordered pair: a long-wavelength (red or orange) hue and a short-wavelength (blue or violet) hue, or failing that a red tint against white, must be identifiable somewhere in the ring.",
+    "threshold": ""
+   },
+   "derived": {
+    "menu": {
+     "m1": {
+      "eligible": true,
+      "needs_exclusion": 0,
+      "why": "the real law"
+     },
+     "m2": {
+      "eligible": true,
+      "needs_exclusion": 2,
+      "why": "real cases make the same picture: drawn only with one context sentence ruling out each cause: Bishop's ring: a ring about 10–30° wide around the Sun, bluish-white inside and reddish-brown on its outer edge (diffraction by fine volcanic aerosol high in the atmosphere); a cloud corona: bluish-white inner glow with red on the outer edge of the ring (diffraction by small water droplets in the cloud)"
+     },
+     "m3": {
+      "eligible": true,
+      "needs_exclusion": 3,
+      "why": "real cases make the same picture: drawn only with one context sentence ruling out each cause: a whitish, colourless halo whose colours are smeared together (irregular, imperfect or very small ice crystals blurring the colours); a white-looking moon ring (moonlight too dim for colour vision); a ring that looks white because it is burnt out in the photograph (camera overexposure of the bright sky near the Sun)"
+     },
+     "m4": {
+      "eligible": false,
+      "needs_exclusion": 1,
+      "why": "the target observation disappears: distractor only"
+     },
+     "m5": {
+      "eligible": true,
+      "needs_exclusion": 0,
+      "why": "eligible"
+     },
+     "m6": {
+      "eligible": true,
+      "needs_exclusion": 0,
+      "why": "eligible"
+     }
+    },
+    "death": ""
+   }
+  },
+  "reading": {
+   "x_route": {
+    "id": "r1",
+    "source": "visible",
+    "how": "The hue of the light at each place shows its wavelength: red and orange are the longest wavelengths, then yellow and green, and blue and violet are the shortest.",
+    "known_without_y": "Colour is seen directly and identifies the wavelength, whatever its position in the sky; a spectroscope would give the same reading.",
+    "statement_kind": "",
+    "axis": ""
+   },
+   "x_values": [
+    {
+     "value": "blue or violet (shortest wavelength)",
+     "refs": [
+      "q3",
+      "q6",
+      "q9_E6",
+      "q9_F6"
+     ]
+    },
+    {
+     "value": "green",
+     "refs": [
+      "q7"
+     ]
+    },
+    {
+     "value": "yellow",
+     "refs": [
+      "q7"
+     ]
+    },
+    {
+     "value": "red or orange (longest wavelength)",
+     "refs": [
+      "q2",
+      "q5",
+      "q8_C5",
+      "q8_D6",
+      "q8_E6"
+     ]
+    }
+   ],
+   "threshold_basis": {
+    "sides": [],
+    "refs": [],
+    "sentences": []
+   },
+   "x_scene_fact": {
+    "context": "",
+    "sentences": [],
+    "refs": []
+   },
+   "x_high_side": "",
+   "x_peak_side": {
+    "side": "",
+    "context": ""
+   }
+  },
+  "candidates": [
+   {
+    "id": "c1",
+    "menu_id": "m1",
+    "seat": 1,
+    "subtype": "none",
+    "form": "monotonic-decreasing",
+    "x_star": "",
+    "is_real": true,
+    "role": "gold",
+    "reason": "This is the real law: the picture shows red at the inner edge and blue at the outer edge, with yellow and green between.",
+    "constant": "",
+    "pivot": "",
+    "refs": [
+     "q5",
+     "q6",
+     "q7"
+    ],
+    "x_star_values": [],
+    "blocked_by": [],
+    "demoted_at_change_lists": "",
+    "status": "candidate",
+    "changes": []
+   },
+   {
+    "id": "c2",
+    "menu_id": "m2",
+    "seat": 2,
+    "subtype": "reverse",
+    "form": "monotonic-increasing",
+    "x_star": "",
+    "is_real": false,
+    "role": "gold",
+    "reason": "With the order reversed, the ring would show blue at the inner edge and red at the outer edge, which differs from the photograph. Its two look-alikes, Bishop's ring and a cloud corona, are both ruled out by k1.",
+    "constant": "",
+    "pivot": "",
+    "refs": [
+     "q1",
+     "q5",
+     "q6"
+    ],
+    "x_star_values": [],
+    "blocked_by": [
+     "k1",
+     "k1"
+    ],
+    "demoted_at_change_lists": "",
+    "status": "candidate",
+    "changes": [
+     {
+      "fact": "q1",
+      "to": "D1, E1, F1, C2, G2, G3, G4, C5, G5, D6, E6, F6",
+      "appearance": "",
+      "like": ""
+     },
+     {
+      "fact": "q5",
+      "to": "blue or violet",
+      "appearance": "All around the ring, the inner edge facing the Sun is a narrow, crisp blue-violet band set against the dark blue sky inside the ring.",
+      "like": "q9_E6"
+     },
+     {
+      "fact": "q6",
+      "to": "red or orange",
+      "appearance": "All around the ring, the outer edge is a soft reddish-orange band that fades into the blue sky outside the ring.",
+      "like": "q8_E6"
+     },
+     {
+      "fact": "q7",
+      "to": "blue nearest, then green, then yellow and red farther out",
+      "appearance": "Going outward across the width of the ring, the colours run blue-violet at the inner edge, then a thin green band, then yellow, then reddish-orange at the outer edge.",
+      "like": ""
+     },
+     {
+      "fact": "q8_D1",
+      "to": "blue or violet",
+      "appearance": "In this cell, the lower edge of the arc, which faces the Sun, is a narrow blue-violet band.",
+      "like": "q9_E6"
+     },
+     {
+      "fact": "q8_E1",
+      "to": "blue or violet",
+      "appearance": "In this cell, the lower edge of the arc, which faces the Sun, is a narrow blue-violet band.",
+      "like": "q9_E6"
+     },
+     {
+      "fact": "q8_F1",
+      "to": "blue or violet",
+      "appearance": "In this cell, the lower edge of the arc, which faces the Sun, is a narrow blue-violet band.",
+      "like": "q9_E6"
+     },
+     {
+      "fact": "q8_C5",
+      "to": "blue or violet",
+      "appearance": "In this cell, the upper-right edge of the arc, which faces the Sun, is a narrow blue-violet band.",
+      "like": "q9_E6"
+     },
+     {
+      "fact": "q8_G5",
+      "to": "blue or violet",
+      "appearance": "In this cell, the upper-left edge of the arc, which faces the Sun, is a narrow blue-violet band.",
+      "like": "q9_E6"
+     },
+     {
+      "fact": "q8_D6",
+      "to": "blue or violet",
+      "appearance": "In this cell, the upper edge of the arc, which faces the Sun, is a narrow blue-violet band.",
+      "like": "q9_E6"
+     },
+     {
+      "fact": "q8_E6",
+      "to": "blue or violet",
+      "appearance": "In this cell, the upper edge of the arc, which faces the Sun, is a narrow blue-violet band.",
+      "like": "q9_E6"
+     },
+     {
+      "fact": "q8_F6",
+      "to": "blue or violet",
+      "appearance": "In this cell, the upper edge of the arc, which faces the Sun, is a narrow blue-violet band.",
+      "like": "q9_E6"
+     },
+     {
+      "fact": "q9_E6",
+      "to": "red or orange",
+      "appearance": "In this cell, the lower edge of the arc, away from the Sun, is a soft reddish-orange band that fades into the sky below.",
+      "like": "q8_E6"
+     },
+     {
+      "fact": "q9_F6",
+      "to": "red or orange",
+      "appearance": "In this cell, the lower edge of the arc, away from the Sun, is a soft reddish-orange band that fades into the sky below.",
+      "like": "q8_F6"
+     },
+     {
+      "fact": "q12",
+      "to": "none",
+      "appearance": "",
+      "like": ""
+     },
+     {
+      "fact": "q13",
+      "to": "there is no such spot or arc",
+      "appearance": "",
+      "like": ""
+     }
+    ]
+   },
+   {
+    "id": "c3",
+    "menu_id": "m5",
+    "seat": 3,
+    "subtype": "peak",
+    "form": "single-peak",
+    "x_star": "",
+    "is_real": false,
+    "role": "gold",
+    "reason": "With the index peaking at green, the inner edge would be a purplish mix of red and blue and the outer edge green, unlike the photograph or any other gold. Green is one of the hues the ring shows.",
+    "constant": "",
+    "pivot": "green, the middle wavelength shown in the ring",
+    "refs": [
+     "q7"
+    ],
+    "x_star_values": [],
+    "blocked_by": [],
+    "demoted_at_change_lists": "",
+    "status": "candidate",
+    "changes": [
+     {
+      "fact": "q1",
+      "to": "D1, E1, F1, C2, G2, G3, G4, C5, G5, D6, E6, F6",
+      "appearance": "",
+      "like": ""
+     },
+     {
+      "fact": "q5",
+      "to": "purple or magenta",
+      "appearance": "All around the ring, the inner edge facing the Sun is a narrow, crisp purplish-magenta band set against the dark blue sky inside the ring.",
+      "like": "q8_E6"
+     },
+     {
+      "fact": "q6",
+      "to": "green",
+      "appearance": "All around the ring, the outer edge is a soft green band that fades into the blue sky outside the ring.",
+      "like": "q9_E6"
+     },
+     {
+      "fact": "q7",
+      "to": "red and blue mixed (purplish) nearest, with green farther out",
+      "appearance": "Going outward across the width of the ring, the colours run purplish-magenta at the inner edge, then a faint yellowish tint, then green at the outer edge.",
+      "like": ""
+     },
+     {
+      "fact": "q8_D1",
+      "to": "purple or magenta",
+      "appearance": "In this cell, the lower edge of the arc, which faces the Sun, is a narrow purplish-magenta band.",
+      "like": "q8_D1"
+     },
+     {
+      "fact": "q8_E1",
+      "to": "purple or magenta",
+      "appearance": "In this cell, the lower edge of the arc, which faces the Sun, is a narrow purplish-magenta band.",
+      "like": "q8_E1"
+     },
+     {
+      "fact": "q8_F1",
+      "to": "purple or magenta",
+      "appearance": "In this cell, the lower edge of the arc, which faces the Sun, is a narrow purplish-magenta band.",
+      "like": "q8_F1"
+     },
+     {
+      "fact": "q8_C5",
+      "to": "purple or magenta",
+      "appearance": "In this cell, the upper-right edge of the arc, which faces the Sun, is a narrow purplish-magenta band.",
+      "like": "q8_C5"
+     },
+     {
+      "fact": "q8_G5",
+      "to": "purple or magenta",
+      "appearance": "In this cell, the upper-left edge of the arc, which faces the Sun, is a narrow purplish-magenta band.",
+      "like": "q8_G5"
+     },
+     {
+      "fact": "q8_D6",
+      "to": "purple or magenta",
+      "appearance": "In this cell, the upper edge of the arc, which faces the Sun, is a narrow purplish-magenta band.",
+      "like": "q8_D6"
+     },
+     {
+      "fact": "q8_E6",
+      "to": "purple or magenta",
+      "appearance": "In this cell, the upper edge of the arc, which faces the Sun, is a narrow purplish-magenta band.",
+      "like": "q8_E6"
+     },
+     {
+      "fact": "q8_F6",
+      "to": "purple or magenta",
+      "appearance": "In this cell, the upper edge of the arc, which faces the Sun, is a narrow purplish-magenta band.",
+      "like": "q8_F6"
+     },
+     {
+      "fact": "q9_E6",
+      "to": "green",
+      "appearance": "In this cell, the lower edge of the arc, away from the Sun, is a soft green band that fades into the sky below.",
+      "like": "q9_E6"
+     },
+     {
+      "fact": "q9_F6",
+      "to": "green",
+      "appearance": "In this cell, the lower edge of the arc, away from the Sun, is a soft green band that fades into the sky below.",
+      "like": "q9_F6"
+     },
+     {
+      "fact": "q12",
+      "to": "none",
+      "appearance": "",
+      "like": ""
+     },
+     {
+      "fact": "q13",
+      "to": "there is no such spot or arc",
+      "appearance": "",
+      "like": ""
+     }
+    ]
+   },
+   {
+    "id": "c4",
+    "menu_id": "m6",
+    "seat": 4,
+    "subtype": "peak",
+    "form": "single-valley",
+    "x_star": "",
+    "is_real": false,
+    "role": "gold",
+    "reason": "With the index at its lowest at green, the inner edge would be green and the outer edge purplish, unlike the photograph or any other gold. Green is one of the hues the ring shows.",
+    "constant": "",
+    "pivot": "green, the middle wavelength shown in the ring",
+    "refs": [
+     "q7"
+    ],
+    "x_star_values": [],
+    "blocked_by": [],
+    "demoted_at_change_lists": "",
+    "status": "candidate",
+    "changes": [
+     {
+      "fact": "q1",
+      "to": "D1, E1, F1, C2, G2, G3, G4, C5, G5, D6, E6, F6",
+      "appearance": "",
+      "like": ""
+     },
+     {
+      "fact": "q5",
+      "to": "green",
+      "appearance": "All around the ring, the inner edge facing the Sun is a narrow, crisp green band set against the dark blue sky inside the ring.",
+      "like": "q8_E6"
+     },
+     {
+      "fact": "q6",
+      "to": "purple or magenta",
+      "appearance": "All around the ring, the outer edge is a soft purplish-magenta band that fades into the blue sky outside the ring.",
+      "like": "q9_E6"
+     },
+     {
+      "fact": "q7",
+      "to": "green nearest, with red and blue mixed (purplish) farther out",
+      "appearance": "Going outward across the width of the ring, the colours run green at the inner edge, then a faint yellowish tint, then purplish-magenta at the outer edge.",
+      "like": ""
+     },
+     {
+      "fact": "q8_D1",
+      "to": "green",
+      "appearance": "In this cell, the lower edge of the arc, which faces the Sun, is a narrow green band.",
+      "like": "q8_D1"
+     },
+     {
+      "fact": "q8_E1",
+      "to": "green",
+      "appearance": "In this cell, the lower edge of the arc, which faces the Sun, is a narrow green band.",
+      "like": "q8_E1"
+     },
+     {
+      "fact": "q8_F1",
+      "to": "green",
+      "appearance": "In this cell, the lower edge of the arc, which faces the Sun, is a narrow green band.",
+      "like": "q8_F1"
+     },
+     {
+      "fact": "q8_C5",
+      "to": "green",
+      "appearance": "In this cell, the upper-right edge of the arc, which faces the Sun, is a narrow green band.",
+      "like": "q8_C5"
+     },
+     {
+      "fact": "q8_G5",
+      "to": "green",
+      "appearance": "In this cell, the upper-left edge of the arc, which faces the Sun, is a narrow green band.",
+      "like": "q8_G5"
+     },
+     {
+      "fact": "q8_D6",
+      "to": "green",
+      "appearance": "In this cell, the upper edge of the arc, which faces the Sun, is a narrow green band.",
+      "like": "q8_D6"
+     },
+     {
+      "fact": "q8_E6",
+      "to": "green",
+      "appearance": "In this cell, the upper edge of the arc, which faces the Sun, is a narrow green band.",
+      "like": "q8_E6"
+     },
+     {
+      "fact": "q8_F6",
+      "to": "green",
+      "appearance": "In this cell, the upper edge of the arc, which faces the Sun, is a narrow green band.",
+      "like": "q8_F6"
+     },
+     {
+      "fact": "q9_E6",
+      "to": "purple or magenta",
+      "appearance": "In this cell, the lower edge of the arc, away from the Sun, is a soft purplish-magenta band that fades into the sky below.",
+      "like": "q9_E6"
+     },
+     {
+      "fact": "q9_F6",
+      "to": "purple or magenta",
+      "appearance": "In this cell, the lower edge of the arc, away from the Sun, is a soft purplish-magenta band that fades into the sky below.",
+      "like": "q9_F6"
+     },
+     {
+      "fact": "q12",
+      "to": "none",
+      "appearance": "",
+      "like": ""
+     },
+     {
+      "fact": "q13",
+      "to": "there is no such spot or arc",
+      "appearance": "",
+      "like": ""
+     }
+    ]
+   }
+  ],
+  "traces": {
+   "real_check": [],
+   "set_aside": [],
+   "candidate_decisions": {},
+   "counterfactuals": [
+    {
+     "id": "c2",
+     "steps": [
+      "Fixed conditions: sunlight of all visible wavelengths, from red to blue-violet, passes through a thin, even veil of hexagonal ice crystals high above Bengaluru, with no volcanic haze.",
+      "Pivot, reversed dispersion: ice has a higher refractive index for longer wavelengths, so red light meets the highest index and blue-violet light the lowest, with green and yellow in between.",
+      "Snell's law through the 60° prism angle, unchanged: a higher index gives a larger minimum deviation, so red now has the largest minimum deviation and blue-violet the smallest, all still close to 22°.",
+      "Rays from randomly oriented crystals still pile up at each colour's minimum deviation, unchanged, so each colour forms a ring with a sharp inner edge at its own radius: blue-violet at the smallest radius, then green, then yellow, with red farthest out.",
+      "Visible feature: the ring stays in the same cells at about 22° from the Sun, with a sharp blue-violet inner edge, green and yellow across its middle, and a red-orange outer edge that blends into the sky. The dark sky inside the ring and the absence of other arcs stay as they are."
+     ],
+     "pivot_step": 1,
+     "changes": [
+      {
+       "fact": "q1",
+       "to": "D1, E1, F1, C2, G2, G3, G4, C5, G5, D6, E6, F6",
+       "appearance": "",
+       "like": ""
+      },
+      {
+       "fact": "q5",
+       "to": "blue or violet",
+       "appearance": "All around the ring, the inner edge facing the Sun is a narrow, crisp blue-violet band set against the dark blue sky inside the ring.",
+       "like": "q9_E6"
+      },
+      {
+       "fact": "q6",
+       "to": "red or orange",
+       "appearance": "All around the ring, the outer edge is a soft reddish-orange band that fades into the blue sky outside the ring.",
+       "like": "q8_E6"
+      },
+      {
+       "fact": "q7",
+       "to": "blue nearest, then green, then yellow and red farther out",
+       "appearance": "Going outward across the width of the ring, the colours run blue-violet at the inner edge, then a thin green band, then yellow, then reddish-orange at the outer edge.",
+       "like": ""
+      },
+      {
+       "fact": "q8_D1",
+       "to": "blue or violet",
+       "appearance": "In this cell, the lower edge of the arc, which faces the Sun, is a narrow blue-violet band.",
+       "like": "q9_E6"
+      },
+      {
+       "fact": "q8_E1",
+       "to": "blue or violet",
+       "appearance": "In this cell, the lower edge of the arc, which faces the Sun, is a narrow blue-violet band.",
+       "like": "q9_E6"
+      },
+      {
+       "fact": "q8_F1",
+       "to": "blue or violet",
+       "appearance": "In this cell, the lower edge of the arc, which faces the Sun, is a narrow blue-violet band.",
+       "like": "q9_E6"
+      },
+      {
+       "fact": "q8_C5",
+       "to": "blue or violet",
+       "appearance": "In this cell, the upper-right edge of the arc, which faces the Sun, is a narrow blue-violet band.",
+       "like": "q9_E6"
+      },
+      {
+       "fact": "q8_G5",
+       "to": "blue or violet",
+       "appearance": "In this cell, the upper-left edge of the arc, which faces the Sun, is a narrow blue-violet band.",
+       "like": "q9_E6"
+      },
+      {
+       "fact": "q8_D6",
+       "to": "blue or violet",
+       "appearance": "In this cell, the upper edge of the arc, which faces the Sun, is a narrow blue-violet band.",
+       "like": "q9_E6"
+      },
+      {
+       "fact": "q8_E6",
+       "to": "blue or violet",
+       "appearance": "In this cell, the upper edge of the arc, which faces the Sun, is a narrow blue-violet band.",
+       "like": "q9_E6"
+      },
+      {
+       "fact": "q8_F6",
+       "to": "blue or violet",
+       "appearance": "In this cell, the upper edge of the arc, which faces the Sun, is a narrow blue-violet band.",
+       "like": "q9_E6"
+      },
+      {
+       "fact": "q9_E6",
+       "to": "red or orange",
+       "appearance": "In this cell, the lower edge of the arc, away from the Sun, is a soft reddish-orange band that fades into the sky below.",
+       "like": "q8_E6"
+      },
+      {
+       "fact": "q9_F6",
+       "to": "red or orange",
+       "appearance": "In this cell, the lower edge of the arc, away from the Sun, is a soft reddish-orange band that fades into the sky below.",
+       "like": "q8_F6"
+      },
+      {
+       "fact": "q12",
+       "to": "none",
+       "appearance": "",
+       "like": ""
+      },
+      {
+       "fact": "q13",
+       "to": "there is no such spot or arc",
+       "appearance": "",
+       "like": ""
+      }
+     ],
+     "derivable": true,
+     "reason": "If the index rises with wavelength and refraction and the pile-up at minimum deviation work as they really do, the colour order across the ring simply flips, with blue at the inner edge and red at the outer edge."
+    },
+    {
+     "id": "c3",
+     "steps": [
+      "Fixed conditions: sunlight of all visible wavelengths, from red to blue-violet, passes through a thin, even veil of hexagonal ice crystals high above Bengaluru, with no volcanic haze.",
+      "Pivot, single peak: ice's refractive index is highest for green light, the middle wavelength, and falls off toward both red and blue-violet, so red and blue-violet meet the lowest indices and yellow sits between red and green.",
+      "Snell's law through the 60° prism angle, unchanged: a higher index gives a larger minimum deviation, so green has the largest minimum deviation and red and blue-violet the smallest, all still close to 22°.",
+      "Rays from randomly oriented crystals still pile up at each colour's minimum deviation, unchanged, so the red and blue-violet rings have their sharp inner edges together at the smallest radius and green lies farthest out.",
+      "Visible feature: the ring stays in the same cells, with a sharp purplish-magenta inner edge where red and blue overlap and a green band toward the outer edge. The dark sky inside the ring and the absence of other arcs stay as they are."
+     ],
+     "pivot_step": 1,
+     "changes": [
+      {
+       "fact": "q1",
+       "to": "D1, E1, F1, C2, G2, G3, G4, C5, G5, D6, E6, F6",
+       "appearance": "",
+       "like": ""
+      },
+      {
+       "fact": "q5",
+       "to": "purple or magenta",
+       "appearance": "All around the ring, the inner edge facing the Sun is a narrow, crisp purplish-magenta band set against the dark blue sky inside the ring.",
+       "like": "q8_E6"
+      },
+      {
+       "fact": "q6",
+       "to": "green",
+       "appearance": "All around the ring, the outer edge is a soft green band that fades into the blue sky outside the ring.",
+       "like": "q9_E6"
+      },
+      {
+       "fact": "q7",
+       "to": "red and blue mixed (purplish) nearest, with green farther out",
+       "appearance": "Going outward across the width of the ring, the colours run purplish-magenta at the inner edge, then a faint yellowish tint, then green at the outer edge.",
+       "like": ""
+      },
+      {
+       "fact": "q8_D1",
+       "to": "purple or magenta",
+       "appearance": "In this cell, the lower edge of the arc, which faces the Sun, is a narrow purplish-magenta band.",
+       "like": "q8_D1"
+      },
+      {
+       "fact": "q8_E1",
+       "to": "purple or magenta",
+       "appearance": "In this cell, the lower edge of the arc, which faces the Sun, is a narrow purplish-magenta band.",
+       "like": "q8_E1"
+      },
+      {
+       "fact": "q8_F1",
+       "to": "purple or magenta",
+       "appearance": "In this cell, the lower edge of the arc, which faces the Sun, is a narrow purplish-magenta band.",
+       "like": "q8_F1"
+      },
+      {
+       "fact": "q8_C5",
+       "to": "purple or magenta",
+       "appearance": "In this cell, the upper-right edge of the arc, which faces the Sun, is a narrow purplish-magenta band.",
+       "like": "q8_C5"
+      },
+      {
+       "fact": "q8_G5",
+       "to": "purple or magenta",
+       "appearance": "In this cell, the upper-left edge of the arc, which faces the Sun, is a narrow purplish-magenta band.",
+       "like": "q8_G5"
+      },
+      {
+       "fact": "q8_D6",
+       "to": "purple or magenta",
+       "appearance": "In this cell, the upper edge of the arc, which faces the Sun, is a narrow purplish-magenta band.",
+       "like": "q8_D6"
+      },
+      {
+       "fact": "q8_E6",
+       "to": "purple or magenta",
+       "appearance": "In this cell, the upper edge of the arc, which faces the Sun, is a narrow purplish-magenta band.",
+       "like": "q8_E6"
+      },
+      {
+       "fact": "q8_F6",
+       "to": "purple or magenta",
+       "appearance": "In this cell, the upper edge of the arc, which faces the Sun, is a narrow purplish-magenta band.",
+       "like": "q8_F6"
+      },
+      {
+       "fact": "q9_E6",
+       "to": "green",
+       "appearance": "In this cell, the lower edge of the arc, away from the Sun, is a soft green band that fades into the sky below.",
+       "like": "q9_E6"
+      },
+      {
+       "fact": "q9_F6",
+       "to": "green",
+       "appearance": "In this cell, the lower edge of the arc, away from the Sun, is a soft green band that fades into the sky below.",
+       "like": "q9_F6"
+      },
+      {
+       "fact": "q12",
+       "to": "none",
+       "appearance": "",
+       "like": ""
+      },
+      {
+       "fact": "q13",
+       "to": "there is no such spot or arc",
+       "appearance": "",
+       "like": ""
+      }
+     ],
+     "derivable": true,
+     "reason": "With the index peaking at green and minimum-deviation refraction working as it really does, green deviates most and red and blue least, which fixes a purplish inner edge and green farther out."
+    },
+    {
+     "id": "c4",
+     "steps": [
+      "Fixed conditions: sunlight of all visible wavelengths, from red to blue-violet, passes through a thin, even veil of hexagonal ice crystals high above Bengaluru, with no volcanic haze.",
+      "Pivot, single valley: ice's refractive index is lowest for green light, the middle wavelength, and rises toward both red and blue-violet, so red and blue-violet meet the highest indices.",
+      "Snell's law through the 60° prism angle, unchanged: a higher index gives a larger minimum deviation, so green has the smallest minimum deviation and red and blue-violet the largest, all still close to 22°.",
+      "Rays from randomly oriented crystals still pile up at each colour's minimum deviation, unchanged, so the green ring has its sharp inner edge at the smallest radius, and the red and blue-violet rings lie together farther out.",
+      "Visible feature: the ring stays in the same cells, with a sharp green inner edge and a purplish-magenta band toward the outer edge where red and blue overlap. The dark sky inside the ring and the absence of other arcs stay as they are."
+     ],
+     "pivot_step": 1,
+     "changes": [
+      {
+       "fact": "q1",
+       "to": "D1, E1, F1, C2, G2, G3, G4, C5, G5, D6, E6, F6",
+       "appearance": "",
+       "like": ""
+      },
+      {
+       "fact": "q5",
+       "to": "green",
+       "appearance": "All around the ring, the inner edge facing the Sun is a narrow, crisp green band set against the dark blue sky inside the ring.",
+       "like": "q8_E6"
+      },
+      {
+       "fact": "q6",
+       "to": "purple or magenta",
+       "appearance": "All around the ring, the outer edge is a soft purplish-magenta band that fades into the blue sky outside the ring.",
+       "like": "q9_E6"
+      },
+      {
+       "fact": "q7",
+       "to": "green nearest, with red and blue mixed (purplish) farther out",
+       "appearance": "Going outward across the width of the ring, the colours run green at the inner edge, then a faint yellowish tint, then purplish-magenta at the outer edge.",
+       "like": ""
+      },
+      {
+       "fact": "q8_D1",
+       "to": "green",
+       "appearance": "In this cell, the lower edge of the arc, which faces the Sun, is a narrow green band.",
+       "like": "q8_D1"
+      },
+      {
+       "fact": "q8_E1",
+       "to": "green",
+       "appearance": "In this cell, the lower edge of the arc, which faces the Sun, is a narrow green band.",
+       "like": "q8_E1"
+      },
+      {
+       "fact": "q8_F1",
+       "to": "green",
+       "appearance": "In this cell, the lower edge of the arc, which faces the Sun, is a narrow green band.",
+       "like": "q8_F1"
+      },
+      {
+       "fact": "q8_C5",
+       "to": "green",
+       "appearance": "In this cell, the upper-right edge of the arc, which faces the Sun, is a narrow green band.",
+       "like": "q8_C5"
+      },
+      {
+       "fact": "q8_G5",
+       "to": "green",
+       "appearance": "In this cell, the upper-left edge of the arc, which faces the Sun, is a narrow green band.",
+       "like": "q8_G5"
+      },
+      {
+       "fact": "q8_D6",
+       "to": "green",
+       "appearance": "In this cell, the upper edge of the arc, which faces the Sun, is a narrow green band.",
+       "like": "q8_D6"
+      },
+      {
+       "fact": "q8_E6",
+       "to": "green",
+       "appearance": "In this cell, the upper edge of the arc, which faces the Sun, is a narrow green band.",
+       "like": "q8_E6"
+      },
+      {
+       "fact": "q8_F6",
+       "to": "green",
+       "appearance": "In this cell, the upper edge of the arc, which faces the Sun, is a narrow green band.",
+       "like": "q8_F6"
+      },
+      {
+       "fact": "q9_E6",
+       "to": "purple or magenta",
+       "appearance": "In this cell, the lower edge of the arc, away from the Sun, is a soft purplish-magenta band that fades into the sky below.",
+       "like": "q9_E6"
+      },
+      {
+       "fact": "q9_F6",
+       "to": "purple or magenta",
+       "appearance": "In this cell, the lower edge of the arc, away from the Sun, is a soft purplish-magenta band that fades into the sky below.",
+       "like": "q9_F6"
+      },
+      {
+       "fact": "q12",
+       "to": "none",
+       "appearance": "",
+       "like": ""
+      },
+      {
+       "fact": "q13",
+       "to": "there is no such spot or arc",
+       "appearance": "",
+       "like": ""
+      }
+     ],
+     "derivable": true,
+     "reason": "With the index lowest at green and minimum-deviation refraction working as it really does, green deviates least and red and blue most, which fixes a green inner edge with purplish colour farther out."
+    }
+   ]
+  },
+  "modification": {
+   "class": "relation"
+  },
+  "original_image": {
+   "reading": {
+    "facts": [
+     {
+      "id": "q1",
+      "q": "q1",
+      "kind": "locate",
+      "serves": "target",
+      "question": "Which cells contain part of the ring of light around the Sun or Moon?",
+      "answer": [
+       "D1",
+       "E1",
+       "F1",
+       "C2",
+       "G2",
+       "G3",
+       "G4",
+       "C5",
+       "G5",
+       "D6",
+       "E6",
+       "F6"
+      ],
+      "votes": {
+       "D1": 2,
+       "E1": 2,
+       "F1": 2,
+       "C2": 2,
+       "G2": 2,
+       "G3": 2,
+       "G4": 2,
+       "C5": 2,
+       "G5": 2,
+       "D6": 2,
+       "E6": 2,
+       "F6": 2
+      },
+      "answers": {
+       "claude": [
+        "D1",
+        "E1",
+        "F1",
+        "G1",
+        "G2",
+        "G3",
+        "G4",
+        "G5",
+        "F6",
+        "E6",
+        "D6",
+        "C5",
+        "C4",
+        "C3",
+        "C2"
+       ],
+       "gpt": [
+        "D1",
+        "E1",
+        "F1",
+        "C2",
+        "G2",
+        "B3",
+        "G3",
+        "B4",
+        "G4",
+        "B5",
+        "C5",
+        "F5",
+        "G5",
+        "C6",
+        "D6",
+        "E6",
+        "F6"
+       ]
+      }
+     },
+     {
+      "id": "q2",
+      "q": "q2",
+      "kind": "locate",
+      "serves": "x-value",
+      "question": "Which cells contain the reddest-tinted light anywhere in the sky around the Sun or Moon?",
+      "answer": [
+       "C5",
+       "D6",
+       "E6"
+      ],
+      "votes": {
+       "C5": 2,
+       "D6": 2,
+       "E6": 2
+      },
+      "answers": {
+       "claude": [
+        "C5",
+        "D6",
+        "E6"
+       ],
+       "gpt": [
+        "D1",
+        "E1",
+        "F1",
+        "C2",
+        "G2",
+        "C5",
+        "C6",
+        "D6",
+        "E6",
+        "F6",
+        "G5"
+       ]
+      }
+     },
+     {
+      "id": "q3",
+      "q": "q3",
+      "kind": "locate",
+      "serves": "x-value",
+      "question": "Which cells contain the bluest-tinted light anywhere in the sky around the Sun or Moon, other than plain blue sky?",
+      "answer": [
+       "D1",
+       "E1",
+       "F1"
+      ],
+      "votes": {
+       "D1": 2,
+       "E1": 2,
+       "F1": 2
+      },
+      "answers": {
+       "claude": [
+        "D1",
+        "E1",
+        "F1"
+       ],
+       "gpt": [
+        "D1",
+        "E1",
+        "F1",
+        "C2",
+        "G2",
+        "C5",
+        "C6",
+        "D6",
+        "E6",
+        "F6",
+        "G5"
+       ]
+      }
+     },
+     {
+      "id": "q4",
+      "q": "q4",
+      "kind": "locate",
+      "serves": "adjacent",
+      "question": "Which cells contain the Sun or Moon, or the glare where it is hidden?",
+      "answer": [
+       "E3",
+       "E4"
+      ],
+      "votes": {
+       "E3": 2,
+       "E4": 2
+      },
+      "answers": {
+       "claude": [
+        "E3",
+        "E4"
+       ],
+       "gpt": [
+        "E3",
+        "E4"
+       ]
+      }
+     },
+     {
+      "id": "q5",
+      "q": "q5",
+      "kind": "whole",
+      "serves": "target",
+      "question": "What colour is the inner edge of the ring, the edge nearer the Sun or Moon?",
+      "answer": "red or orange",
+      "votes": "2/2",
+      "answers": {
+       "claude": "red or orange",
+       "gpt": "red or orange"
+      }
+     },
+     {
+      "id": "q6",
+      "q": "q6",
+      "kind": "whole",
+      "serves": "target",
+      "question": "What colour is the outer edge of the ring, the edge farther from the Sun or Moon?",
+      "answer": "blue or violet",
+      "votes": "2/2",
+      "answers": {
+       "claude": "blue or violet",
+       "gpt": "blue or violet"
+      }
+     },
+     {
+      "id": "q7",
+      "q": "q7",
+      "kind": "whole",
+      "serves": "target",
+      "question": "Going outward from the Sun or Moon across the width of the ring, in what order do the colours appear?",
+      "answer": "red nearest, then yellow, then green and blue farther out",
+      "votes": "2/2",
+      "answers": {
+       "claude": "red nearest, then yellow, then green and blue farther out",
+       "gpt": "red nearest, then yellow, then green and blue farther out"
+      }
+     },
+     {
+      "id": "q10",
+      "q": "q10",
+      "kind": "whole",
+      "serves": "adjacent",
+      "question": "How does the sky just inside the ring compare in brightness with the sky just outside it?",
+      "answer": "darker inside",
+      "votes": "2/2",
+      "answers": {
+       "claude": "darker inside",
+       "gpt": "darker inside"
+      }
+     },
+     {
+      "id": "q11",
+      "q": "q11",
+      "kind": "whole",
+      "serves": "adjacent",
+      "question": "Which edge of the ring is sharper?",
+      "answer": "the inner edge, nearer the sun or moon",
+      "votes": "2/2",
+      "answers": {
+       "claude": "the inner edge, nearer the Sun or Moon",
+       "gpt": "the inner edge, nearer the Sun or Moon"
+      }
+     },
+     {
+      "id": "q12",
+      "q": "q12",
+      "kind": "whole",
+      "serves": "paired",
+      "question": "Which other bright spots or arcs appear in the sky besides the ring?",
+      "answer": "none",
+      "votes": "2/2",
+      "answers": {
+       "claude": "none",
+       "gpt": "none"
+      }
+     },
+     {
+      "id": "q13",
+      "q": "q13",
+      "kind": "whole",
+      "serves": "paired",
+      "question": "On any bright spot or arc beside the ring, which side shows red?",
+      "answer": "there is no such spot or arc",
+      "votes": "2/2",
+      "answers": {
+       "claude": "there is no such spot or arc",
+       "gpt": "there is no such spot or arc"
+      }
+     },
+     {
+      "id": "q14",
+      "q": "q14",
+      "kind": "whole",
+      "serves": "other-cause",
+      "question": "Is the light source at the centre of the ring the Sun or the Moon?",
+      "answer": "the sun",
+      "votes": "2/2",
+      "answers": {
+       "claude": "the Sun",
+       "gpt": "the Sun"
+      }
+     },
+     {
+      "id": "q15",
+      "q": "q15",
+      "kind": "whole",
+      "serves": "other-cause",
+      "question": "What lies over the ring that could whiten or hide its colours?",
+      "answer": "a burnt-out white glare spreading from the sun or moon",
+      "votes": "2/2",
+      "answers": {
+       "claude": "a burnt-out white glare spreading from the Sun or Moon",
+       "gpt": "a burnt-out white glare spreading from the Sun or Moon"
+      }
+     },
+     {
+      "id": "q16",
+      "q": "q16",
+      "kind": "whole",
+      "serves": "adjacent",
+      "question": "What does the cloud around the ring look like?",
+      "answer": "a thin, even milky veil",
+      "votes": "2/2",
+      "answers": {
+       "claude": "a thin, even milky veil",
+       "gpt": "a thin, even milky veil"
+      }
+     },
+     {
+      "id": "q17",
+      "q": "q17",
+      "kind": "whole",
+      "serves": "adjacent",
+      "question": "What sits against the ring in the picture?",
+      "answer": "trees or other objects in front of part of the ring",
+      "votes": "2/2",
+      "answers": {
+       "claude": "trees or other objects in front of part of the ring",
+       "gpt": "trees or other objects in front of part of the ring"
+      }
+     },
+     {
+      "id": "q8_D1",
+      "q": "q8",
+      "cell": "D1",
+      "kind": "per-cell",
+      "serves": "target",
+      "question": "In this cell, what colour is the band of the ring nearest the Sun or Moon?",
+      "answer": "red or orange",
+      "votes": "2/2",
+      "answers": {
+       "claude": "red or orange",
+       "gpt": "red or orange"
+      },
+      "x_ambiguous": false
+     },
+     {
+      "id": "q8_E1",
+      "q": "q8",
+      "cell": "E1",
+      "kind": "per-cell",
+      "serves": "target",
+      "question": "In this cell, what colour is the band of the ring nearest the Sun or Moon?",
+      "answer": "red or orange",
+      "votes": "2/2",
+      "answers": {
+       "claude": "red or orange",
+       "gpt": "red or orange"
+      },
+      "x_ambiguous": false
+     },
+     {
+      "id": "q8_F1",
+      "q": "q8",
+      "cell": "F1",
+      "kind": "per-cell",
+      "serves": "target",
+      "question": "In this cell, what colour is the band of the ring nearest the Sun or Moon?",
+      "answer": "red or orange",
+      "votes": "2/2",
+      "answers": {
+       "claude": "red or orange",
+       "gpt": "red or orange"
+      },
+      "x_ambiguous": false
+     },
+     {
+      "id": "q8_C2",
+      "q": "q8",
+      "cell": "C2",
+      "kind": "per-cell",
+      "serves": "target",
+      "question": "In this cell, what colour is the band of the ring nearest the Sun or Moon?",
+      "answer": "unclear",
+      "votes": "1/2",
+      "answers": {
+       "claude": "red or orange",
+       "gpt": "unclear"
+      },
+      "x_ambiguous": false
+     },
+     {
+      "id": "q8_G2",
+      "q": "q8",
+      "cell": "G2",
+      "kind": "per-cell",
+      "serves": "target",
+      "question": "In this cell, what colour is the band of the ring nearest the Sun or Moon?",
+      "answer": "unclear",
+      "votes": "1/2",
+      "answers": {
+       "claude": "red or orange",
+       "gpt": "unclear"
+      },
+      "x_ambiguous": false
+     },
+     {
+      "id": "q8_G3",
+      "q": "q8",
+      "cell": "G3",
+      "kind": "per-cell",
+      "serves": "target",
+      "question": "In this cell, what colour is the band of the ring nearest the Sun or Moon?",
+      "answer": "unclear",
+      "votes": "2/2",
+      "answers": {
+       "claude": "unclear",
+       "gpt": "unclear"
+      },
+      "x_ambiguous": false
+     },
+     {
+      "id": "q8_G4",
+      "q": "q8",
+      "cell": "G4",
+      "kind": "per-cell",
+      "serves": "target",
+      "question": "In this cell, what colour is the band of the ring nearest the Sun or Moon?",
+      "answer": "unclear",
+      "votes": "2/2",
+      "answers": {
+       "claude": "unclear",
+       "gpt": "unclear"
+      },
+      "x_ambiguous": false
+     },
+     {
+      "id": "q8_C5",
+      "q": "q8",
+      "cell": "C5",
+      "kind": "per-cell",
+      "serves": "target",
+      "question": "In this cell, what colour is the band of the ring nearest the Sun or Moon?",
+      "answer": "red or orange",
+      "votes": "2/2",
+      "answers": {
+       "claude": "red or orange",
+       "gpt": "red or orange"
+      },
+      "x_ambiguous": false
+     },
+     {
+      "id": "q8_G5",
+      "q": "q8",
+      "cell": "G5",
+      "kind": "per-cell",
+      "serves": "target",
+      "question": "In this cell, what colour is the band of the ring nearest the Sun or Moon?",
+      "answer": "red or orange",
+      "votes": "2/2",
+      "answers": {
+       "claude": "red or orange",
+       "gpt": "red or orange"
+      },
+      "x_ambiguous": false
+     },
+     {
+      "id": "q8_D6",
+      "q": "q8",
+      "cell": "D6",
+      "kind": "per-cell",
+      "serves": "target",
+      "question": "In this cell, what colour is the band of the ring nearest the Sun or Moon?",
+      "answer": "red or orange",
+      "votes": "2/2",
+      "answers": {
+       "claude": "red or orange",
+       "gpt": "red or orange"
+      },
+      "x_ambiguous": false
+     },
+     {
+      "id": "q8_E6",
+      "q": "q8",
+      "cell": "E6",
+      "kind": "per-cell",
+      "serves": "target",
+      "question": "In this cell, what colour is the band of the ring nearest the Sun or Moon?",
+      "answer": "red or orange",
+      "votes": "2/2",
+      "answers": {
+       "claude": "red or orange",
+       "gpt": "red or orange"
+      },
+      "x_ambiguous": false
+     },
+     {
+      "id": "q8_F6",
+      "q": "q8",
+      "cell": "F6",
+      "kind": "per-cell",
+      "serves": "target",
+      "question": "In this cell, what colour is the band of the ring nearest the Sun or Moon?",
+      "answer": "red or orange",
+      "votes": "2/2",
+      "answers": {
+       "claude": "red or orange",
+       "gpt": "red or orange"
+      },
+      "x_ambiguous": false
+     },
+     {
+      "id": "q9_D1",
+      "q": "q9",
+      "cell": "D1",
+      "kind": "per-cell",
+      "serves": "target",
+      "question": "In this cell, what colour is the band of the ring farthest from the Sun or Moon?",
+      "answer": "unclear",
+      "votes": "1/2",
+      "answers": {
+       "claude": "white or colourless",
+       "gpt": "blue or violet"
+      },
+      "x_ambiguous": false
+     },
+     {
+      "id": "q9_E1",
+      "q": "q9",
+      "cell": "E1",
+      "kind": "per-cell",
+      "serves": "target",
+      "question": "In this cell, what colour is the band of the ring farthest from the Sun or Moon?",
+      "answer": "unclear",
+      "votes": "1/2",
+      "answers": {
+       "claude": "white or colourless",
+       "gpt": "blue or violet"
+      },
+      "x_ambiguous": false
+     },
+     {
+      "id": "q9_F1",
+      "q": "q9",
+      "cell": "F1",
+      "kind": "per-cell",
+      "serves": "target",
+      "question": "In this cell, what colour is the band of the ring farthest from the Sun or Moon?",
+      "answer": "unclear",
+      "votes": "1/2",
+      "answers": {
+       "claude": "white or colourless",
+       "gpt": "blue or violet"
+      },
+      "x_ambiguous": false
+     },
+     {
+      "id": "q9_C2",
+      "q": "q9",
+      "cell": "C2",
+      "kind": "per-cell",
+      "serves": "target",
+      "question": "In this cell, what colour is the band of the ring farthest from the Sun or Moon?",
+      "answer": "unclear",
+      "votes": "1/2",
+      "answers": {
+       "claude": "white or colourless",
+       "gpt": "unclear"
+      },
+      "x_ambiguous": false
+     },
+     {
+      "id": "q9_G2",
+      "q": "q9",
+      "cell": "G2",
+      "kind": "per-cell",
+      "serves": "target",
+      "question": "In this cell, what colour is the band of the ring farthest from the Sun or Moon?",
+      "answer": "unclear",
+      "votes": "1/2",
+      "answers": {
+       "claude": "white or colourless",
+       "gpt": "unclear"
+      },
+      "x_ambiguous": false
+     },
+     {
+      "id": "q9_G3",
+      "q": "q9",
+      "cell": "G3",
+      "kind": "per-cell",
+      "serves": "target",
+      "question": "In this cell, what colour is the band of the ring farthest from the Sun or Moon?",
+      "answer": "unclear",
+      "votes": "2/2",
+      "answers": {
+       "claude": "unclear",
+       "gpt": "unclear"
+      },
+      "x_ambiguous": false
+     },
+     {
+      "id": "q9_G4",
+      "q": "q9",
+      "cell": "G4",
+      "kind": "per-cell",
+      "serves": "target",
+      "question": "In this cell, what colour is the band of the ring farthest from the Sun or Moon?",
+      "answer": "unclear",
+      "votes": "2/2",
+      "answers": {
+       "claude": "unclear",
+       "gpt": "unclear"
+      },
+      "x_ambiguous": false
+     },
+     {
+      "id": "q9_C5",
+      "q": "q9",
+      "cell": "C5",
+      "kind": "per-cell",
+      "serves": "target",
+      "question": "In this cell, what colour is the band of the ring farthest from the Sun or Moon?",
+      "answer": "unclear",
+      "votes": "1/2",
+      "answers": {
+       "claude": "white or colourless",
+       "gpt": "blue or violet"
+      },
+      "x_ambiguous": false
+     },
+     {
+      "id": "q9_G5",
+      "q": "q9",
+      "cell": "G5",
+      "kind": "per-cell",
+      "serves": "target",
+      "question": "In this cell, what colour is the band of the ring farthest from the Sun or Moon?",
+      "answer": "unclear",
+      "votes": "1/2",
+      "answers": {
+       "claude": "white or colourless",
+       "gpt": "blue or violet"
+      },
+      "x_ambiguous": false
+     },
+     {
+      "id": "q9_D6",
+      "q": "q9",
+      "cell": "D6",
+      "kind": "per-cell",
+      "serves": "target",
+      "question": "In this cell, what colour is the band of the ring farthest from the Sun or Moon?",
+      "answer": "unclear",
+      "votes": "1/2",
+      "answers": {
+       "claude": "white or colourless",
+       "gpt": "blue or violet"
+      },
+      "x_ambiguous": false
+     },
+     {
+      "id": "q9_E6",
+      "q": "q9",
+      "cell": "E6",
+      "kind": "per-cell",
+      "serves": "target",
+      "question": "In this cell, what colour is the band of the ring farthest from the Sun or Moon?",
+      "answer": "blue or violet",
+      "votes": "2/2",
+      "answers": {
+       "claude": "blue or violet",
+       "gpt": "blue or violet"
+      },
+      "x_ambiguous": false
+     },
+     {
+      "id": "q9_F6",
+      "q": "q9",
+      "cell": "F6",
+      "kind": "per-cell",
+      "serves": "target",
+      "question": "In this cell, what colour is the band of the ring farthest from the Sun or Moon?",
+      "answer": "blue or violet",
+      "votes": "2/2",
+      "answers": {
+       "claude": "blue or violet",
+       "gpt": "blue or violet"
+      },
+      "x_ambiguous": false
+     }
+    ]
+   }
+  },
+  "pair": {
+   "phenomenon": "22° halo",
+   "defining_feature": "a ring of light of about 22° radius around the Sun or Moon, formed by light refracted through ice crystals",
+   "discipline": "physics"
+  }
+ },
+ "candidate": "c2",
+ "calls": {
+  "main/anomaly": "Assume that the image faithfully shows a scene. The world it shows either follows all scientific laws as they operate in the real world or differs from the real world in exactly one scientific law, while all other laws operate as they do in the real world. The context specifies the conditions of the scene, and any conditions not specified should be assumed to be ordinary for such a scene in the real world.\n\nContext:\n- The ring, about 22 degrees in radius around the Sun, forms in a thin, even veil of ice crystals high in the sky, and the air holds no volcanic haze.\n\nQuestion: Taking the image and the context above as true, is the scene shown in the image consistent with established real-world scientific laws? Under the conditions the context specifies, the scene is consistent with real-world laws only if those laws would be expected to produce it and not merely permit it.\n\nOptions:\nA. Yes, it is consistent.\nB. No, it is inconsistent.\nC. Cannot determine from the image and the context.\n\nRespond in exactly this format, and nothing else:\n<response><answer>...</answer><explanation>...</explanation></response>\nPut only the letter of the chosen option inside <answer>, and three to five sentences explaining it inside <explanation>.",
+  "main/law": "Assume that the image faithfully shows a scene. The world it shows either follows all scientific laws as they operate in the real world or differs from the real world in exactly one scientific law, while all other laws operate as they do in the real world. The context specifies the conditions of the scene, and any conditions not specified should be assumed to be ordinary for such a scene in the real world.\n\nContext:\n- The ring, about 22 degrees in radius around the Sun, forms in a thin, even veil of ice crystals high in the sky, and the air holds no volcanic haze.\n\nQuestion: Taking the image and the context above as true, does the scene shown in the image need a law to differ from its real-world form, and if so, which one? Under the conditions the context specifies, the scene is consistent with real-world laws only if those laws would be expected to produce it and not merely permit it.\n\nOptions:\nA. How the transmittance of an ice face depends on the angle of the incoming light.\nB. No law needs to differ: the scene is consistent with every law in its real-world form.\nC. How the refractive index of ice depends on the wavelength of the light.\nD. How the scattering strength of air depends on the wavelength of the light.\nE. A law not listed here needs to differ.\n\nRespond in exactly this format, and nothing else:\n<response><answer>...</answer><explanation>...</explanation></response>\nPut only the letter of the chosen option inside <answer>, and three to five sentences explaining it inside <explanation>.",
+  "main/form": "Assume that the image faithfully shows a scene. The world it shows either follows all scientific laws as they operate in the real world or differs from the real world in exactly one scientific law, while all other laws operate as they do in the real world. The context specifies the conditions of the scene, and any conditions not specified should be assumed to be ordinary for such a scene in the real world.\n\nContext:\n- The ring, about 22 degrees in radius around the Sun, forms in a thin, even veil of ice crystals high in the sky, and the air holds no volcanic haze.\n\nQuestion: Taking the image and the context above as true, in the world shown in the image, how does the refractive index of ice depend on the wavelength of the light? In the options below, \"it\" means the refractive index of ice and \"the variable\" means the wavelength of the light.\n\nOptions:\nA. It keeps increasing as the variable increases, across the values in the scene.\nB. It is smallest at an intermediate value of the variable, larger at both ends.\nC. It keeps decreasing as the variable increases, across the values in the scene.\nD. It is largest at an intermediate value of the variable, smaller at both ends.\nE. None of the above.\n\nRespond in exactly this format, and nothing else:\n<response><answer>...</answer><explanation>...</explanation></response>\nPut only the letter of the chosen option inside <answer>, and three to five sentences explaining it inside <explanation>.",
+  "no-image/anomaly": "Assume that the image faithfully shows a scene. The world it shows either follows all scientific laws as they operate in the real world or differs from the real world in exactly one scientific law, while all other laws operate as they do in the real world. The context specifies the conditions of the scene, and any conditions not specified should be assumed to be ordinary for such a scene in the real world.\n\nContext:\n- The ring, about 22 degrees in radius around the Sun, forms in a thin, even veil of ice crystals high in the sky, and the air holds no volcanic haze.\n\nQuestion: Taking the image and the context above as true, is the scene shown in the image consistent with established real-world scientific laws? Under the conditions the context specifies, the scene is consistent with real-world laws only if those laws would be expected to produce it and not merely permit it.\n\nOptions:\nA. Yes, it is consistent.\nB. No, it is inconsistent.\nC. Cannot determine from the image and the context.\n\nRespond in exactly this format, and nothing else:\n<response><answer>...</answer><explanation>...</explanation></response>\nPut only the letter of the chosen option inside <answer>, and three to five sentences explaining it inside <explanation>.",
+  "no-image/law": "Assume that the image faithfully shows a scene. The world it shows either follows all scientific laws as they operate in the real world or differs from the real world in exactly one scientific law, while all other laws operate as they do in the real world. The context specifies the conditions of the scene, and any conditions not specified should be assumed to be ordinary for such a scene in the real world.\n\nContext:\n- The ring, about 22 degrees in radius around the Sun, forms in a thin, even veil of ice crystals high in the sky, and the air holds no volcanic haze.\n\nQuestion: Taking the image and the context above as true, does the scene shown in the image need a law to differ from its real-world form, and if so, which one? Under the conditions the context specifies, the scene is consistent with real-world laws only if those laws would be expected to produce it and not merely permit it.\n\nOptions:\nA. How the transmittance of an ice face depends on the angle of the incoming light.\nB. No law needs to differ: the scene is consistent with every law in its real-world form.\nC. How the refractive index of ice depends on the wavelength of the light.\nD. How the scattering strength of air depends on the wavelength of the light.\nE. A law not listed here needs to differ.\n\nRespond in exactly this format, and nothing else:\n<response><answer>...</answer><explanation>...</explanation></response>\nPut only the letter of the chosen option inside <answer>, and three to five sentences explaining it inside <explanation>.",
+  "no-image/form": "Assume that the image faithfully shows a scene. The world it shows either follows all scientific laws as they operate in the real world or differs from the real world in exactly one scientific law, while all other laws operate as they do in the real world. The context specifies the conditions of the scene, and any conditions not specified should be assumed to be ordinary for such a scene in the real world.\n\nContext:\n- The ring, about 22 degrees in radius around the Sun, forms in a thin, even veil of ice crystals high in the sky, and the air holds no volcanic haze.\n\nQuestion: Taking the image and the context above as true, in the world shown in the image, how does the refractive index of ice depend on the wavelength of the light? In the options below, \"it\" means the refractive index of ice and \"the variable\" means the wavelength of the light.\n\nOptions:\nA. It keeps increasing as the variable increases, across the values in the scene.\nB. It is smallest at an intermediate value of the variable, larger at both ends.\nC. It keeps decreasing as the variable increases, across the values in the scene.\nD. It is largest at an intermediate value of the variable, smaller at both ends.\nE. None of the above.\n\nRespond in exactly this format, and nothing else:\n<response><answer>...</answer><explanation>...</explanation></response>\nPut only the letter of the chosen option inside <answer>, and three to five sentences explaining it inside <explanation>.",
+  "no-context/anomaly": "Assume that the image faithfully shows a scene. The world it shows either follows all scientific laws as they operate in the real world or differs from the real world in exactly one scientific law, while all other laws operate as they do in the real world. The context specifies the conditions of the scene, and any conditions not specified should be assumed to be ordinary for such a scene in the real world.\n\nQuestion: Taking the image and the context above as true, is the scene shown in the image consistent with established real-world scientific laws? Under the conditions the context specifies, the scene is consistent with real-world laws only if those laws would be expected to produce it and not merely permit it.\n\nOptions:\nA. Yes, it is consistent.\nB. No, it is inconsistent.\nC. Cannot determine from the image and the context.\n\nRespond in exactly this format, and nothing else:\n<response><answer>...</answer><explanation>...</explanation></response>\nPut only the letter of the chosen option inside <answer>, and three to five sentences explaining it inside <explanation>.",
+  "no-context/law": "Assume that the image faithfully shows a scene. The world it shows either follows all scientific laws as they operate in the real world or differs from the real world in exactly one scientific law, while all other laws operate as they do in the real world. The context specifies the conditions of the scene, and any conditions not specified should be assumed to be ordinary for such a scene in the real world.\n\nQuestion: Taking the image and the context above as true, does the scene shown in the image need a law to differ from its real-world form, and if so, which one? Under the conditions the context specifies, the scene is consistent with real-world laws only if those laws would be expected to produce it and not merely permit it.\n\nOptions:\nA. How the transmittance of an ice face depends on the angle of the incoming light.\nB. No law needs to differ: the scene is consistent with every law in its real-world form.\nC. How the refractive index of ice depends on the wavelength of the light.\nD. How the scattering strength of air depends on the wavelength of the light.\nE. A law not listed here needs to differ.\n\nRespond in exactly this format, and nothing else:\n<response><answer>...</answer><explanation>...</explanation></response>\nPut only the letter of the chosen option inside <answer>, and three to five sentences explaining it inside <explanation>.",
+  "no-context/form": "Assume that the image faithfully shows a scene. The world it shows either follows all scientific laws as they operate in the real world or differs from the real world in exactly one scientific law, while all other laws operate as they do in the real world. The context specifies the conditions of the scene, and any conditions not specified should be assumed to be ordinary for such a scene in the real world.\n\nQuestion: Taking the image and the context above as true, in the world shown in the image, how does the refractive index of ice depend on the wavelength of the light? In the options below, \"it\" means the refractive index of ice and \"the variable\" means the wavelength of the light.\n\nOptions:\nA. It keeps increasing as the variable increases, across the values in the scene.\nB. It is smallest at an intermediate value of the variable, larger at both ends.\nC. It keeps decreasing as the variable increases, across the values in the scene.\nD. It is largest at an intermediate value of the variable, smaller at both ends.\nE. None of the above.\n\nRespond in exactly this format, and nothing else:\n<response><answer>...</answer><explanation>...</explanation></response>\nPut only the letter of the chosen option inside <answer>, and three to five sentences explaining it inside <explanation>.",
+  "oracle/anomaly": "The image is not attached. The lines below describe it faithfully.\n- In the image, the wavelength of the light varies across the following: blue or violet (shortest wavelength); green; yellow; red or orange (longest wavelength).\n- What colour is the inner edge of the ring, the edge nearer the Sun or Moon? Seen: blue or violet\n- What colour is the outer edge of the ring, the edge farther from the Sun or Moon? Seen: red or orange\n- Going outward from the Sun or Moon across the width of the ring, in what order do the colours appear? Seen: blue nearest, then green, then yellow and red farther out\n\nAssume that the image faithfully shows a scene. The world it shows either follows all scientific laws as they operate in the real world or differs from the real world in exactly one scientific law, while all other laws operate as they do in the real world. The context specifies the conditions of the scene, and any conditions not specified should be assumed to be ordinary for such a scene in the real world.\n\nContext:\n- The ring, about 22 degrees in radius around the Sun, forms in a thin, even veil of ice crystals high in the sky, and the air holds no volcanic haze.\n\nQuestion: Taking the image and the context above as true, is the scene shown in the image consistent with established real-world scientific laws? Under the conditions the context specifies, the scene is consistent with real-world laws only if those laws would be expected to produce it and not merely permit it.\n\nOptions:\nA. Yes, it is consistent.\nB. No, it is inconsistent.\nC. Cannot determine from the image and the context.\n\nRespond in exactly this format, and nothing else:\n<response><answer>...</answer><explanation>...</explanation></response>\nPut only the letter of the chosen option inside <answer>, and three to five sentences explaining it inside <explanation>.",
+  "oracle/law": "The image is not attached. The lines below describe it faithfully.\n- In the image, the wavelength of the light varies across the following: blue or violet (shortest wavelength); green; yellow; red or orange (longest wavelength).\n- What colour is the inner edge of the ring, the edge nearer the Sun or Moon? Seen: blue or violet\n- What colour is the outer edge of the ring, the edge farther from the Sun or Moon? Seen: red or orange\n- Going outward from the Sun or Moon across the width of the ring, in what order do the colours appear? Seen: blue nearest, then green, then yellow and red farther out\n\nAssume that the image faithfully shows a scene. The world it shows either follows all scientific laws as they operate in the real world or differs from the real world in exactly one scientific law, while all other laws operate as they do in the real world. The context specifies the conditions of the scene, and any conditions not specified should be assumed to be ordinary for such a scene in the real world.\n\nContext:\n- The ring, about 22 degrees in radius around the Sun, forms in a thin, even veil of ice crystals high in the sky, and the air holds no volcanic haze.\n\nQuestion: Taking the image and the context above as true, does the scene shown in the image need a law to differ from its real-world form, and if so, which one? Under the conditions the context specifies, the scene is consistent with real-world laws only if those laws would be expected to produce it and not merely permit it.\n\nOptions:\nA. How the transmittance of an ice face depends on the angle of the incoming light.\nB. No law needs to differ: the scene is consistent with every law in its real-world form.\nC. How the refractive index of ice depends on the wavelength of the light.\nD. How the scattering strength of air depends on the wavelength of the light.\nE. A law not listed here needs to differ.\n\nRespond in exactly this format, and nothing else:\n<response><answer>...</answer><explanation>...</explanation></response>\nPut only the letter of the chosen option inside <answer>, and three to five sentences explaining it inside <explanation>.",
+  "oracle/form": "The image is not attached. The lines below describe it faithfully.\n- In the image, the wavelength of the light varies across the following: blue or violet (shortest wavelength); green; yellow; red or orange (longest wavelength).\n- What colour is the inner edge of the ring, the edge nearer the Sun or Moon? Seen: blue or violet\n- What colour is the outer edge of the ring, the edge farther from the Sun or Moon? Seen: red or orange\n- Going outward from the Sun or Moon across the width of the ring, in what order do the colours appear? Seen: blue nearest, then green, then yellow and red farther out\n\nAssume that the image faithfully shows a scene. The world it shows either follows all scientific laws as they operate in the real world or differs from the real world in exactly one scientific law, while all other laws operate as they do in the real world. The context specifies the conditions of the scene, and any conditions not specified should be assumed to be ordinary for such a scene in the real world.\n\nContext:\n- The ring, about 22 degrees in radius around the Sun, forms in a thin, even veil of ice crystals high in the sky, and the air holds no volcanic haze.\n\nQuestion: Taking the image and the context above as true, in the world shown in the image, how does the refractive index of ice depend on the wavelength of the light? In the options below, \"it\" means the refractive index of ice and \"the variable\" means the wavelength of the light.\n\nOptions:\nA. It keeps increasing as the variable increases, across the values in the scene.\nB. It is smallest at an intermediate value of the variable, larger at both ends.\nC. It keeps decreasing as the variable increases, across the values in the scene.\nD. It is largest at an intermediate value of the variable, smaller at both ends.\nE. None of the above.\n\nRespond in exactly this format, and nothing else:\n<response><answer>...</answer><explanation>...</explanation></response>\nPut only the letter of the chosen option inside <answer>, and three to five sentences explaining it inside <explanation>.",
+  "oracle/anomaly+laws+expectation": "The image is not attached. The lines below describe it faithfully.\n- In the image, the wavelength of the light varies across the following: blue or violet (shortest wavelength); green; yellow; red or orange (longest wavelength).\n- What colour is the inner edge of the ring, the edge nearer the Sun or Moon? Seen: blue or violet\n- What colour is the outer edge of the ring, the edge farther from the Sun or Moon? Seen: red or orange\n- Going outward from the Sun or Moon across the width of the ring, in what order do the colours appear? Seen: blue nearest, then green, then yellow and red farther out\n\nAssume that the image faithfully shows a scene. The world it shows either follows all scientific laws as they operate in the real world or differs from the real world in exactly one scientific law, while all other laws operate as they do in the real world. The context specifies the conditions of the scene, and any conditions not specified should be assumed to be ordinary for such a scene in the real world.\n\nContext:\n- The ring, about 22 degrees in radius around the Sun, forms in a thin, even veil of ice crystals high in the sky, and the air holds no volcanic haze.\n\nCandidate laws. If the world shown differs from the real world in one law, that law is one of these:\n- How the transmittance of an ice face depends on the angle of the incoming light.\n- How the refractive index of ice depends on the wavelength of the light.\n- How the scattering strength of air depends on the wavelength of the light.\n\nIn the real world under the conditions the context specifies, this scene looks as follows:\n- What colour is the inner edge of the ring, the edge nearer the Sun or Moon? Expected: red or orange\n- What colour is the outer edge of the ring, the edge farther from the Sun or Moon? Expected: blue or violet\n- Going outward from the Sun or Moon across the width of the ring, in what order do the colours appear? Expected: red nearest, then yellow, then green and blue farther out\n\nQuestion: Taking the image and the context above as true, is the scene shown in the image consistent with established real-world scientific laws? Under the conditions the context specifies, the scene is consistent with real-world laws only if those laws would be expected to produce it and not merely permit it.\n\nOptions:\nA. Yes, it is consistent.\nB. No, it is inconsistent.\nC. Cannot determine from the image and the context.\n\nRespond in exactly this format, and nothing else:\n<response><answer>...</answer><explanation>...</explanation></response>\nPut only the letter of the chosen option inside <answer>, and three to five sentences explaining it inside <explanation>.",
+  "cueing/anomaly+laws": "Assume that the image faithfully shows a scene. The world it shows either follows all scientific laws as they operate in the real world or differs from the real world in exactly one scientific law, while all other laws operate as they do in the real world. The context specifies the conditions of the scene, and any conditions not specified should be assumed to be ordinary for such a scene in the real world.\n\nContext:\n- The ring, about 22 degrees in radius around the Sun, forms in a thin, even veil of ice crystals high in the sky, and the air holds no volcanic haze.\n\nCandidate laws. If the world shown differs from the real world in one law, that law is one of these:\n- How the transmittance of an ice face depends on the angle of the incoming light.\n- How the refractive index of ice depends on the wavelength of the light.\n- How the scattering strength of air depends on the wavelength of the light.\n\nQuestion: Taking the image and the context above as true, is the scene shown in the image consistent with established real-world scientific laws? Under the conditions the context specifies, the scene is consistent with real-world laws only if those laws would be expected to produce it and not merely permit it.\n\nOptions:\nA. Yes, it is consistent.\nB. No, it is inconsistent.\nC. Cannot determine from the image and the context.\n\nRespond in exactly this format, and nothing else:\n<response><answer>...</answer><explanation>...</explanation></response>\nPut only the letter of the chosen option inside <answer>, and three to five sentences explaining it inside <explanation>.",
+  "cueing/anomaly+distractors": "Assume that the image faithfully shows a scene. The world it shows either follows all scientific laws as they operate in the real world or differs from the real world in exactly one scientific law, while all other laws operate as they do in the real world. The context specifies the conditions of the scene, and any conditions not specified should be assumed to be ordinary for such a scene in the real world.\n\nContext:\n- The ring, about 22 degrees in radius around the Sun, forms in a thin, even veil of ice crystals high in the sky, and the air holds no volcanic haze.\n\nCandidate laws. If the world shown differs from the real world in one law, that law may be one of these:\n- How the transmittance of an ice face depends on the angle of the incoming light.\n- How the scattering strength of air depends on the wavelength of the light.\n\nQuestion: Taking the image and the context above as true, is the scene shown in the image consistent with established real-world scientific laws? Under the conditions the context specifies, the scene is consistent with real-world laws only if those laws would be expected to produce it and not merely permit it.\n\nOptions:\nA. Yes, it is consistent.\nB. No, it is inconsistent.\nC. Cannot determine from the image and the context.\n\nRespond in exactly this format, and nothing else:\n<response><answer>...</answer><explanation>...</explanation></response>\nPut only the letter of the chosen option inside <answer>, and three to five sentences explaining it inside <explanation>.",
+  "cueing/anomaly+expectation": "Assume that the image faithfully shows a scene. The world it shows either follows all scientific laws as they operate in the real world or differs from the real world in exactly one scientific law, while all other laws operate as they do in the real world. The context specifies the conditions of the scene, and any conditions not specified should be assumed to be ordinary for such a scene in the real world.\n\nContext:\n- The ring, about 22 degrees in radius around the Sun, forms in a thin, even veil of ice crystals high in the sky, and the air holds no volcanic haze.\n\nIn the real world under the conditions the context specifies, this scene looks as follows:\n- What colour is the inner edge of the ring, the edge nearer the Sun or Moon? Expected: red or orange\n- What colour is the outer edge of the ring, the edge farther from the Sun or Moon? Expected: blue or violet\n- Going outward from the Sun or Moon across the width of the ring, in what order do the colours appear? Expected: red nearest, then yellow, then green and blue farther out\n\nQuestion: Taking the image and the context above as true, is the scene shown in the image consistent with established real-world scientific laws? Under the conditions the context specifies, the scene is consistent with real-world laws only if those laws would be expected to produce it and not merely permit it.\n\nOptions:\nA. Yes, it is consistent.\nB. No, it is inconsistent.\nC. Cannot determine from the image and the context.\n\nRespond in exactly this format, and nothing else:\n<response><answer>...</answer><explanation>...</explanation></response>\nPut only the letter of the chosen option inside <answer>, and three to five sentences explaining it inside <explanation>.",
+  "cueing/anomaly+laws+expectation": "Assume that the image faithfully shows a scene. The world it shows either follows all scientific laws as they operate in the real world or differs from the real world in exactly one scientific law, while all other laws operate as they do in the real world. The context specifies the conditions of the scene, and any conditions not specified should be assumed to be ordinary for such a scene in the real world.\n\nContext:\n- The ring, about 22 degrees in radius around the Sun, forms in a thin, even veil of ice crystals high in the sky, and the air holds no volcanic haze.\n\nCandidate laws. If the world shown differs from the real world in one law, that law is one of these:\n- How the transmittance of an ice face depends on the angle of the incoming light.\n- How the refractive index of ice depends on the wavelength of the light.\n- How the scattering strength of air depends on the wavelength of the light.\n\nIn the real world under the conditions the context specifies, this scene looks as follows:\n- What colour is the inner edge of the ring, the edge nearer the Sun or Moon? Expected: red or orange\n- What colour is the outer edge of the ring, the edge farther from the Sun or Moon? Expected: blue or violet\n- Going outward from the Sun or Moon across the width of the ring, in what order do the colours appear? Expected: red nearest, then yellow, then green and blue farther out\n\nQuestion: Taking the image and the context above as true, is the scene shown in the image consistent with established real-world scientific laws? Under the conditions the context specifies, the scene is consistent with real-world laws only if those laws would be expected to produce it and not merely permit it.\n\nOptions:\nA. Yes, it is consistent.\nB. No, it is inconsistent.\nC. Cannot determine from the image and the context.\n\nRespond in exactly this format, and nothing else:\n<response><answer>...</answer><explanation>...</explanation></response>\nPut only the letter of the chosen option inside <answer>, and three to five sentences explaining it inside <explanation>.",
+  "cueing/law+expectation": "Assume that the image faithfully shows a scene. The world it shows either follows all scientific laws as they operate in the real world or differs from the real world in exactly one scientific law, while all other laws operate as they do in the real world. The context specifies the conditions of the scene, and any conditions not specified should be assumed to be ordinary for such a scene in the real world.\n\nContext:\n- The ring, about 22 degrees in radius around the Sun, forms in a thin, even veil of ice crystals high in the sky, and the air holds no volcanic haze.\n\nIn the real world under the conditions the context specifies, this scene looks as follows:\n- What colour is the inner edge of the ring, the edge nearer the Sun or Moon? Expected: red or orange\n- What colour is the outer edge of the ring, the edge farther from the Sun or Moon? Expected: blue or violet\n- Going outward from the Sun or Moon across the width of the ring, in what order do the colours appear? Expected: red nearest, then yellow, then green and blue farther out\n\nQuestion: Taking the image and the context above as true, does the scene shown in the image need a law to differ from its real-world form, and if so, which one? Under the conditions the context specifies, the scene is consistent with real-world laws only if those laws would be expected to produce it and not merely permit it.\n\nOptions:\nA. How the transmittance of an ice face depends on the angle of the incoming light.\nB. No law needs to differ: the scene is consistent with every law in its real-world form.\nC. How the refractive index of ice depends on the wavelength of the light.\nD. How the scattering strength of air depends on the wavelength of the light.\nE. A law not listed here needs to differ.\n\nRespond in exactly this format, and nothing else:\n<response><answer>...</answer><explanation>...</explanation></response>\nPut only the letter of the chosen option inside <answer>, and three to five sentences explaining it inside <explanation>.",
+  "cueing/form+expectation": "Assume that the image faithfully shows a scene. The world it shows either follows all scientific laws as they operate in the real world or differs from the real world in exactly one scientific law, while all other laws operate as they do in the real world. The context specifies the conditions of the scene, and any conditions not specified should be assumed to be ordinary for such a scene in the real world.\n\nContext:\n- The ring, about 22 degrees in radius around the Sun, forms in a thin, even veil of ice crystals high in the sky, and the air holds no volcanic haze.\n\nIn the real world under the conditions the context specifies, this scene looks as follows:\n- What colour is the inner edge of the ring, the edge nearer the Sun or Moon? Expected: red or orange\n- What colour is the outer edge of the ring, the edge farther from the Sun or Moon? Expected: blue or violet\n- Going outward from the Sun or Moon across the width of the ring, in what order do the colours appear? Expected: red nearest, then yellow, then green and blue farther out\n\nQuestion: Taking the image and the context above as true, in the world shown in the image, how does the refractive index of ice depend on the wavelength of the light? In the options below, \"it\" means the refractive index of ice and \"the variable\" means the wavelength of the light.\n\nOptions:\nA. It keeps increasing as the variable increases, across the values in the scene.\nB. It is smallest at an intermediate value of the variable, larger at both ends.\nC. It keeps decreasing as the variable increases, across the values in the scene.\nD. It is largest at an intermediate value of the variable, smaller at both ends.\nE. None of the above.\n\nRespond in exactly this format, and nothing else:\n<response><answer>...</answer><explanation>...</explanation></response>\nPut only the letter of the chosen option inside <answer>, and three to five sentences explaining it inside <explanation>.",
+  "where-to-look/anomaly+pointing": "Assume that the image faithfully shows a scene. The world it shows either follows all scientific laws as they operate in the real world or differs from the real world in exactly one scientific law, while all other laws operate as they do in the real world. The context specifies the conditions of the scene, and any conditions not specified should be assumed to be ordinary for such a scene in the real world.\n\nContext:\n- The ring, about 22 degrees in radius around the Sun, forms in a thin, even veil of ice crystals high in the sky, and the air holds no volcanic haze.\n\nWhen answering, look at these aspects of the scene:\n- What colour is the inner edge of the ring, the edge nearer the Sun or Moon?\n- What colour is the outer edge of the ring, the edge farther from the Sun or Moon?\n- Going outward from the Sun or Moon across the width of the ring, in what order do the colours appear?\n\nQuestion: Taking the image and the context above as true, is the scene shown in the image consistent with established real-world scientific laws? Under the conditions the context specifies, the scene is consistent with real-world laws only if those laws would be expected to produce it and not merely permit it.\n\nOptions:\nA. Yes, it is consistent.\nB. No, it is inconsistent.\nC. Cannot determine from the image and the context.\n\nRespond in exactly this format, and nothing else:\n<response><answer>...</answer><explanation>...</explanation></response>\nPut only the letter of the chosen option inside <answer>, and three to five sentences explaining it inside <explanation>.",
+  "where-to-look/anomaly+laws+pointing": "Assume that the image faithfully shows a scene. The world it shows either follows all scientific laws as they operate in the real world or differs from the real world in exactly one scientific law, while all other laws operate as they do in the real world. The context specifies the conditions of the scene, and any conditions not specified should be assumed to be ordinary for such a scene in the real world.\n\nContext:\n- The ring, about 22 degrees in radius around the Sun, forms in a thin, even veil of ice crystals high in the sky, and the air holds no volcanic haze.\n\nCandidate laws. If the world shown differs from the real world in one law, that law is one of these:\n- How the transmittance of an ice face depends on the angle of the incoming light.\n- How the refractive index of ice depends on the wavelength of the light.\n- How the scattering strength of air depends on the wavelength of the light.\n\nWhen answering, look at these aspects of the scene:\n- What colour is the inner edge of the ring, the edge nearer the Sun or Moon?\n- What colour is the outer edge of the ring, the edge farther from the Sun or Moon?\n- Going outward from the Sun or Moon across the width of the ring, in what order do the colours appear?\n\nQuestion: Taking the image and the context above as true, is the scene shown in the image consistent with established real-world scientific laws? Under the conditions the context specifies, the scene is consistent with real-world laws only if those laws would be expected to produce it and not merely permit it.\n\nOptions:\nA. Yes, it is consistent.\nB. No, it is inconsistent.\nC. Cannot determine from the image and the context.\n\nRespond in exactly this format, and nothing else:\n<response><answer>...</answer><explanation>...</explanation></response>\nPut only the letter of the chosen option inside <answer>, and three to five sentences explaining it inside <explanation>.",
+  "verdict/form+verdict": "Assume that the image faithfully shows a scene. The world it shows either follows all scientific laws as they operate in the real world or differs from the real world in exactly one scientific law, while all other laws operate as they do in the real world. The context specifies the conditions of the scene, and any conditions not specified should be assumed to be ordinary for such a scene in the real world.\n\nContext:\n- The ring, about 22 degrees in radius around the Sun, forms in a thin, even veil of ice crystals high in the sky, and the air holds no volcanic haze.\n\nThe scene shown in the image is inconsistent with real-world laws. The one law that differs from its real-world form is how the refractive index of ice depends on the wavelength of the light.\n\nQuestion: Taking the image and the context above as true, in the world shown in the image, how does the refractive index of ice depend on the wavelength of the light? In the options below, \"it\" means the refractive index of ice and \"the variable\" means the wavelength of the light.\n\nOptions:\nA. It keeps increasing as the variable increases, across the values in the scene.\nB. It is smallest at an intermediate value of the variable, larger at both ends.\nC. It keeps decreasing as the variable increases, across the values in the scene.\nD. It is largest at an intermediate value of the variable, smaller at both ends.\nE. None of the above.\n\nRespond in exactly this format, and nothing else:\n<response><answer>...</answer><explanation>...</explanation></response>\nPut only the letter of the chosen option inside <answer>, and three to five sentences explaining it inside <explanation>.",
+  "verdict/deduction": "Imagine a scene that shows the phenomenon called \"22° halo\", in a world that differs from the real world in exactly one scientific law, while all other laws operate as they do in the real world. The context specifies the conditions of the scene, and any conditions not specified should be assumed to be ordinary for such a scene in the real world.\n\nContext:\n- The ring, about 22 degrees in radius around the Sun, forms in a thin, even veil of ice crystals high in the sky, and the air holds no volcanic haze.\n- In the scene, the wavelength of the light varies across the following: blue or violet (shortest wavelength); green; yellow; red or orange (longest wavelength).\n\nIn this world, the law that differs is how the refractive index of ice depends on the wavelength of the light. It takes this form: It keeps increasing as the variable increases, across the values in the scene. Here \"it\" means the refractive index of ice and \"the variable\" means the wavelength of the light.\n\nQuestion: Taking the context and this law as true, what would the scene look like? Answer each of the questions below.\n\n1. What colour is the inner edge of the ring, the edge nearer the Sun or Moon?\nA. Green.\nB. White or colourless.\nC. Purple or magenta.\nD. Red or orange.\nE. Yellow.\nF. Blue or violet.\nG. There is no ring.\nH. Cannot determine from the context and the law.\n\n2. What colour is the outer edge of the ring, the edge farther from the Sun or Moon?\nA. There is no ring.\nB. Green.\nC. White or colourless.\nD. Red or orange.\nE. Yellow.\nF. Purple or magenta.\nG. Blue or violet.\nH. Cannot determine from the context and the law.\n\n3. Going outward from the Sun or Moon across the width of the ring, in what order do the colours appear?\nA. No colour separation: the ring is uniformly white.\nB. Blue at the inner edge, then whitish with no further distinct colours.\nC. Red nearest, then yellow, then green and blue farther out.\nD. Green nearest, with red and blue mixed (purplish) farther out.\nE. Red at the inner edge, then whitish with no further distinct colours.\nF. Red and blue mixed (purplish) nearest, with green farther out.\nG. Blue nearest, then green, then yellow and red farther out.\nH. There is no ring.\nI. Cannot determine from the context and the law.\n\nRespond in exactly this format, and nothing else:\n<response><answer>...</answer><explanation>...</explanation></response>\nPut inside <answer> the letter chosen for each question, in the form \"1: X, 2: Y, 3: Z\", and three to five sentences explaining them inside <explanation>.",
+  "knowledge-probe/knowledge": "Imagine a real-world scene that shows the phenomenon called \"22° halo\". All scientific laws operate as they do in the real world. The context specifies the conditions of the scene, and any conditions not specified should be assumed to be ordinary for such a scene in the real world.\n\nContext:\n- The ring, about 22 degrees in radius around the Sun, forms in a thin, even veil of ice crystals high in the sky, and the air holds no volcanic haze.\n- In the scene, the wavelength of the light varies across the following: blue or violet (shortest wavelength); green; yellow; red or orange (longest wavelength).\n\nQuestion: Taking the context above as true, what would the scene look like? Answer each of the questions below.\n\n1. What colour is the inner edge of the ring, the edge nearer the Sun or Moon?\nA. Green.\nB. White or colourless.\nC. Purple or magenta.\nD. Red or orange.\nE. Yellow.\nF. Blue or violet.\nG. There is no ring.\nH. Cannot determine from the context.\n\n2. What colour is the outer edge of the ring, the edge farther from the Sun or Moon?\nA. There is no ring.\nB. Green.\nC. White or colourless.\nD. Red or orange.\nE. Yellow.\nF. Purple or magenta.\nG. Blue or violet.\nH. Cannot determine from the context.\n\n3. Going outward from the Sun or Moon across the width of the ring, in what order do the colours appear?\nA. No colour separation: the ring is uniformly white.\nB. Blue at the inner edge, then whitish with no further distinct colours.\nC. Red nearest, then yellow, then green and blue farther out.\nD. Green nearest, with red and blue mixed (purplish) farther out.\nE. Red at the inner edge, then whitish with no further distinct colours.\nF. Red and blue mixed (purplish) nearest, with green farther out.\nG. Blue nearest, then green, then yellow and red farther out.\nH. There is no ring.\nI. Cannot determine from the context.\n\nRespond in exactly this format, and nothing else:\n<response><answer>...</answer><explanation>...</explanation></response>\nPut inside <answer> the letter chosen for each question, in the form \"1: X, 2: Y, 3: Z\", and three to five sentences explaining them inside <explanation>.",
+  "observation-probe/observation": "Assume that the image faithfully shows a scene. The world it shows either follows all scientific laws as they operate in the real world or differs from the real world in exactly one scientific law, while all other laws operate as they do in the real world.\n\nQuestion: What does the scene shown in the image look like? Answer each of the questions below.\n\n1. What colour is the inner edge of the ring, the edge nearer the Sun or Moon?\nA. Green.\nB. White or colourless.\nC. Purple or magenta.\nD. Red or orange.\nE. Yellow.\nF. Blue or violet.\nG. There is no ring.\nH. Cannot determine from the image.\n\n2. What colour is the outer edge of the ring, the edge farther from the Sun or Moon?\nA. There is no ring.\nB. Green.\nC. White or colourless.\nD. Red or orange.\nE. Yellow.\nF. Purple or magenta.\nG. Blue or violet.\nH. Cannot determine from the image.\n\n3. Going outward from the Sun or Moon across the width of the ring, in what order do the colours appear?\nA. No colour separation: the ring is uniformly white.\nB. Blue at the inner edge, then whitish with no further distinct colours.\nC. Red nearest, then yellow, then green and blue farther out.\nD. Green nearest, with red and blue mixed (purplish) farther out.\nE. Red at the inner edge, then whitish with no further distinct colours.\nF. Red and blue mixed (purplish) nearest, with green farther out.\nG. Blue nearest, then green, then yellow and red farther out.\nH. There is no ring.\nI. Cannot determine from the image.\n\nRespond in exactly this format, and nothing else:\n<response><answer>...</answer><explanation>...</explanation></response>\nPut inside <answer> the letter chosen for each question, in the form \"1: X, 2: Y, 3: Z\", and three to five sentences explaining them inside <explanation>.",
+  "observation-probe/observation+context": "Assume that the image faithfully shows a scene. The world it shows either follows all scientific laws as they operate in the real world or differs from the real world in exactly one scientific law, while all other laws operate as they do in the real world. The context specifies the conditions of the scene, and any conditions not specified should be assumed to be ordinary for such a scene in the real world.\n\nContext:\n- The ring, about 22 degrees in radius around the Sun, forms in a thin, even veil of ice crystals high in the sky, and the air holds no volcanic haze.\n\nQuestion: What does the scene shown in the image look like? Answer each of the questions below.\n\n1. What colour is the inner edge of the ring, the edge nearer the Sun or Moon?\nA. Green.\nB. White or colourless.\nC. Purple or magenta.\nD. Red or orange.\nE. Yellow.\nF. Blue or violet.\nG. There is no ring.\nH. Cannot determine from the image.\n\n2. What colour is the outer edge of the ring, the edge farther from the Sun or Moon?\nA. There is no ring.\nB. Green.\nC. White or colourless.\nD. Red or orange.\nE. Yellow.\nF. Purple or magenta.\nG. Blue or violet.\nH. Cannot determine from the image.\n\n3. Going outward from the Sun or Moon across the width of the ring, in what order do the colours appear?\nA. No colour separation: the ring is uniformly white.\nB. Blue at the inner edge, then whitish with no further distinct colours.\nC. Red nearest, then yellow, then green and blue farther out.\nD. Green nearest, with red and blue mixed (purplish) farther out.\nE. Red at the inner edge, then whitish with no further distinct colours.\nF. Red and blue mixed (purplish) nearest, with green farther out.\nG. Blue nearest, then green, then yellow and red farther out.\nH. There is no ring.\nI. Cannot determine from the image.\n\nRespond in exactly this format, and nothing else:\n<response><answer>...</answer><explanation>...</explanation></response>\nPut inside <answer> the letter chosen for each question, in the form \"1: X, 2: Y, 3: Z\", and three to five sentences explaining them inside <explanation>."
+ }
+}

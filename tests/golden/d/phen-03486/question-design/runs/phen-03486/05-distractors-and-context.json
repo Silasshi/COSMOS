@@ -1,0 +1,160 @@
+{
+ "phen_id": "phen-03486",
+ "phenomenon_name_id": "rainbow-f196c183",
+ "card_sha256": "ff84064eee55f3634b0382c3eced0bc29cdde30e413601443788d5669b7ec5d4",
+ "review_sha256": "e5c12107974390b1978d0008548e9ccb64b646091116721b7387cb23270ef736",
+ "images": [
+  {
+   "candidate_id": "c1",
+   "file": "02-editing/c1/1.png",
+   "sha256": "345fe08cc2e92211e2b69b8c4ddfb1be1d79127b8b508646bafb0363f2edb7ae",
+   "served": "gpt-image-2.5-sunburst-2026-09-08"
+  },
+  {
+   "candidate_id": "c2",
+   "file": "02-editing/c2/1.png",
+   "sha256": "7acc22817ed2e46dde5a59eac004e8e017aaffd661fe0b06801ae02a4e949ae6",
+   "served": "gpt-image-2.5-sunburst-2026-09-08"
+  },
+  {
+   "candidate_id": "c3",
+   "file": "02-editing/c3/1.png",
+   "sha256": "eb1bec42132710381414077b37e6de593fd49232eb977a5ddae094a9953298cf",
+   "served": "gpt-image-2.5-sunburst-2026-09-08"
+  }
+ ],
+ "sent_as": "JPEG, quality 95, at the accepted image's size",
+ "prompt_version": "v1.4 (2026-10-16: the description of the law question follows its frozen v3.0 wording, which asks whether the scene needs one of the listed laws to differ, and if so which one, after an instruction stating that the world follows every law as the real world does or differs in exactly one)",
+ "prompt_file_sha256": "86f93c739dfa97e5343c7e311c13307e4faa41a99dc114c0a33c9523ac7614d9",
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "law_buildable_asked_again": false,
+ "state": "done",
+ "check_errors": [],
+ "payload": {
+  "law_buildable": true,
+  "distractors": [
+   {
+    "id": "d1",
+    "description": "How the fraction of light reflected, rather than transmitted, at the inner surface of a drop depends on the angle at which the light meets that surface.",
+    "law_name": "Fresnel equations (reflectance versus angle of incidence)",
+    "why_near": "It acts on the same rays at the same internal reflection that forms the bow, so a reader who does not reason from the picture could blame it for a bow whose colours look rearranged or washed out.",
+    "target_changes": false,
+    "reason": "Fresnel reflectance only sets how much light each ray keeps, which changes the bow's brightness and polarization. The angle at which each colour leaves the drop is set by its refractive index through refraction and the extremum of deviation, so the order of colours across the bow stays red outside and violet inside."
+   },
+   {
+    "id": "d2",
+    "description": "How strongly the air scatters sunlight depending on the wavelength of the light.",
+    "law_name": "Rayleigh scattering",
+    "why_near": "It is a wavelength-dependent law that sets the colour of the sky and of the sunlight reaching the rain, so it is a natural suspect when the bow's colours look wrong or missing.",
+    "target_changes": false,
+    "reason": "Rayleigh scattering changes the tint and brightness of the light reaching the drops and of the sky behind the bow. It does not change the angle at which each colour leaves a drop, so every colour present still lands on its usual arc and the order across the bow stays the same."
+   }
+  ],
+  "considered": [
+   {
+    "description": "Snell's law of refraction at the drop surface",
+    "reason": "It is on the given chain."
+   },
+   {
+    "description": "Internal reflection with an extremum of deviation, and the law of reflection that sets the direction of the reflected ray inside the drop",
+    "reason": "This is on the chain, and changing the direction of reflection would move each colour's rainbow angle, which would change the target."
+   },
+   {
+    "description": "Axial viewing geometry about the antisolar point",
+    "reason": "It is on the given chain."
+   },
+   {
+    "description": "Diffraction broadening that depends on drop size (Airy theory)",
+    "reason": "With small drops it widens and overlaps the colour bands until the bow looks white (a fogbow), so it changes the target and overlaps an excluded mechanism."
+   },
+   {
+    "description": "How water absorbs light depending on wavelength",
+    "reason": "It would leave the order unchanged, but it is closely tied to the refractive index of water and could be read as the same optical property as the law under test, so Rayleigh scattering was chosen as the cleaner wavelength-dependent distractor."
+   },
+   {
+    "description": "How surface tension and air drag set the shape of a falling drop depending on its size",
+    "reason": "Flattened drops alter the bow's radius and can suppress parts of the arc, so changing this law could shift where each colour lands. It is not a clean case of leaving the target unchanged."
+   },
+   {
+    "description": "Terminal fall speed of raindrops versus size",
+    "reason": "It sets how drops fall, not what light does in them. No reader would blame it for the colour order, so it is not near."
+   }
+  ],
+  "context": [
+   {
+    "id": "k1",
+    "action": "revise",
+    "text": "The arc is the primary rainbow, standing in falling rain on the side of the sky opposite the Sun.",
+    "reason": "The phrase 'beneath a dark rain cloud' restates what the image itself shows (q13), so it is removed. The rest is a stipulated precondition and stays.",
+    "protects": [
+     {
+      "image": "c2",
+      "explanation": "Without it, an arc with red inside and violet outside could be a secondary bow seen without its primary (excluded m2), which needs no law to change."
+     },
+     {
+      "image": "c3",
+      "explanation": "Without 'falling rain', a white arc could be a fogbow made by tiny droplets whose colours overlap (excluded m3), which needs no law to change."
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "action": "keep",
+    "text": "",
+    "reason": "",
+    "protects": [
+     {
+      "image": "c3",
+      "explanation": "Without it, a white arc could be a moonbow, too dim for its colours to be seen (excluded m3)."
+     },
+     {
+      "image": "c2",
+      "explanation": "Without white sunlight, the colours across the bow could be blamed on light that is not white, such as reddened low-Sun light, instead of on the drops."
+     },
+     {
+      "image": "c3",
+      "explanation": "Without white sunlight, a colourless or single-colour arc could be blamed on narrow-band or reddened illumination (excluded monochrome-bow case)."
+     }
+    ]
+   }
+  ],
+  "add": []
+ },
+ "context": [
+  {
+   "id": "k1",
+   "text": "The arc is the primary rainbow, standing in falling rain on the side of the sky opposite the Sun.",
+   "protects": [
+    {
+     "image": "c2",
+     "explanation": "Without it, an arc with red inside and violet outside could be a secondary bow seen without its primary (excluded m2), which needs no law to change."
+    },
+    {
+     "image": "c3",
+     "explanation": "Without 'falling rain', a white arc could be a fogbow made by tiny droplets whose colours overlap (excluded m3), which needs no law to change."
+    }
+   ]
+  },
+  {
+   "id": "k2",
+   "text": "It is daytime, and the afternoon Sun stands well above the horizon, lighting the rain with white daylight.",
+   "protects": [
+    {
+     "image": "c3",
+     "explanation": "Without it, a white arc could be a moonbow, too dim for its colours to be seen (excluded m3)."
+    },
+    {
+     "image": "c2",
+     "explanation": "Without white sunlight, the colours across the bow could be blamed on light that is not white, such as reddened low-Sun light, instead of on the drops."
+    },
+    {
+     "image": "c3",
+     "explanation": "Without white sunlight, a colourless or single-colour arc could be blamed on narrow-band or reddened illumination (excluded monochrome-bow case)."
+    }
+   ]
+  }
+ ],
+ "card_revision": 3,
+ "written": "20261107T124057Z"
+}

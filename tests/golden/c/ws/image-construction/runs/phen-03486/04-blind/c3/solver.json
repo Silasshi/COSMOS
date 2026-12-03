@@ -1,0 +1,89 @@
+{
+ "phen_id": "phen-03486",
+ "cid": "c3",
+ "is_real": false,
+ "class": "unverifiable",
+ "why": "fits c1, c2, c3; target questions not read alike: q5, q6, q7",
+ "fits": {
+  "c1": true,
+  "c2": true,
+  "c3": true
+ },
+ "doubts": [
+  {
+   "q": "q5",
+   "question": "Which colour lies along the outer (convex) edge of the brightest arc?",
+   "read": "unclear",
+   "answers": {
+    "claude": "no distinct colour; the arc is the same colour across its width",
+    "gpt": "there is no arc"
+   },
+   "allowed": [
+    "no distinct colour; the arc is the same colour across its width"
+   ]
+  },
+  {
+   "q": "q6",
+   "question": "Which colour lies along the inner (concave) edge of the brightest arc?",
+   "read": "unclear",
+   "answers": {
+    "claude": "no distinct colour; the arc is the same colour across its width",
+    "gpt": "there is no arc"
+   },
+   "allowed": [
+    "no distinct colour; the arc is the same colour across its width"
+   ]
+  },
+  {
+   "q": "q7",
+   "question": "What does the brightest arc look like across its width?",
+   "read": "unclear",
+   "answers": {
+    "claude": "white or nearly colourless",
+    "gpt": "there is no arc"
+   },
+   "allowed": [
+    "white or nearly colourless"
+   ]
+  }
+ ],
+ "target": [
+  {
+   "q": "q5",
+   "question": "Which colour lies along the outer (convex) edge of the brightest arc?",
+   "read": "unclear",
+   "answers": {
+    "claude": "no distinct colour; the arc is the same colour across its width",
+    "gpt": "there is no arc"
+   },
+   "allowed": [
+    "no distinct colour; the arc is the same colour across its width"
+   ]
+  },
+  {
+   "q": "q6",
+   "question": "Which colour lies along the inner (concave) edge of the brightest arc?",
+   "read": "unclear",
+   "answers": {
+    "claude": "no distinct colour; the arc is the same colour across its width",
+    "gpt": "there is no arc"
+   },
+   "allowed": [
+    "no distinct colour; the arc is the same colour across its width"
+   ]
+  },
+  {
+   "q": "q7",
+   "question": "What does the brightest arc look like across its width?",
+   "read": "unclear",
+   "answers": {
+    "claude": "white or nearly colourless",
+    "gpt": "there is no arc"
+   },
+   "allowed": [
+    "white or nearly colourless"
+   ]
+  }
+ ],
+ "failed_readers": []
+}

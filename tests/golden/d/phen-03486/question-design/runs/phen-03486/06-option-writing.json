@@ -1,0 +1,45 @@
+{
+ "phen_id": "phen-03486",
+ "phenomenon_name_id": "rainbow-f196c183",
+ "card_sha256": "ff84064eee55f3634b0382c3eced0bc29cdde30e413601443788d5669b7ec5d4",
+ "distractors_sha256": "8d269e533195e1cd9dd880ed7697b195c6614a16e67c4957c712e28c7d640163",
+ "prompt_version": "v2.2 (2026-10-16: no code check for words of an edited picture any more; rule 4 below states it, and the check, comparing word stems without their sense, stopped 4 of 21 families on words of the law itself, such as \"angle\" and crystal \"faces\")",
+ "prompt_file_sha256": "c536a3c3a60b731f8c38a8ff05fe1185c5df773c9f6821a708a5e022aefd23a6",
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "form": {
+  "question": "Question: Taking the image and the context above as true, in the world shown in the image, how does the refractive index of water depend on the wavelength of the light? In the options below, \"it\" means the refractive index of water and \"the variable\" means the wavelength of the light.",
+  "statements": {
+   "c1": "It keeps decreasing as the variable increases, across the values in the scene.",
+   "c2": "It keeps increasing as the variable increases, across the values in the scene.",
+   "c3": "It stays at one level for every value of the variable, still switched on."
+  },
+  "errors": []
+ },
+ "law": {
+  "tested": "How the refractive index of water depends on the wavelength of the light.",
+  "d1": "How the reflectance of a water surface depends on the angle of incidence of the light.",
+  "d2": "How the scattering strength of air depends on the wavelength of the light."
+ },
+ "author": {
+  "dropped": [],
+  "waived": []
+ },
+ "state": "done",
+ "check_errors": [],
+ "payload": {
+  "distractors": [
+   {
+    "id": "d1",
+    "y_phrase": "the reflectance of a water surface",
+    "x_phrase": "the angle of incidence of the light"
+   },
+   {
+    "id": "d2",
+    "y_phrase": "the scattering strength of air",
+    "x_phrase": "the wavelength of the light"
+   }
+  ]
+ },
+ "written": "20261107T124102Z"
+}

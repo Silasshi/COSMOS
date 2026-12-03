@@ -1,0 +1,25 @@
+What the scene is about: order of colours across the width of the bow
+
+Versions, each with the questions a reader of the photograph answers and the answers this version would give:
+m2:
+  Which colour lies along the outer (convex) edge of the brightest arc? -> blue or violet
+  Which colour lies along the inner (concave) edge of the brightest arc? -> red or orange
+  What does the brightest arc look like across its width? -> a sequence of distinct colour bands
+
+m3:
+  Which colour lies along the outer (convex) edge of the brightest arc? -> no distinct colour; the arc is the same colour across its width
+  Which colour lies along the inner (concave) edge of the brightest arc? -> no distinct colour; the arc is the same colour across its width
+  What does the brightest arc look like across its width? -> white or nearly colourless
+
+m5:
+  Which colour lies along the outer (convex) edge of the brightest arc? -> red or orange / blue or violet / a pink or magenta blend
+  Which colour lies along the inner (concave) edge of the brightest arc? -> red or orange / yellow / green / blue or violet
+  What does the brightest arc look like across its width? -> a sequence of distinct colour bands
+
+m6:
+  Which colour lies along the outer (convex) edge of the brightest arc? -> red or orange / yellow / green / blue or violet
+  Which colour lies along the inner (concave) edge of the brightest arc? -> red or orange / blue or violet / a pink or magenta blend
+  What does the brightest arc look like across its width? -> a sequence of distinct colour bands
+
+Reply with this JSON shape:
+{"versions": [{"id": "<version id>", "picture": "<one plain sentence>"}]}

@@ -1,0 +1,111 @@
+{
+ "phen_id": "phen-00115",
+ "phenomenon_name_id": "air-mass-thunderstorm-d5449882",
+ "card_sha256": "a278a9885e3832d54cff319c10c3fcdad11c5b6b9d7313f429846dce1d3cc3b6",
+ "review_sha256": "edae686c4fdbb31df8da819b9d6d25df4eb1bb73cbe29987aa60a4f254040fe9",
+ "images": [
+  {
+   "candidate_id": "c1",
+   "file": "02-editing/c1/1.png",
+   "sha256": "cf855bf64d7e2ea4c6a86d10152176d922a9008a3f5825b460b82b205d297025",
+   "served": "gpt-image-2.5-sunburst-2026-09-08"
+  },
+  {
+   "candidate_id": "c2",
+   "file": "02-editing/c2/1.png",
+   "sha256": "0bbf91e9ac23b31c75da6773b0d2f132767c81b49439e3f36225c23184504fe1",
+   "served": "gpt-image-2.5-sunburst-2026-09-08"
+  }
+ ],
+ "sent_as": "JPEG, quality 95, at the accepted image's size",
+ "prompt_version": "v1.4 (2026-10-16: the description of the law question follows its frozen v3.0 wording, which asks whether the scene needs one of the listed laws to differ, and if so which one, after an instruction stating that the world follows every law as the real world does or differs in exactly one)",
+ "prompt_file_sha256": "86f93c739dfa97e5343c7e311c13307e4faa41a99dc114c0a33c9523ac7614d9",
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "law_buildable_asked_again": false,
+ "state": "done",
+ "check_errors": [],
+ "payload": {
+  "law_buildable": true,
+  "distractors": [
+   {
+    "id": "d1",
+    "description": "How strongly a rising air parcel is pushed upward depends on how much warmer, and so less dense, it is than the air around it.",
+    "law_name": "buoyancy of an air parcel (Archimedes' principle applied to the atmosphere)",
+    "why_near": "Buoyancy drives the storm's updraft. Someone looking at the leaning column without knowing the shear law could suppose that the way buoyancy pushes the rising air set its slant.",
+    "target_changes": false,
+    "reason": "Buoyancy acts only along the vertical. Changing how it depends on the temperature excess changes how fast and how high the tower rises, but it does not push the column sideways, so under light winds at every height the tower stays upright, as in the real image."
+   },
+   {
+    "id": "d2",
+    "description": "How fast saturated rising air cools with height depends on the latent heat released as its water vapour condenses into cloud droplets.",
+    "law_name": "moist-adiabatic cooling with latent-heat release",
+    "why_near": "Latent heating inside the cloud powers the growth of the cumulus towers and sets how tall they get. In the edited image only the tallest tower leans, so a model could blame the heating that made that tower grow tall.",
+    "target_changes": false,
+    "reason": "Latent heating changes the temperature profile of the rising air with height, and so its buoyancy and its top height. It has no horizontal component, so changed alone it leaves the tower standing upright."
+   }
+  ],
+  "considered": [
+   {
+    "description": "Coriolis deflection of air moving vertically in the updraft",
+    "reason": "Rejected because it acts on the rising air's horizontal acceleration, so changing it alone could displace the column sideways and change the tilt."
+   },
+   {
+    "description": "Entrainment and evaporation of cloud at the tower's flanks, which depend on how dry the surrounding air is",
+    "reason": "Rejected because if it eroded one flank more than the other it could change the column's apparent lean, so it could move the target."
+   },
+   {
+    "description": "Height of the lifting condensation level, which depends on the surface temperature–dewpoint spread",
+    "reason": "Rejected because it only raises or lowers the flat cloud base, and nobody would plausibly blame it for a leaning column, so it is not a real test."
+   },
+   {
+    "description": "Scattering of sunlight by cloud droplets, which sets the sunlit and shaded faces",
+    "reason": "Rejected because it governs light reaching the observer, not the convective system that sets the column's shape, and changing it could alter where the tower's edges appear, which may move the target."
+   },
+   {
+    "description": "Fallout of precipitation, outflow spreading and loss of buoyant inflow",
+    "reason": "Rejected because these are laws on the given chain."
+   },
+   {
+    "description": "Perspective or optical distortion, flank growth along the outflow boundary, and stronger wind reaching only the tops of tall towers",
+    "reason": "Rejected because these are listed as excluded mechanisms."
+   }
+  ],
+  "context": [
+   {
+    "id": "k1",
+    "action": "revise",
+    "text": "On the afternoon this storm grew, the upper-air sounding showed light winds at every height, from the ground up to above the tops of the tallest cloud towers.",
+    "reason": "A morning sounding leaves open that shear developed by the afternoon. On c2 the leaning tower could then be blamed on afternoon shear under the real law. Tying the sounding to the storm's afternoon fixes minimal shear for the storm itself. The rest of the sentence is unchanged.",
+    "protects": [
+     {
+      "image": "c2",
+      "explanation": "Without it, the strongly leaning tower could simply be the real law under strong vertical wind shear, or the result of stronger wind reaching only the tops of tall towers. The anomaly question would have no unique answer, and the form question could not separate height from shear."
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "action": "remove",
+    "text": "",
+    "reason": "The sentence is about how the scene is viewed and how lines appear in the image (the vantage point and the apparent verticality), which rule 4 forbids, and it cannot be recast as a fact about the world. Within c2 itself, the low cumulus bumps in B5–C5 stand upright beside the leaning tower, which already tells a true lean apart from a viewing distortion of the whole scene.",
+    "protects": []
+   }
+  ],
+  "add": []
+ },
+ "context": [
+  {
+   "id": "k1",
+   "text": "On the afternoon this storm grew, the upper-air sounding showed light winds at every height, from the ground up to above the tops of the tallest cloud towers.",
+   "protects": [
+    {
+     "image": "c2",
+     "explanation": "Without it, the strongly leaning tower could simply be the real law under strong vertical wind shear, or the result of stronger wind reaching only the tops of tall towers. The anomaly question would have no unique answer, and the form question could not separate height from shear."
+    }
+   ]
+  }
+ ],
+ "card_revision": 2,
+ "written": "20261016T230737Z"
+}

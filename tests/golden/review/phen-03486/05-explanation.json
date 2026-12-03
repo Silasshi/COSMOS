@@ -1,0 +1,70 @@
+{
+ "card_sha256": "1673c427efbc507a366ee59161d6e0986b2c62089cc0def61e439fb68fa22cfc",
+ "prompt_file_sha256": "b03f69170f405253e6c94ba95923f1de96e8494187f7c39b8f0886cad6a08b73",
+ "prompt_version": "v1.0 (2026-10-04; first version)",
+ "written": "2026-10-12T23:10:58Z",
+ "check_errors": [],
+ "x_kind": "ordered",
+ "x": "the wavelength of the light",
+ "y": "the refractive index of water",
+ "values": [],
+ "real": {
+  "id": "m1",
+  "subtype": "none",
+  "form": "monotonic-decreasing"
+ },
+ "forms": [
+  {
+   "id": "m2",
+   "subtype": "reverse",
+   "form": "monotonic-increasing",
+   "z": "",
+   "off": "",
+   "picture": "The brightest arc shows separate bands of colour across its width, with blue or violet along its outer edge and red or orange along its inner edge."
+  },
+  {
+   "id": "m3",
+   "subtype": "flatten",
+   "form": "constant",
+   "z": "",
+   "off": "",
+   "picture": "The brightest arc is white or almost colourless and looks the same colour all the way across its width, so neither edge has a colour of its own."
+  },
+  {
+   "id": "m5",
+   "subtype": "peak",
+   "form": "single-peak",
+   "z": "",
+   "off": "",
+   "picture": "The brightest arc shows separate bands of colour across its width, with red or orange, blue or violet, or a pink or magenta mix along its outer edge, and red or orange, yellow, green, or blue or violet along its inner edge."
+  },
+  {
+   "id": "m6",
+   "subtype": "peak",
+   "form": "single-valley",
+   "z": "",
+   "off": "",
+   "picture": "The brightest arc shows separate bands of colour across its width, with red or orange, yellow, green, or blue or violet along its outer edge, and red or orange, blue or violet, or a pink or magenta mix along its inner edge."
+  }
+ ],
+ "payload": {
+  "versions": [
+   {
+    "id": "m2",
+    "picture": "The brightest arc shows separate bands of colour across its width, with blue or violet along its outer edge and red or orange along its inner edge."
+   },
+   {
+    "id": "m3",
+    "picture": "The brightest arc is white or almost colourless and looks the same colour all the way across its width, so neither edge has a colour of its own."
+   },
+   {
+    "id": "m5",
+    "picture": "The brightest arc shows separate bands of colour across its width, with red or orange, blue or violet, or a pink or magenta mix along its outer edge, and red or orange, yellow, green, or blue or violet along its inner edge."
+   },
+   {
+    "id": "m6",
+    "picture": "The brightest arc shows separate bands of colour across its width, with red or orange, yellow, green, or blue or violet along its outer edge, and red or orange, blue or violet, or a pink or magenta mix along its inner edge."
+   }
+  ]
+ }
+}

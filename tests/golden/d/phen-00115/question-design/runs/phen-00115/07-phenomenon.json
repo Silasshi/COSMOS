@@ -1,0 +1,252 @@
+{
+ "phenomenon_name_id": "air-mass-thunderstorm-d5449882",
+ "phen_id": "phen-00115",
+ "review": {
+  "file": "image-construction/runs/phen-00115/03-review.json",
+  "sha256": "edae686c4fdbb31df8da819b9d6d25df4eb1bb73cbe29987aa60a4f254040fe9",
+  "submitted": "2026-10-14T21:00:52.475185Z"
+ },
+ "state": "assembled",
+ "identity": {
+  "card_version": "two-layer",
+  "card_revision": 2,
+  "card_sha256": "31513246a3d3d18dafecb8abc20d9a19c42cedf3c0e78fac4cbeef4c829be694",
+  "distractors_sha256": "8f4b10bc513625153bf5c92b565331bf55cd048561f361919b222e4eefeadc4e",
+  "options_sha256": "7c1aecc0e7d8b596f780a0910d7626e63fc01a820629d257e44ea581cdf1a208",
+  "files": {
+   "01-check-vocab.md": {
+    "version": "2.4",
+    "sha256": "0b34d7d986fbffcc20c6e787254f20b14100b60d5cce517979b93384cab987a3"
+   },
+   "02-anomaly-item.md": {
+    "version": "5.0",
+    "sha256": "e8c30ddcfba20987216b0820ee36528c59425297e78da35f47967f509380429b"
+   },
+   "03-law-item.md": {
+    "version": "4.0",
+    "sha256": "69abdf1739f03c04ec3ef10c9f539298f7a9de33b26223c25788ca44e856a316"
+   },
+   "04-form-item.md": {
+    "version": "5.0",
+    "sha256": "19e15bb17e4f6ed8370e3fda769df4cb903ceb6942453be319cd037fbb60c884"
+   },
+   "05-distractors-and-context.md": {
+    "version": "v1.4 (2026-10-16: the description of the law question follows its frozen v3.0 wording, which asks whether the scene needs one of the listed laws to differ, and if so which one, after an instruction stating that the world follows every law as the real world does or differs in exactly one)",
+    "sha256": "86f93c739dfa97e5343c7e311c13307e4faa41a99dc114c0a33c9523ac7614d9"
+   },
+   "06-option-writing.md": {
+    "version": "v2.2 (2026-10-16: no code check for words of an edited picture any more; rule 4 below states it, and the check, comparing word stems without their sense, stopped 4 of 21 families on words of the law itself, such as \"angle\" and crystal \"faces\")",
+    "sha256": "c536a3c3a60b731f8c38a8ff05fe1185c5df773c9f6821a708a5e022aefd23a6"
+   }
+  }
+ },
+ "seed": "237d165ace0ef7e693b06524760e9afdbf4c8795278eb22d30ed3f0939aea286",
+ "order": {
+  "anomaly": [
+   "consistent",
+   "inconsistent"
+  ],
+  "law": [
+   "d1",
+   "d2",
+   "no-law",
+   "tested"
+  ],
+  "form": [
+   "c1",
+   "c2"
+  ]
+ },
+ "letters": {
+  "anomaly": {
+   "consistent": "A",
+   "inconsistent": "B",
+   "cannot-determine": "C"
+  },
+  "law": {
+   "d1": "A",
+   "d2": "B",
+   "no-law": "C",
+   "tested": "D",
+   "nota": "E"
+  },
+  "form": {
+   "c1": "A",
+   "c2": "B",
+   "nota": "C"
+  }
+ },
+ "text": {
+  "anomaly": "Assume that the image faithfully shows a scene. The world it shows either follows all scientific laws as they operate in the real world or differs from the real world in exactly one scientific law, while all other laws operate as they do in the real world. The context specifies the conditions of the scene, and any conditions not specified should be assumed to be ordinary for such a scene in the real world.\n\nContext:\n- On the afternoon this storm grew, the upper-air sounding showed light winds at every height, from the ground up to above the tops of the tallest cloud towers.\n\nQuestion: Taking the image and the context above as true, is the scene shown in the image consistent with established real-world scientific laws? Under the conditions the context specifies, the scene is consistent with real-world laws only if those laws would be expected to produce it and not merely permit it.\n\nOptions:\nA. Yes, it is consistent.\nB. No, it is inconsistent.\nC. Cannot determine from the image and the context.\n\nRespond in exactly this format, and nothing else:\n<response><answer>...</answer><explanation>...</explanation></response>\nPut only the letter of the chosen option inside <answer>, and three to five sentences explaining it inside <explanation>.",
+  "law": "Assume that the image faithfully shows a scene. The world it shows either follows all scientific laws as they operate in the real world or differs from the real world in exactly one scientific law, while all other laws operate as they do in the real world. The context specifies the conditions of the scene, and any conditions not specified should be assumed to be ordinary for such a scene in the real world.\n\nContext:\n- On the afternoon this storm grew, the upper-air sounding showed light winds at every height, from the ground up to above the tops of the tallest cloud towers.\n\nQuestion: Taking the image and the context above as true, does the scene shown in the image need a law to differ from its real-world form, and if so, which one? Under the conditions the context specifies, the scene is consistent with real-world laws only if those laws would be expected to produce it and not merely permit it.\n\nOptions:\nA. How the vertical wind acceleration in the storm's tower depends on the warmth of air rising along the tilt.\nB. How the vertical cooling rate of the storm's saturated air depends on the latent heat of condensing vapour.\nC. No law needs to differ: the scene is consistent with every law in its real-world form.\nD. How the tilt of the storm's updraft tower depends on the vertical wind shear.\nE. A law not listed here needs to differ.\n\nRespond in exactly this format, and nothing else:\n<response><answer>...</answer><explanation>...</explanation></response>\nPut only the letter of the chosen option inside <answer>, and three to five sentences explaining it inside <explanation>.",
+  "form": "Assume that the image faithfully shows a scene. The world it shows either follows all scientific laws as they operate in the real world or differs from the real world in exactly one scientific law, while all other laws operate as they do in the real world. The context specifies the conditions of the scene, and any conditions not specified should be assumed to be ordinary for such a scene in the real world.\n\nContext:\n- On the afternoon this storm grew, the upper-air sounding showed light winds at every height, from the ground up to above the tops of the tallest cloud towers.\n\nQuestion: Taking the image and the context above as true, in the world shown in the image, which variable does the tilt of the storm's updraft tower depend on?\n\nOptions:\nA. The vertical wind shear.\nB. The height of each cloud tower.\nC. None of the above.\n\nRespond in exactly this format, and nothing else:\n<response><answer>...</answer><explanation>...</explanation></response>\nPut only the letter of the chosen option inside <answer>, and three to five sentences explaining it inside <explanation>.",
+  "context": "Context:\n- On the afternoon this storm grew, the upper-air sounding showed light winds at every height, from the ground up to above the tops of the tallest cloud towers.",
+  "sha256": {
+   "anomaly": "a3c0c7b5a742681db7b0e581b74d21ed7fe0f1c87fe57dbbd44763bdd98c2190",
+   "law": "66c4bb9016670a04b5362c545a638e69c93fd701fbd8b88ab82954b36dc192c6",
+   "form": "0add9cc6d49c43a29a0771320fb7d1526bb5ebaa19e37833920d62418b0a4c17"
+  }
+ },
+ "delivery": "one user message per item, the image first and then the text of its question type; no system prompt; every item in a fresh conversation",
+ "gold": {
+  "c1": {
+   "anomaly": "A",
+   "law": "C",
+   "form": "A",
+   "live": true
+  },
+  "c2": {
+   "anomaly": "B",
+   "law": "D",
+   "form": "B",
+   "live": true
+  }
+ },
+ "items": [
+  {
+   "item_id": "air-mass-thunderstorm-d5449882-c1-anomaly",
+   "candidate_id": "c1",
+   "question": "anomaly",
+   "image": {
+    "file": "image-construction/runs/phen-00115/02-editing/c1/1.png",
+    "sha256": "cf855bf64d7e2ea4c6a86d10152176d922a9008a3f5825b460b82b205d297025",
+    "served": "gpt-image-2.5-sunburst-2026-09-08"
+   },
+   "gold": "A"
+  },
+  {
+   "item_id": "air-mass-thunderstorm-d5449882-c1-law",
+   "candidate_id": "c1",
+   "question": "law",
+   "image": {
+    "file": "image-construction/runs/phen-00115/02-editing/c1/1.png",
+    "sha256": "cf855bf64d7e2ea4c6a86d10152176d922a9008a3f5825b460b82b205d297025",
+    "served": "gpt-image-2.5-sunburst-2026-09-08"
+   },
+   "gold": "C"
+  },
+  {
+   "item_id": "air-mass-thunderstorm-d5449882-c1-form",
+   "candidate_id": "c1",
+   "question": "form",
+   "image": {
+    "file": "image-construction/runs/phen-00115/02-editing/c1/1.png",
+    "sha256": "cf855bf64d7e2ea4c6a86d10152176d922a9008a3f5825b460b82b205d297025",
+    "served": "gpt-image-2.5-sunburst-2026-09-08"
+   },
+   "gold": "A"
+  },
+  {
+   "item_id": "air-mass-thunderstorm-d5449882-c2-anomaly",
+   "candidate_id": "c2",
+   "question": "anomaly",
+   "image": {
+    "file": "image-construction/runs/phen-00115/02-editing/c2/1.png",
+    "sha256": "0bbf91e9ac23b31c75da6773b0d2f132767c81b49439e3f36225c23184504fe1",
+    "served": "gpt-image-2.5-sunburst-2026-09-08"
+   },
+   "gold": "B"
+  },
+  {
+   "item_id": "air-mass-thunderstorm-d5449882-c2-law",
+   "candidate_id": "c2",
+   "question": "law",
+   "image": {
+    "file": "image-construction/runs/phen-00115/02-editing/c2/1.png",
+    "sha256": "0bbf91e9ac23b31c75da6773b0d2f132767c81b49439e3f36225c23184504fe1",
+    "served": "gpt-image-2.5-sunburst-2026-09-08"
+   },
+   "gold": "D"
+  },
+  {
+   "item_id": "air-mass-thunderstorm-d5449882-c2-form",
+   "candidate_id": "c2",
+   "question": "form",
+   "image": {
+    "file": "image-construction/runs/phen-00115/02-editing/c2/1.png",
+    "sha256": "0bbf91e9ac23b31c75da6773b0d2f132767c81b49439e3f36225c23184504fe1",
+    "served": "gpt-image-2.5-sunburst-2026-09-08"
+   },
+   "gold": "B"
+  }
+ ],
+ "receipt": {
+  "checks": {
+   "phenomenon-established": [],
+   "inputs": [],
+   "card-changes": [],
+   "byte-identical": [],
+   "options": [],
+   "slots": [],
+   "gold": [],
+   "items": []
+  },
+  "card_changes": [
+   {
+    "revision": 1,
+    "step": "04-05 distractors and context",
+    "prompt_version": "v1.4 (2026-10-16: the description of the law question follows its frozen v3.0 wording, which asks whether the scene needs one of the listed laws to differ, and if so which one, after an instruction stating that the world follows every law as the real world does or differs in exactly one)",
+    "at": "20261016T153026Z",
+    "card_sha256": "31513246a3d3d18dafecb8abc20d9a19c42cedf3c0e78fac4cbeef4c829be694",
+    "context_sha256": "da3e509b71dae2f39762d86e1bd6f5cb4ac4e198b3647180217a5d6c09a2e45d",
+    "images_touched": false,
+    "changes": [
+     {
+      "id": "k1",
+      "action": "revise",
+      "before": "On the afternoon this storm grew, the morning upper-air sounding showed light winds at every height, from the ground up to above the tops of the tallest cloud towers.",
+      "after": "Throughout the hours this storm grew, the winds measured by upper-air soundings were light at every height, from the ground up to above the tops of the tallest cloud towers.",
+      "reason": "As drafted, the sentence gives the winds only from a morning sounding. That leaves open that strong shear developed by the afternoon, when the storm grew, and strong shear would let the real law explain the leaning tower in c2. The revision states the wind values themselves over the hours the storm grew.",
+      "protects": [
+       {
+        "image": "c2",
+        "explanation": "Without it, the diagonal tower could be the real law acting under strong vertical wind shear. The anomaly answer would no longer be unique, the law question could be answered 'no law needs to differ', and in the form question shear would fit as well as tower height."
+       }
+      ]
+     },
+     {
+      "id": "k2",
+      "action": "remove",
+      "before": "The storm is seen from many kilometres away, looking level at its middle, so that vertical lines in the scene appear truly vertical.",
+      "after": "",
+      "reason": "The sentence is about where the storm is seen from and the line of sight (the observer's viewpoint), which is how the image was taken, not a fact about the world, so rule 4 forbids it. No version stated as a fact about the world fixes perspective. The edited image itself rules out an apparent lean: the low cumulus bumps in the same frame stand upright, which rules out a tilted horizon. The tower in c2 also leans away from the frame centre at its top, the opposite of how verticals converge when looking upward.",
+      "protects": []
+     }
+    ]
+   },
+   {
+    "revision": 2,
+    "step": "04-05 distractors and context",
+    "prompt_version": "v1.4 (2026-10-16: the description of the law question follows its frozen v3.0 wording, which asks whether the scene needs one of the listed laws to differ, and if so which one, after an instruction stating that the world follows every law as the real world does or differs in exactly one)",
+    "at": "20261016T230737Z",
+    "card_sha256": "31513246a3d3d18dafecb8abc20d9a19c42cedf3c0e78fac4cbeef4c829be694",
+    "context_sha256": "1d027a7ba7db9ad1ee61490bd8a98dc2d0386906a0faee906aed1cd1b65fd2a5",
+    "images_touched": false,
+    "changes": [
+     {
+      "id": "k1",
+      "action": "revise",
+      "before": "On the afternoon this storm grew, the morning upper-air sounding showed light winds at every height, from the ground up to above the tops of the tallest cloud towers.",
+      "after": "On the afternoon this storm grew, the upper-air sounding showed light winds at every height, from the ground up to above the tops of the tallest cloud towers.",
+      "reason": "A morning sounding leaves open that shear developed by the afternoon. On c2 the leaning tower could then be blamed on afternoon shear under the real law. Tying the sounding to the storm's afternoon fixes minimal shear for the storm itself. The rest of the sentence is unchanged.",
+      "protects": [
+       {
+        "image": "c2",
+        "explanation": "Without it, the strongly leaning tower could simply be the real law under strong vertical wind shear, or the result of stronger wind reaching only the tops of tall towers. The anomaly question would have no unique answer, and the form question could not separate height from shear."
+       }
+      ]
+     },
+     {
+      "id": "k2",
+      "action": "remove",
+      "before": "The storm is seen from many kilometres away, looking level at its middle, so that vertical lines in the scene appear truly vertical.",
+      "after": "",
+      "reason": "The sentence is about how the scene is viewed and how lines appear in the image (the vantage point and the apparent verticality), which rule 4 forbids, and it cannot be recast as a fact about the world. Within c2 itself, the low cumulus bumps in B5–C5 stand upright beside the leaning tower, which already tells a true lean apart from a viewing distortion of the whole scene.",
+      "protects": []
+     }
+    ]
+   }
+  ]
+ },
+ "assembled": "20261025T075626Z"
+}

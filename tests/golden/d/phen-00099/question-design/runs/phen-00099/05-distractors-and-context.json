@@ -1,0 +1,284 @@
+{
+ "phen_id": "phen-00099",
+ "phenomenon_name_id": "ageing-278fc337",
+ "card_sha256": "f3cda800e3d4879f3736985855c39f4cdf53d41886872febe43c1d4526bab115",
+ "review_sha256": "146a928a4ab058541f073a4a5fda79b23dcd27f2c55c49e979e4ca91e36d086a",
+ "images": [
+  {
+   "candidate_id": "c1",
+   "file": "02-editing/c1/1.png",
+   "sha256": "245aa3c9270c9f019af7f4274d3b1f72ec33124355945247e3ff579157f7f4e6",
+   "served": "gpt-image-2.5-sunburst-2026-09-08"
+  },
+  {
+   "candidate_id": "c2",
+   "file": "02-editing/c2/1.png",
+   "sha256": "540f12798a4bd07c5b91943e1b5760adf951c134e0561e9c8c8c87c9919e9863",
+   "served": "gpt-image-2.5-sunburst-2026-09-08"
+  },
+  {
+   "candidate_id": "c3",
+   "file": "02-editing/c3/1.png",
+   "sha256": "2e63d29303f9278ac975ea1bdffb5b56aa283dc1fb9ca77c095ea8b20a648f93",
+   "served": "gpt-image-2.5-sunburst-2026-09-08"
+  },
+  {
+   "candidate_id": "c4",
+   "file": "02-editing/c4/1.png",
+   "sha256": "ec14ab6efe1663304f6ac09bb6df0a5fa4fc96cffb0c0a81742696cfab2bddfd",
+   "served": "gpt-image-2.5-sunburst-2026-09-08"
+  }
+ ],
+ "sent_as": "JPEG, quality 95, at the accepted image's size",
+ "prompt_version": "v1.4 (2026-10-16: the description of the law question follows its frozen v3.0 wording, which asks whether the scene needs one of the listed laws to differ, and if so which one, after an instruction stating that the world follows every law as the real world does or differs in exactly one)",
+ "prompt_file_sha256": "86f93c739dfa97e5343c7e311c13307e4faa41a99dc114c0a33c9523ac7614d9",
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "law_buildable_asked_again": false,
+ "state": "done",
+ "check_errors": [],
+ "payload": {
+  "law_buildable": true,
+  "distractors": [
+   {
+    "id": "d1",
+    "description": "How oily and shiny the skin surface is depends on how much sebum the sebaceous glands secrete, which in turn depends on hormone levels, temperature and body site.",
+    "law_name": "sebaceous secretion (skin oiliness)",
+    "why_near": "The face and neck look shiny and the chest looks drier. Many people believe oily skin stays younger, so someone who does not know the law under test could blame differences in sebum between face and chest for the smooth face and creased chest in c2, or for the smooth skin all over in c4.",
+    "target_changes": false,
+    "reason": "Sebum is a surface lipid film. It changes how shiny the skin is, but it does not change the collagen, the elastic fibres or the cell loss in the dermis. Changed alone, it would move the shine, and the creases and folds would stay as they are in the real image."
+   },
+   {
+    "id": "d2",
+    "description": "How grey the hair is depends on age and on how many pigment-producing stem cells remain in the hair follicles.",
+    "law_name": "age-related greying of hair",
+    "why_near": "Greying is part of the same ageing body: grey hair shows at the temples, in the moustache and on the chest in every image. When skin looks too young (c4) or too unevenly aged (c2) next to that grey hair, a viewer could blame a changed greying law for the mismatch.",
+    "target_changes": false,
+    "reason": "Greying acts on pigment in the hair shafts, not on the dermal matrix. Changed alone, it would change the hair colour, and the wrinkling and sagging of the skin would stay as they are in the real image."
+   }
+  ],
+  "considered": [
+   {
+    "description": "Tanning: how skin melanin depends on sun exposure",
+    "reason": "Melanin controls how much UV reaches the DNA, so changing this law changes the amount of DNA damage and therefore the wrinkling. It moves the target."
+   },
+   {
+    "description": "Formation of solar lentigines (brown spots) from UV exposure",
+    "reason": "The spots are the paired observation and change together with the target in c2. Picking this law could make c2 look like a scene that needs two laws to differ, and melanin also shields the DNA from UV. Not safe."
+   },
+   {
+    "description": "UV transmission through clothing fabric, which depends on weave and thickness",
+    "reason": "This sets the UV dose on the covered chest, which is x itself. Changed, it changes the chest wrinkling."
+   },
+   {
+    "description": "UV absorption by DNA (photochemistry that forms pyrimidine dimers)",
+    "reason": "This governs the amount of DNA damage directly, so it moves the target."
+   },
+   {
+    "description": "Expression lines from contraction of the facial muscles",
+    "reason": "It acts directly on creases at the eye corners and beside the mouth, so it moves the target."
+   },
+   {
+    "description": "Skin hydration and plumpness, which depend on water content",
+    "reason": "Dryness makes fine lines show and plumpness hides them, so it moves the target."
+   },
+   {
+    "description": "Age-related loss of subcutaneous fat and facial bone",
+    "reason": "It produces sagging and folds directly, so it moves the target."
+   },
+   {
+    "description": "Tooth loss with periodontal disease",
+    "reason": "Losing teeth removes support from the lips and cheeks and changes the sagging around the mouth, so it can move the target."
+   },
+   {
+    "description": "Growth of body hair, which depends on androgens",
+    "reason": "The hair lies over the skin and does not change its creasing. Few viewers would blame it for skin that is smooth or wrinkled, so it is not near enough."
+   },
+   {
+    "description": "Collagen and elastin production by dermal cells, and the mechanics of the skin under gravity",
+    "reason": "These are on the given chain."
+   }
+  ],
+  "context": [
+   {
+    "id": "k1",
+    "action": "keep",
+    "text": "",
+    "reason": "",
+    "protects": [
+     {
+      "image": "c4",
+      "explanation": "Without his age, the smooth skin everywhere could belong to a man young enough to have built up little damage (m4). The real law would then explain the image, so the anomaly answer and the localization answer would no longer be unique."
+     },
+     {
+      "image": "c3",
+      "explanation": "Without his age, only faint fine lines on both face and chest could fit a younger man with a short history of exposure, and form B would not be singled out."
+     },
+     {
+      "image": "c2",
+      "explanation": "Without 'healthy', loose, folded chest skin and a taut face could come from an illness (wasting, swelling or a connective-tissue disease) instead of from the law under test."
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "action": "revise",
+    "text": "For decades he has worked long days at an open-air fish market, his face bare to strong sun day after day without sunscreen, while a buttoned shirt kept his chest covered; he has opened his shirt only today.",
+    "reason": "The drafted sentence says the shirt 'has kept his chest covered', but every image shows his chest bare inside an open shirt, so the visible scene overturns it. The revision limits the covering to his decades of work and says the shirt is open only now. This sets the values of x (heavy UV exposure on the face, little on the chest) and leaves the rest of the sentence as drafted.",
+    "protects": [
+     {
+      "image": "real",
+      "explanation": "Without the exposure history, nothing fixes which skin has more DNA damage. The face being more wrinkled than the chest could equally fit or contradict the real law."
+     },
+     {
+      "image": "c2",
+      "explanation": "Without it, the chest could be the more exposed site, and a creased chest with a smooth face would fit the real law. The anomaly answer and form D would no longer be unique."
+     },
+     {
+      "image": "c3",
+      "explanation": "Without it, face and chest could have had the same exposure, and identical fine lines would fit the real law."
+     },
+     {
+      "image": "c4",
+      "explanation": "Without it, he could have had little sun exposure at all, and smooth skin would fit the real law."
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "action": "keep",
+    "text": "",
+    "reason": "",
+    "protects": [
+     {
+      "image": "c2",
+      "explanation": "Without it, the taut face could come from makeup, fillers or injections, and the chest creases could be pressure marks from clothing or posture (m2). The real law would then still hold."
+     },
+     {
+      "image": "c4",
+      "explanation": "Without it, the smooth skin everywhere could be cosmetic smoothing (m4), so neither the anomaly answer nor form C would be unique."
+     },
+     {
+      "image": "c3",
+      "explanation": "Without it, fillers or makeup on the face could have softened deep facial wrinkles into fine lines like those on the chest."
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "action": "keep",
+    "text": "",
+    "reason": "",
+    "protects": [
+     {
+      "image": "c2",
+      "explanation": "Without it, the loose, sagging chest skin could be left over from a large weight loss (m2), which would fit the real law."
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "action": "keep",
+    "text": "",
+    "reason": "",
+    "protects": [
+     {
+      "image": "c2",
+      "explanation": "Without it, raking light on the chest and frontal light on the face could exaggerate the chest texture and hide the facial texture (m2)."
+     },
+     {
+      "image": "c3",
+      "explanation": "Without it, different lighting on face and chest could make unequal wrinkling look equal (m3)."
+     }
+    ]
+   }
+  ],
+  "add": []
+ },
+ "context": [
+  {
+   "id": "k1",
+   "text": "He is a healthy elderly man.",
+   "protects": [
+    {
+     "image": "c4",
+     "explanation": "Without his age, the smooth skin everywhere could belong to a man young enough to have built up little damage (m4). The real law would then explain the image, so the anomaly answer and the localization answer would no longer be unique."
+    },
+    {
+     "image": "c3",
+     "explanation": "Without his age, only faint fine lines on both face and chest could fit a younger man with a short history of exposure, and form B would not be singled out."
+    },
+    {
+     "image": "c2",
+     "explanation": "Without 'healthy', loose, folded chest skin and a taut face could come from an illness (wasting, swelling or a connective-tissue disease) instead of from the law under test."
+    }
+   ]
+  },
+  {
+   "id": "k2",
+   "text": "For decades he has worked long days at an open-air fish market, his face bare to strong sun day after day without sunscreen, while a buttoned shirt kept his chest covered; he has opened his shirt only today.",
+   "protects": [
+    {
+     "image": "real",
+     "explanation": "Without the exposure history, nothing fixes which skin has more DNA damage. The face being more wrinkled than the chest could equally fit or contradict the real law."
+    },
+    {
+     "image": "c2",
+     "explanation": "Without it, the chest could be the more exposed site, and a creased chest with a smooth face would fit the real law. The anomaly answer and form D would no longer be unique."
+    },
+    {
+     "image": "c3",
+     "explanation": "Without it, face and chest could have had the same exposure, and identical fine lines would fit the real law."
+    },
+    {
+     "image": "c4",
+     "explanation": "Without it, he could have had little sun exposure at all, and smooth skin would fit the real law."
+    }
+   ]
+  },
+  {
+   "id": "k3",
+   "text": "His skin is bare and untreated, free of makeup, fillers, injections and any pressure marks from clothing, posture or bedding.",
+   "protects": [
+    {
+     "image": "c2",
+     "explanation": "Without it, the taut face could come from makeup, fillers or injections, and the chest creases could be pressure marks from clothing or posture (m2). The real law would then still hold."
+    },
+    {
+     "image": "c4",
+     "explanation": "Without it, the smooth skin everywhere could be cosmetic smoothing (m4), so neither the anomaly answer nor form C would be unique."
+    },
+    {
+     "image": "c3",
+     "explanation": "Without it, fillers or makeup on the face could have softened deep facial wrinkles into fine lines like those on the chest."
+    }
+   ]
+  },
+  {
+   "id": "k4",
+   "text": "His body weight has stayed steady throughout his adult life.",
+   "protects": [
+    {
+     "image": "c2",
+     "explanation": "Without it, the loose, sagging chest skin could be left over from a large weight loss (m2), which would fit the real law."
+    }
+   ]
+  },
+  {
+   "id": "k5",
+   "text": "Soft daylight from the open market around him, his only source of light, falls evenly on his face and chest alike.",
+   "protects": [
+    {
+     "image": "c2",
+     "explanation": "Without it, raking light on the chest and frontal light on the face could exaggerate the chest texture and hide the facial texture (m2)."
+    },
+    {
+     "image": "c3",
+     "explanation": "Without it, different lighting on face and chest could make unequal wrinkling look equal (m3)."
+    }
+   ]
+  }
+ ],
+ "card_revision": 3,
+ "written": "20261030T132117Z"
+}

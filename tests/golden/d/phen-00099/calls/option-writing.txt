@@ -1,0 +1,17 @@
+Law under test (the register to match):
+  quantity phrase: the extent of degenerative change in the tissue
+  variable phrase: the amount of DNA damage
+
+The two other laws (id | description | standard name, if any):
+d1 | How oily and shiny the skin surface is depends on how much sebum the sebaceous glands secrete, which in turn depends on hormone levels, temperature and body site. | sebaceous secretion (skin oiliness)
+d2 | How grey the hair is depends on age and on how many pigment-producing stem cells remain in the hair follicles. | age-related greying of hair
+
+Law question: Question: Taking the image and the context above as true, does the scene shown in the image need a law to differ from its real-world form, and if so, which one?
+
+Marker words that must not appear in any phrase:
+<marker>
+real
+counterfactual
+normal
+modified
+</marker>

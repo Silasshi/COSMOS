@@ -1,0 +1,10 @@
+{
+ "phen_id": "phen-03486",
+ "title": "Rainbow",
+ "qid": "Q1052",
+ "url": "https://en.wikipedia.org/wiki/Rainbow",
+ "domain_hint": "physics",
+ "cells": "astro-moon;astro-observing;astro-sky-motion;astro-sun;earth-clouds;phy-everyday-optics;phy-sky-optics;phy-waves-sound;set-aircraft;set-bathroom;set-beach;set-desert;set-farm;set-forest;set-garden;set-hotspring-cave-volcano;set-kitchen;set-lake-river;set-mountain;set-night-sky;set-ocean;set-pond;set-rain;set-sports;set-street;set-twilight;set-workshop",
+ "proposed_names": "Rainbow;Supernumerary rainbow;Twinned rainbow;Reflection rainbow;Tertiary rainbow;Rainbow cast by a glass of water;Rainbow in shower spray;Rainbow in garden hose spray;Rainbow over the street after rain;Rainbow in waterfall spray;Rainbow at low sun;Rainbow over farmland;Rainbow in geyser spray;Rainbow (from a hose spray);Rainbow in sprinkler spray;Rainbow in fountain spray",
+ "discipline": "physics"
+}

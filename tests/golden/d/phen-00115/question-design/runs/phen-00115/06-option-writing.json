@@ -1,0 +1,44 @@
+{
+ "phen_id": "phen-00115",
+ "phenomenon_name_id": "air-mass-thunderstorm-d5449882",
+ "card_sha256": "a278a9885e3832d54cff319c10c3fcdad11c5b6b9d7313f429846dce1d3cc3b6",
+ "distractors_sha256": "8f4b10bc513625153bf5c92b565331bf55cd048561f361919b222e4eefeadc4e",
+ "prompt_version": "v2.2 (2026-10-16: no code check for words of an edited picture any more; rule 4 below states it, and the check, comparing word stems without their sense, stopped 4 of 21 families on words of the law itself, such as \"angle\" and crystal \"faces\")",
+ "prompt_file_sha256": "c536a3c3a60b731f8c38a8ff05fe1185c5df773c9f6821a708a5e022aefd23a6",
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "form": {
+  "question": "Question: Taking the context above as true, in the world shown in the image, which variable does the tilt of the storm's updraft tower depend on?",
+  "statements": {
+   "c1": "The vertical wind shear.",
+   "c2": "The height of each cloud tower."
+  },
+  "errors": []
+ },
+ "law": {
+  "tested": "How the tilt of the storm's updraft tower depends on the vertical wind shear.",
+  "d1": "How the vertical wind acceleration in the storm's tower depends on the warmth of air rising along the tilt.",
+  "d2": "How the vertical cooling rate of the storm's saturated air depends on the latent heat of condensing vapour."
+ },
+ "author": {
+  "dropped": [],
+  "waived": []
+ },
+ "state": "done",
+ "check_errors": [],
+ "payload": {
+  "distractors": [
+   {
+    "id": "d1",
+    "y_phrase": "the vertical wind acceleration in the storm's tower",
+    "x_phrase": "the warmth of air rising along the tilt"
+   },
+   {
+    "id": "d2",
+    "y_phrase": "the vertical cooling rate of the storm's saturated air",
+    "x_phrase": "the latent heat of condensing vapour"
+   }
+  ]
+ },
+ "written": "20261016T230802Z"
+}

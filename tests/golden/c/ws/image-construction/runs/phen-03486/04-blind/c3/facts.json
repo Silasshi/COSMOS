@@ -1,0 +1,250 @@
+{
+ "phen_id": "phen-03486",
+ "candidate_id": "c3",
+ "image": {
+  "cid": "c3",
+  "is_real": false,
+  "file": "02-editing/c3/1.png",
+  "sha256": "eb1bec42132710381414077b37e6de593fd49232eb977a5ddae094a9953298cf"
+ },
+ "jpeg_quality": 95,
+ "grid": {
+  "cols": 5,
+  "rows": 8,
+  "text": "5 columns lettered A to E from the left, 8 rows numbered 1 to 8 from the top"
+ },
+ "readers": [
+  "claude",
+  "gpt"
+ ],
+ "failed_round1": [],
+ "facts": [
+  {
+   "id": "q1",
+   "q": "q1",
+   "kind": "locate",
+   "serves": "target",
+   "question": "Which cells contain part of the brightest coloured arc (the bow) in the sky or spray?",
+   "answer": [],
+   "answers": {
+    "claude": [
+     "A1",
+     "B1",
+     "B2",
+     "C2",
+     "C3",
+     "C4",
+     "D4",
+     "D5"
+    ],
+    "gpt": []
+   }
+  },
+  {
+   "id": "q2",
+   "q": "q2",
+   "kind": "locate",
+   "serves": "x-value",
+   "question": "Which cells contain the reddest band of the brightest arc?",
+   "answer": [],
+   "answers": {
+    "claude": [],
+    "gpt": []
+   }
+  },
+  {
+   "id": "q3",
+   "q": "q3",
+   "kind": "locate",
+   "serves": "x-value",
+   "question": "Which cells contain the most violet or blue band of the brightest arc?",
+   "answer": [],
+   "answers": {
+    "claude": [],
+    "gpt": []
+   }
+  },
+  {
+   "id": "q4",
+   "q": "q4",
+   "kind": "locate",
+   "serves": "x-value",
+   "question": "Which cells contain a green band of the brightest arc?",
+   "answer": [],
+   "answers": {
+    "claude": [],
+    "gpt": []
+   }
+  },
+  {
+   "id": "q5",
+   "q": "q5",
+   "kind": "whole",
+   "serves": "target",
+   "question": "Which colour lies along the outer (convex) edge of the brightest arc?",
+   "answer": "unclear",
+   "votes": "1/2",
+   "answers": {
+    "claude": "no distinct colour; the arc is the same colour across its width",
+    "gpt": "there is no arc"
+   }
+  },
+  {
+   "id": "q6",
+   "q": "q6",
+   "kind": "whole",
+   "serves": "target",
+   "question": "Which colour lies along the inner (concave) edge of the brightest arc?",
+   "answer": "unclear",
+   "votes": "1/2",
+   "answers": {
+    "claude": "no distinct colour; the arc is the same colour across its width",
+    "gpt": "there is no arc"
+   }
+  },
+  {
+   "id": "q7",
+   "q": "q7",
+   "kind": "whole",
+   "serves": "target",
+   "question": "What does the brightest arc look like across its width?",
+   "answer": "unclear",
+   "votes": "1/2",
+   "answers": {
+    "claude": "white or nearly colourless",
+    "gpt": "there is no arc"
+   }
+  },
+  {
+   "id": "q10",
+   "q": "q10",
+   "kind": "whole",
+   "serves": "paired",
+   "question": "Is a second, fainter arc visible outside the brightest arc, running alongside it?",
+   "answer": "no second arc",
+   "votes": "2/2",
+   "answers": {
+    "claude": "no second arc",
+    "gpt": "no second arc"
+   }
+  },
+  {
+   "id": "q11",
+   "q": "q11",
+   "kind": "whole",
+   "serves": "paired",
+   "question": "Which colour lies along the outer (convex) edge of the second, fainter arc?",
+   "answer": "there is no second arc",
+   "votes": "2/2",
+   "answers": {
+    "claude": "there is no second arc",
+    "gpt": "there is no second arc"
+   }
+  },
+  {
+   "id": "q12",
+   "q": "q12",
+   "kind": "whole",
+   "serves": "other-cause",
+   "question": "What colour is the light falling on the clouds and the landscape in the picture?",
+   "answer": "white or neutral daylight",
+   "votes": "2/2",
+   "answers": {
+    "claude": "white or neutral daylight",
+    "gpt": "white or neutral daylight"
+   }
+  },
+  {
+   "id": "q13",
+   "q": "q13",
+   "kind": "whole",
+   "serves": "other-cause",
+   "question": "What is the arc seen against or within?",
+   "answer": "unclear",
+   "votes": "1/2",
+   "answers": {
+    "claude": "falling rain or a dark rain cloud",
+    "gpt": "unclear"
+   }
+  },
+  {
+   "id": "q14",
+   "q": "q14",
+   "kind": "whole",
+   "serves": "other-cause",
+   "question": "Are faint pastel bands (pink, purple, green) visible just inside the inner edge of the brightest arc?",
+   "answer": "no",
+   "votes": "2/2",
+   "answers": {
+    "claude": "no",
+    "gpt": "no"
+   }
+  },
+  {
+   "id": "q15",
+   "q": "q15",
+   "kind": "whole",
+   "serves": "other-cause",
+   "question": "Which way do the shadows of objects in the scene point, compared with where the arc is?",
+   "answer": "unclear",
+   "votes": "2/2",
+   "answers": {
+    "claude": "unclear",
+    "gpt": "unclear"
+   }
+  },
+  {
+   "id": "q16",
+   "q": "q16",
+   "kind": "whole",
+   "serves": "other-cause",
+   "question": "Is the Sun or its glare visible in the picture, and if so where is it compared with the arc?",
+   "answer": "no sun or glare visible",
+   "votes": "2/2",
+   "answers": {
+    "claude": "no Sun or glare visible",
+    "gpt": "no Sun or glare visible"
+   }
+  },
+  {
+   "id": "q17",
+   "q": "q17",
+   "kind": "whole",
+   "serves": "adjacent",
+   "question": "How does the sky just inside the brightest arc compare in brightness with the sky just outside it?",
+   "answer": "unclear",
+   "votes": "2/2",
+   "answers": {
+    "claude": "unclear",
+    "gpt": "unclear"
+   }
+  },
+  {
+   "id": "q18",
+   "q": "q18",
+   "kind": "whole",
+   "serves": "paired",
+   "question": "Is a mirror image of the arc visible in water lower in the picture?",
+   "answer": "no",
+   "votes": "2/2",
+   "answers": {
+    "claude": "no",
+    "gpt": "no"
+   }
+  },
+  {
+   "id": "q19",
+   "q": "q19",
+   "kind": "whole",
+   "serves": "exemplar",
+   "question": "Along which part of the brightest arc are its colour bands most sharply separated?",
+   "answer": "unclear",
+   "votes": "2/2",
+   "answers": {
+    "claude": "unclear",
+    "gpt": "unclear"
+   }
+  }
+ ],
+ "read": "20261107T024418Z"
+}

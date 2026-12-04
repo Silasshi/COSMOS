@@ -186,15 +186,4 @@ The code, including the prompts, is released under the Apache License 2.0 (`LICE
 
 ## Image credits
 
-<details>
-<summary>The photographs and icons in the figures of this page</summary>
-
-The figures are those of the paper, and every edited image in them carries the license of its original image.
-
-- Rainbow over Unterer Rheinweg, Basel, Switzerland by Jules Verne Times Two (CC BY-SA 4.0, via Wikimedia Commons): the rainbow of the first figure, of the Visual Deduction figure and of the construction figure.
-- A rainbow at sunset after rain in Gaziantep, Turkey.IMG 2448 by YG01 (CC BY 4.0), Skipton-on-Swale MMB 02 by mattbuck (CC BY-SA 3.0), After the rain - panoramio (9) by Juri Kowski (CC BY-SA 3.0), and Arc en Ciel Plage de Radès by Smailtn (CC BY-SA 4.0), all via Wikimedia Commons: the four observations of the first figure's induction panel.
-- Rainbow over Shorncliffe-01+ by Sheba_Also 17.5 Mil + views (CC BY-SA 2.0, via Flickr) and Double-alaskan-rainbow by Eric Rolph at English Wikipedia (CC BY-SA 2.5, via Wikimedia Commons): retrieved images in the construction figure.
-- Dew 2 by Michael Apel (CC BY 2.5), Phototropism by Tangopaso (CC BY-SA 3.0), and Cotopaxi volcano 2008-06-27T1322 by Gerard Prins (CC BY-SA 3.0), all via Wikimedia Commons, and ESA's PROBA-2 View of Europe's Solar Eclipse by NASA Goddard Photo and Video (CC BY 2.0, via Flickr): the examples figure.
-- The icons, except the Wikipedia mark and the developers' logos beside the model names, are from the Kawaii Lineal color set by Magnific on [Flaticon](https://www.flaticon.com) and are used under the Flaticon free license, which requires this attribution. The COSMOS logo is assembled from the Saturn and Sparkles icons of the Lineal color set by Magnific on Flaticon. The developers' logos are from lobe-icons (MIT License), and each is the trademark of its owner.
-
-</details>
+The figures on this page are those of the paper. The photographs, icons and logos in them are credited, with their authors and licenses, in [CREDITS.md](CREDITS.md).

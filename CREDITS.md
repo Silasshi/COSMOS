@@ -47,3 +47,4 @@ are credited in the dataset release itself, in the `original_image_*` fields of 
   Wikipedia. The marks of Stanford University and the University of Washington are set beside their names, drawn from
   the wordmark and signature published there.
 - The Hugging Face logo beside the dataset link under the affiliations is the trademark of Hugging Face.
+- The globe beside the project-page link under the affiliations is the "globe with meridians" emoji of [Twemoji](https://github.com/jdecked/twemoji), Copyright Twitter, Inc. and other contributors, [CC-BY 4.0](https://creativecommons.org/licenses/by/4.0/), set through the LaTeX `twemojis` package.

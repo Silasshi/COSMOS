@@ -22,6 +22,7 @@
 </p>
 
 <p align="center">
+  <a href="https://arxiv.org/abs/2612.11521"><img src="https://img.shields.io/badge/arXiv-2612.11521-B31B1B?style=flat&logo=arxiv&logoColor=white" alt="Paper on arXiv"></a>
   <a href="https://cosmos-sci.github.io"><img src="https://img.shields.io/badge/Project-Page-2E5AA8?style=flat&logo=googlechrome&logoColor=white" alt="Project page"></a>
   <a href="https://huggingface.co/datasets/Yuhongshi/COSMOS"><img src="https://img.shields.io/badge/Dataset-Hugging%20Face-FFD21E?style=flat&logo=huggingface&logoColor=black" alt="Dataset on Hugging Face"></a>
   <a href="https://cosmos-sci.github.io/#compare"><img src="https://img.shields.io/badge/Leaderboard-19%20VLMs-D7263D?style=flat" alt="Leaderboard"></a>
@@ -37,6 +38,7 @@
 
 ## News
 
+- **2026-12-07**: The paper is on [arXiv](https://arxiv.org/abs/2612.11521).
 - **2026-12-03**: The code is released.
 - **2026-12-02**: The dataset is released on [Hugging Face](https://huggingface.co/datasets/Yuhongshi/COSMOS).
 

@@ -178,11 +178,14 @@ The code, including the prompts, is released under the Apache License 2.0 (`LICE
 
 ```bibtex
 @misc{shi2026cosmos,
-  title  = {Can AI Do Visually Grounded Scientific Reasoning in Counterfactual Worlds?},
-  author = {Shi, Yuhong and Wu, Sean and Yu, Junchi and Liu, Su and
-            Chen, Yupeng and Li, Linjie and Torr, Philip and Lin, Kevin Qinghong},
-  year   = {2026},
-  url    = {https://cosmos-sci.github.io}
+  title={Can AI Do Visually Grounded Scientific Reasoning in Counterfactual Worlds?},
+  author={Yuhong Shi and Sean Wu and Junchi Yu and Su Liu and
+          Yupeng Chen and Linjie Li and Philip Torr and Kevin Qinghong Lin},
+  year={2026},
+  eprint={2612.11521},
+  archivePrefix={arXiv},
+  primaryClass={cs.CV},
+  url={https://arxiv.org/abs/2612.11521}
 }
 ```
 

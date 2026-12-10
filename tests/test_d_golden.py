@@ -5,8 +5,9 @@ Some fields of the stored package cannot be reproduced from the files stored her
 (`assembled`), and the hashes of inputs that were redacted before they were stored (`review.sha256`, and in
 `identity` the hashes of the design record, the distractor and the option files); and the names, versions and
 hashes of the prompt files it was built from (`identity.files`). They are taken from the stored package, and
-everything else must be equal byte for byte. With them put back, the package's hash is the hash the release
-list names."""
+everything else must be equal byte for byte. With them put back, the package's hash is the hash its release row
+records. The option order, the letters and the correct answers of the three stored packages, and the texts of
+phen-00115 and phen-00099, are those of the released packages."""
 import hashlib
 import json
 import shutil

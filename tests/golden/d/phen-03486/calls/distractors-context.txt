@@ -140,9 +140,9 @@ The three questions every image of the family will be asked:
   None of the above.
 - form question: Question: Taking the image and the context above as true, in the world shown in the image, how does the refractive index of water depend on the wavelength of the light? In the options below, "it" means the refractive index of water and "the variable" means the wavelength of the light.
   options:
-  A. It stays at one level for every value of the variable, still switched on.
+  A. It keeps increasing as the variable increases, across the values in the scene.
   B. It keeps decreasing as the variable increases, across the values in the scene.
-  C. It keeps increasing as the variable increases, across the values in the scene.
+  C. It stays at one level for every value of the variable, still switched on.
   D. None of the above.
 
 Words that must not appear in any context sentence:

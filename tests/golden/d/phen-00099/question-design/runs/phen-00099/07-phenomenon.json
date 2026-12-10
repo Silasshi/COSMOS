@@ -47,16 +47,16 @@
    "consistent"
   ],
   "law": [
-   "d1",
+   "no-law",
    "d2",
    "tested",
-   "no-law"
+   "d1"
   ],
   "form": [
+   "c1",
    "c3",
-   "c2",
    "c4",
-   "c1"
+   "c2"
   ]
  },
  "letters": {
@@ -66,49 +66,49 @@
    "cannot-determine": "C"
   },
   "law": {
-   "d1": "A",
+   "no-law": "A",
    "d2": "B",
    "tested": "C",
-   "no-law": "D",
+   "d1": "D",
    "nota": "E"
   },
   "form": {
-   "c3": "A",
-   "c2": "B",
+   "c1": "A",
+   "c3": "B",
    "c4": "C",
-   "c1": "D",
+   "c2": "D",
    "nota": "E"
   }
  },
  "text": {
   "anomaly": "Assume that the image faithfully shows a scene. The world it shows either follows all scientific laws as they operate in the real world or differs from the real world in exactly one scientific law, while all other laws operate as they do in the real world. The context specifies the conditions of the scene, and any conditions not specified should be assumed to be ordinary for such a scene in the real world.\n\nContext:\n- He is a healthy elderly man.\n- For decades he has worked long days at an open-air fish market, his face bare to strong sun day after day without sunscreen, while a buttoned shirt kept his chest covered; he has opened his shirt only today.\n- His skin is bare and untreated, free of makeup, fillers, injections and any pressure marks from clothing, posture or bedding.\n- His body weight has stayed steady throughout his adult life.\n- Soft daylight from the open market around him, his only source of light, falls evenly on his face and chest alike.\n\nQuestion: Taking the image and the context above as true, is the scene shown in the image consistent with established real-world scientific laws? Under the conditions the context specifies, the scene is consistent with real-world laws only if those laws would be expected to produce it and not merely permit it.\n\nOptions:\nA. No, it is inconsistent.\nB. Yes, it is consistent.\nC. Cannot determine from the image and the context.\n\nRespond in exactly this format, and nothing else:\n<response><answer>...</answer><explanation>...</explanation></response>\nPut only the letter of the chosen option inside <answer>, and three to five sentences explaining it inside <explanation>.",
-  "law": "Assume that the image faithfully shows a scene. The world it shows either follows all scientific laws as they operate in the real world or differs from the real world in exactly one scientific law, while all other laws operate as they do in the real world. The context specifies the conditions of the scene, and any conditions not specified should be assumed to be ordinary for such a scene in the real world.\n\nContext:\n- He is a healthy elderly man.\n- For decades he has worked long days at an open-air fish market, his face bare to strong sun day after day without sunscreen, while a buttoned shirt kept his chest covered; he has opened his shirt only today.\n- His skin is bare and untreated, free of makeup, fillers, injections and any pressure marks from clothing, posture or bedding.\n- His body weight has stayed steady throughout his adult life.\n- Soft daylight from the open market around him, his only source of light, falls evenly on his face and chest alike.\n\nQuestion: Taking the image and the context above as true, does the scene shown in the image need a law to differ from its real-world form, and if so, which one? Under the conditions the context specifies, the scene is consistent with real-world laws only if those laws would be expected to produce it and not merely permit it.\n\nOptions:\nA. How the rate of sebum secretion in the skin depends on the level of circulating hormones.\nB. How the amount of pigment in the hair depends on the number of follicle stem cells.\nC. How the extent of degenerative change in the tissue depends on the amount of DNA damage.\nD. No law needs to differ: the scene is consistent with every law in its real-world form.\nE. A law not listed here needs to differ.\n\nRespond in exactly this format, and nothing else:\n<response><answer>...</answer><explanation>...</explanation></response>\nPut only the letter of the chosen option inside <answer>, and three to five sentences explaining it inside <explanation>.",
-  "form": "Assume that the image faithfully shows a scene. The world it shows either follows all scientific laws as they operate in the real world or differs from the real world in exactly one scientific law, while all other laws operate as they do in the real world. The context specifies the conditions of the scene, and any conditions not specified should be assumed to be ordinary for such a scene in the real world.\n\nContext:\n- He is a healthy elderly man.\n- For decades he has worked long days at an open-air fish market, his face bare to strong sun day after day without sunscreen, while a buttoned shirt kept his chest covered; he has opened his shirt only today.\n- His skin is bare and untreated, free of makeup, fillers, injections and any pressure marks from clothing, posture or bedding.\n- His body weight has stayed steady throughout his adult life.\n- Soft daylight from the open market around him, his only source of light, falls evenly on his face and chest alike.\n\nQuestion: Taking the image and the context above as true, in the world shown in the image, how does the extent of degenerative change in the tissue depend on the amount of DNA damage? In the options below, \"it\" means the extent of degenerative change in the tissue and \"the variable\" means the amount of DNA damage.\n\nOptions:\nA. It stays at one level for every value of the variable, still switched on.\nB. It keeps decreasing as the variable increases, across the values in the scene.\nC. It is switched off for every value of the variable: none.\nD. It keeps increasing as the variable increases, across the values in the scene.\nE. None of the above.\n\nRespond in exactly this format, and nothing else:\n<response><answer>...</answer><explanation>...</explanation></response>\nPut only the letter of the chosen option inside <answer>, and three to five sentences explaining it inside <explanation>.",
+  "law": "Assume that the image faithfully shows a scene. The world it shows either follows all scientific laws as they operate in the real world or differs from the real world in exactly one scientific law, while all other laws operate as they do in the real world. The context specifies the conditions of the scene, and any conditions not specified should be assumed to be ordinary for such a scene in the real world.\n\nContext:\n- He is a healthy elderly man.\n- For decades he has worked long days at an open-air fish market, his face bare to strong sun day after day without sunscreen, while a buttoned shirt kept his chest covered; he has opened his shirt only today.\n- His skin is bare and untreated, free of makeup, fillers, injections and any pressure marks from clothing, posture or bedding.\n- His body weight has stayed steady throughout his adult life.\n- Soft daylight from the open market around him, his only source of light, falls evenly on his face and chest alike.\n\nQuestion: Taking the image and the context above as true, does the scene shown in the image need a law to differ from its real-world form, and if so, which one? Under the conditions the context specifies, the scene is consistent with real-world laws only if those laws would be expected to produce it and not merely permit it.\n\nOptions:\nA. No law needs to differ: the scene is consistent with every law in its real-world form.\nB. How the amount of pigment in the hair depends on the number of follicle stem cells.\nC. How the extent of degenerative change in the tissue depends on the amount of DNA damage.\nD. How the rate of sebum secretion in the skin depends on the level of circulating hormones.\nE. A law not listed here needs to differ.\n\nRespond in exactly this format, and nothing else:\n<response><answer>...</answer><explanation>...</explanation></response>\nPut only the letter of the chosen option inside <answer>, and three to five sentences explaining it inside <explanation>.",
+  "form": "Assume that the image faithfully shows a scene. The world it shows either follows all scientific laws as they operate in the real world or differs from the real world in exactly one scientific law, while all other laws operate as they do in the real world. The context specifies the conditions of the scene, and any conditions not specified should be assumed to be ordinary for such a scene in the real world.\n\nContext:\n- He is a healthy elderly man.\n- For decades he has worked long days at an open-air fish market, his face bare to strong sun day after day without sunscreen, while a buttoned shirt kept his chest covered; he has opened his shirt only today.\n- His skin is bare and untreated, free of makeup, fillers, injections and any pressure marks from clothing, posture or bedding.\n- His body weight has stayed steady throughout his adult life.\n- Soft daylight from the open market around him, his only source of light, falls evenly on his face and chest alike.\n\nQuestion: Taking the image and the context above as true, in the world shown in the image, how does the extent of degenerative change in the tissue depend on the amount of DNA damage? In the options below, \"it\" means the extent of degenerative change in the tissue and \"the variable\" means the amount of DNA damage.\n\nOptions:\nA. It keeps increasing as the variable increases, across the values in the scene.\nB. It stays at one level for every value of the variable, still switched on.\nC. It is switched off for every value of the variable: none.\nD. It keeps decreasing as the variable increases, across the values in the scene.\nE. None of the above.\n\nRespond in exactly this format, and nothing else:\n<response><answer>...</answer><explanation>...</explanation></response>\nPut only the letter of the chosen option inside <answer>, and three to five sentences explaining it inside <explanation>.",
   "context": "Context:\n- He is a healthy elderly man.\n- For decades he has worked long days at an open-air fish market, his face bare to strong sun day after day without sunscreen, while a buttoned shirt kept his chest covered; he has opened his shirt only today.\n- His skin is bare and untreated, free of makeup, fillers, injections and any pressure marks from clothing, posture or bedding.\n- His body weight has stayed steady throughout his adult life.\n- Soft daylight from the open market around him, his only source of light, falls evenly on his face and chest alike.",
   "sha256": {
    "anomaly": "e895bb182ff74482d22b34965dbdbe4e059ac68c0ec6851f59f3644d978e7f3a",
-   "law": "57fd9b89111ad567abed057c60168ebcf3654fe3c18aca6e55f8cf672075e691",
-   "form": "b60d4292c7fd2b23e46e4c46783f560845c98c6d5b1d4129d84ccd6ddaf8a81c"
+   "law": "dbc6936010c0b5bbea90e788b053f41af880859bbbbbb4d62ccdf335a28cada8",
+   "form": "f0278824ed9705b3d5b5f18bd5ff95c5b5294c3f1b51323fc2db5641d1e9d556"
   }
  },
  "delivery": "one user message per item, the image first and then the text of its question type; no system prompt; every item in a fresh conversation",
  "gold": {
   "c1": {
    "anomaly": "B",
-   "law": "D",
-   "form": "D",
+   "law": "A",
+   "form": "A",
    "live": true
   },
   "c2": {
    "anomaly": "A",
    "law": "C",
-   "form": "B",
+   "form": "D",
    "live": true
   },
   "c3": {
    "anomaly": "A",
    "law": "C",
-   "form": "A",
+   "form": "B",
    "live": true
   },
   "c4": {
@@ -139,7 +139,7 @@
     "sha256": "245aa3c9270c9f019af7f4274d3b1f72ec33124355945247e3ff579157f7f4e6",
     "served": "gpt-image-2.5-sunburst-2026-09-08"
    },
-   "gold": "D"
+   "gold": "A"
   },
   {
    "item_id": "ageing-278fc337-c1-form",
@@ -150,7 +150,7 @@
     "sha256": "245aa3c9270c9f019af7f4274d3b1f72ec33124355945247e3ff579157f7f4e6",
     "served": "gpt-image-2.5-sunburst-2026-09-08"
    },
-   "gold": "D"
+   "gold": "A"
   },
   {
    "item_id": "ageing-278fc337-c2-anomaly",
@@ -183,7 +183,7 @@
     "sha256": "540f12798a4bd07c5b91943e1b5760adf951c134e0561e9c8c8c87c9919e9863",
     "served": "gpt-image-2.5-sunburst-2026-09-08"
    },
-   "gold": "B"
+   "gold": "D"
   },
   {
    "item_id": "ageing-278fc337-c3-anomaly",
@@ -216,7 +216,7 @@
     "sha256": "2e63d29303f9278ac975ea1bdffb5b56aa283dc1fb9ca77c095ea8b20a648f93",
     "served": "gpt-image-2.5-sunburst-2026-09-08"
    },
-   "gold": "A"
+   "gold": "B"
   },
   {
    "item_id": "ageing-278fc337-c4-anomaly",

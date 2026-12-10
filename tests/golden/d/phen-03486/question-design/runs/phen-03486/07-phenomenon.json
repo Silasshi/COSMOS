@@ -47,15 +47,15 @@
    "inconsistent"
   ],
   "law": [
-   "d1",
-   "no-law",
+   "tested",
    "d2",
-   "tested"
+   "no-law",
+   "d1"
   ],
   "form": [
-   "c3",
+   "c2",
    "c1",
-   "c2"
+   "c3"
   ]
  },
  "letters": {
@@ -65,48 +65,48 @@
    "cannot-determine": "C"
   },
   "law": {
-   "d1": "A",
-   "no-law": "B",
-   "d2": "C",
-   "tested": "D",
+   "tested": "A",
+   "d2": "B",
+   "no-law": "C",
+   "d1": "D",
    "nota": "E"
   },
   "form": {
-   "c3": "A",
+   "c2": "A",
    "c1": "B",
-   "c2": "C",
+   "c3": "C",
    "nota": "D"
   }
  },
  "text": {
   "anomaly": "Assume that the image faithfully shows a scene. The world it shows either follows all scientific laws as they operate in the real world or differs from the real world in exactly one scientific law, while all other laws operate as they do in the real world. The context specifies the conditions of the scene, and any conditions not specified should be assumed to be ordinary for such a scene in the real world.\n\nContext:\n- The arc is the primary rainbow, standing in falling rain on the side of the sky opposite the Sun.\n- It is daytime, and the afternoon Sun stands well above the horizon, lighting the rain with white daylight.\n\nQuestion: Taking the image and the context above as true, is the scene shown in the image consistent with established real-world scientific laws? Under the conditions the context specifies, the scene is consistent with real-world laws only if those laws would be expected to produce it and not merely permit it.\n\nOptions:\nA. Yes, it is consistent.\nB. No, it is inconsistent.\nC. Cannot determine from the image and the context.\n\nRespond in exactly this format, and nothing else:\n<response><answer>...</answer><explanation>...</explanation></response>\nPut only the letter of the chosen option inside <answer>, and three to five sentences explaining it inside <explanation>.",
-  "law": "Assume that the image faithfully shows a scene. The world it shows either follows all scientific laws as they operate in the real world or differs from the real world in exactly one scientific law, while all other laws operate as they do in the real world. The context specifies the conditions of the scene, and any conditions not specified should be assumed to be ordinary for such a scene in the real world.\n\nContext:\n- The arc is the primary rainbow, standing in falling rain on the side of the sky opposite the Sun.\n- It is daytime, and the afternoon Sun stands well above the horizon, lighting the rain with white daylight.\n\nQuestion: Taking the image and the context above as true, does the scene shown in the image need a law to differ from its real-world form, and if so, which one? Under the conditions the context specifies, the scene is consistent with real-world laws only if those laws would be expected to produce it and not merely permit it.\n\nOptions:\nA. How the reflectance of a water surface depends on the angle of incidence of the light.\nB. No law needs to differ: the scene is consistent with every law in its real-world form.\nC. How the scattering strength of air depends on the wavelength of the light.\nD. How the refractive index of water depends on the wavelength of the light.\nE. A law not listed here needs to differ.\n\nRespond in exactly this format, and nothing else:\n<response><answer>...</answer><explanation>...</explanation></response>\nPut only the letter of the chosen option inside <answer>, and three to five sentences explaining it inside <explanation>.",
-  "form": "Assume that the image faithfully shows a scene. The world it shows either follows all scientific laws as they operate in the real world or differs from the real world in exactly one scientific law, while all other laws operate as they do in the real world. The context specifies the conditions of the scene, and any conditions not specified should be assumed to be ordinary for such a scene in the real world.\n\nContext:\n- The arc is the primary rainbow, standing in falling rain on the side of the sky opposite the Sun.\n- It is daytime, and the afternoon Sun stands well above the horizon, lighting the rain with white daylight.\n\nQuestion: Taking the image and the context above as true, in the world shown in the image, how does the refractive index of water depend on the wavelength of the light? In the options below, \"it\" means the refractive index of water and \"the variable\" means the wavelength of the light.\n\nOptions:\nA. It stays at one level for every value of the variable, still switched on.\nB. It keeps decreasing as the variable increases, across the values in the scene.\nC. It keeps increasing as the variable increases, across the values in the scene.\nD. None of the above.\n\nRespond in exactly this format, and nothing else:\n<response><answer>...</answer><explanation>...</explanation></response>\nPut only the letter of the chosen option inside <answer>, and three to five sentences explaining it inside <explanation>.",
+  "law": "Assume that the image faithfully shows a scene. The world it shows either follows all scientific laws as they operate in the real world or differs from the real world in exactly one scientific law, while all other laws operate as they do in the real world. The context specifies the conditions of the scene, and any conditions not specified should be assumed to be ordinary for such a scene in the real world.\n\nContext:\n- The arc is the primary rainbow, standing in falling rain on the side of the sky opposite the Sun.\n- It is daytime, and the afternoon Sun stands well above the horizon, lighting the rain with white daylight.\n\nQuestion: Taking the image and the context above as true, does the scene shown in the image need a law to differ from its real-world form, and if so, which one? Under the conditions the context specifies, the scene is consistent with real-world laws only if those laws would be expected to produce it and not merely permit it.\n\nOptions:\nA. How the refractive index of water depends on the wavelength of the light.\nB. How the scattering strength of air depends on the wavelength of the light.\nC. No law needs to differ: the scene is consistent with every law in its real-world form.\nD. How the reflectance of a water surface depends on the angle of incidence of the light.\nE. A law not listed here needs to differ.\n\nRespond in exactly this format, and nothing else:\n<response><answer>...</answer><explanation>...</explanation></response>\nPut only the letter of the chosen option inside <answer>, and three to five sentences explaining it inside <explanation>.",
+  "form": "Assume that the image faithfully shows a scene. The world it shows either follows all scientific laws as they operate in the real world or differs from the real world in exactly one scientific law, while all other laws operate as they do in the real world. The context specifies the conditions of the scene, and any conditions not specified should be assumed to be ordinary for such a scene in the real world.\n\nContext:\n- The arc is the primary rainbow, standing in falling rain on the side of the sky opposite the Sun.\n- It is daytime, and the afternoon Sun stands well above the horizon, lighting the rain with white daylight.\n\nQuestion: Taking the image and the context above as true, in the world shown in the image, how does the refractive index of water depend on the wavelength of the light? In the options below, \"it\" means the refractive index of water and \"the variable\" means the wavelength of the light.\n\nOptions:\nA. It keeps increasing as the variable increases, across the values in the scene.\nB. It keeps decreasing as the variable increases, across the values in the scene.\nC. It stays at one level for every value of the variable, still switched on.\nD. None of the above.\n\nRespond in exactly this format, and nothing else:\n<response><answer>...</answer><explanation>...</explanation></response>\nPut only the letter of the chosen option inside <answer>, and three to five sentences explaining it inside <explanation>.",
   "context": "Context:\n- The arc is the primary rainbow, standing in falling rain on the side of the sky opposite the Sun.\n- It is daytime, and the afternoon Sun stands well above the horizon, lighting the rain with white daylight.",
   "sha256": {
    "anomaly": "072cc6422a8d2efb2b7c99581579e7079b5537f1e193d824490d803c2dbf542d",
-   "law": "8d0680c135a306b8e2005038d73c5c17cf61323993ec89ee55752f49be80f07c",
-   "form": "6de6d46198ddf09d7b304f5ae8ac4eb06308cdf723790c07d477b096e566570e"
+   "law": "3a148983ec85faa8080ad90175d8629002696a7727fc2dddb43a19474fa4a298",
+   "form": "3e7a4041135694d0746669aa03bbafd5fa36a010792e0e332426bd438d7d631e"
   }
  },
  "delivery": "one user message per item, the image first and then the text of its question type; no system prompt; every item in a fresh conversation",
  "gold": {
   "c1": {
    "anomaly": "A",
-   "law": "B",
+   "law": "C",
    "form": "B",
    "live": true
   },
   "c2": {
    "anomaly": "B",
-   "law": "D",
-   "form": "C",
+   "law": "A",
+   "form": "A",
    "live": true
   },
   "c3": {
    "anomaly": "B",
-   "law": "D",
-   "form": "A",
+   "law": "A",
+   "form": "C",
    "live": true
   }
  },
@@ -131,7 +131,7 @@
     "sha256": "345fe08cc2e92211e2b69b8c4ddfb1be1d79127b8b508646bafb0363f2edb7ae",
     "served": "gpt-image-2.5-sunburst-2026-09-08"
    },
-   "gold": "B"
+   "gold": "C"
   },
   {
    "item_id": "rainbow-f196c183-c1-form",
@@ -164,7 +164,7 @@
     "sha256": "7acc22817ed2e46dde5a59eac004e8e017aaffd661fe0b06801ae02a4e949ae6",
     "served": "gpt-image-2.5-sunburst-2026-09-08"
    },
-   "gold": "D"
+   "gold": "A"
   },
   {
    "item_id": "rainbow-f196c183-c2-form",
@@ -175,7 +175,7 @@
     "sha256": "7acc22817ed2e46dde5a59eac004e8e017aaffd661fe0b06801ae02a4e949ae6",
     "served": "gpt-image-2.5-sunburst-2026-09-08"
    },
-   "gold": "C"
+   "gold": "A"
   },
   {
    "item_id": "rainbow-f196c183-c3-anomaly",
@@ -197,7 +197,7 @@
     "sha256": "eb1bec42132710381414077b37e6de593fd49232eb977a5ddae094a9953298cf",
     "served": "gpt-image-2.5-sunburst-2026-09-08"
    },
-   "gold": "D"
+   "gold": "A"
   },
   {
    "item_id": "rainbow-f196c183-c3-form",
@@ -208,7 +208,7 @@
     "sha256": "eb1bec42132710381414077b37e6de593fd49232eb977a5ddae094a9953298cf",
     "served": "gpt-image-2.5-sunburst-2026-09-08"
    },
-   "gold": "A"
+   "gold": "C"
   }
  ],
  "receipt": {

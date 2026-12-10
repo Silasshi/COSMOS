@@ -47,14 +47,14 @@
    "inconsistent"
   ],
   "law": [
-   "d1",
    "d2",
    "no-law",
-   "tested"
+   "tested",
+   "d1"
   ],
   "form": [
-   "c1",
-   "c2"
+   "c2",
+   "c1"
   ]
  },
  "letters": {
@@ -64,41 +64,41 @@
    "cannot-determine": "C"
   },
   "law": {
-   "d1": "A",
-   "d2": "B",
-   "no-law": "C",
-   "tested": "D",
+   "d2": "A",
+   "no-law": "B",
+   "tested": "C",
+   "d1": "D",
    "nota": "E"
   },
   "form": {
-   "c1": "A",
-   "c2": "B",
+   "c2": "A",
+   "c1": "B",
    "nota": "C"
   }
  },
  "text": {
   "anomaly": "Assume that the image faithfully shows a scene. The world it shows either follows all scientific laws as they operate in the real world or differs from the real world in exactly one scientific law, while all other laws operate as they do in the real world. The context specifies the conditions of the scene, and any conditions not specified should be assumed to be ordinary for such a scene in the real world.\n\nContext:\n- On the afternoon this storm grew, the upper-air sounding showed light winds at every height, from the ground up to above the tops of the tallest cloud towers.\n\nQuestion: Taking the image and the context above as true, is the scene shown in the image consistent with established real-world scientific laws? Under the conditions the context specifies, the scene is consistent with real-world laws only if those laws would be expected to produce it and not merely permit it.\n\nOptions:\nA. Yes, it is consistent.\nB. No, it is inconsistent.\nC. Cannot determine from the image and the context.\n\nRespond in exactly this format, and nothing else:\n<response><answer>...</answer><explanation>...</explanation></response>\nPut only the letter of the chosen option inside <answer>, and three to five sentences explaining it inside <explanation>.",
-  "law": "Assume that the image faithfully shows a scene. The world it shows either follows all scientific laws as they operate in the real world or differs from the real world in exactly one scientific law, while all other laws operate as they do in the real world. The context specifies the conditions of the scene, and any conditions not specified should be assumed to be ordinary for such a scene in the real world.\n\nContext:\n- On the afternoon this storm grew, the upper-air sounding showed light winds at every height, from the ground up to above the tops of the tallest cloud towers.\n\nQuestion: Taking the image and the context above as true, does the scene shown in the image need a law to differ from its real-world form, and if so, which one? Under the conditions the context specifies, the scene is consistent with real-world laws only if those laws would be expected to produce it and not merely permit it.\n\nOptions:\nA. How the vertical wind acceleration in the storm's tower depends on the warmth of air rising along the tilt.\nB. How the vertical cooling rate of the storm's saturated air depends on the latent heat of condensing vapour.\nC. No law needs to differ: the scene is consistent with every law in its real-world form.\nD. How the tilt of the storm's updraft tower depends on the vertical wind shear.\nE. A law not listed here needs to differ.\n\nRespond in exactly this format, and nothing else:\n<response><answer>...</answer><explanation>...</explanation></response>\nPut only the letter of the chosen option inside <answer>, and three to five sentences explaining it inside <explanation>.",
-  "form": "Assume that the image faithfully shows a scene. The world it shows either follows all scientific laws as they operate in the real world or differs from the real world in exactly one scientific law, while all other laws operate as they do in the real world. The context specifies the conditions of the scene, and any conditions not specified should be assumed to be ordinary for such a scene in the real world.\n\nContext:\n- On the afternoon this storm grew, the upper-air sounding showed light winds at every height, from the ground up to above the tops of the tallest cloud towers.\n\nQuestion: Taking the image and the context above as true, in the world shown in the image, which variable does the tilt of the storm's updraft tower depend on?\n\nOptions:\nA. The vertical wind shear.\nB. The height of each cloud tower.\nC. None of the above.\n\nRespond in exactly this format, and nothing else:\n<response><answer>...</answer><explanation>...</explanation></response>\nPut only the letter of the chosen option inside <answer>, and three to five sentences explaining it inside <explanation>.",
+  "law": "Assume that the image faithfully shows a scene. The world it shows either follows all scientific laws as they operate in the real world or differs from the real world in exactly one scientific law, while all other laws operate as they do in the real world. The context specifies the conditions of the scene, and any conditions not specified should be assumed to be ordinary for such a scene in the real world.\n\nContext:\n- On the afternoon this storm grew, the upper-air sounding showed light winds at every height, from the ground up to above the tops of the tallest cloud towers.\n\nQuestion: Taking the image and the context above as true, does the scene shown in the image need a law to differ from its real-world form, and if so, which one? Under the conditions the context specifies, the scene is consistent with real-world laws only if those laws would be expected to produce it and not merely permit it.\n\nOptions:\nA. How the vertical cooling rate of the storm's saturated air depends on the latent heat of condensing vapour.\nB. No law needs to differ: the scene is consistent with every law in its real-world form.\nC. How the tilt of the storm's updraft tower depends on the vertical wind shear.\nD. How the vertical wind acceleration in the storm's tower depends on the warmth of air rising along the tilt.\nE. A law not listed here needs to differ.\n\nRespond in exactly this format, and nothing else:\n<response><answer>...</answer><explanation>...</explanation></response>\nPut only the letter of the chosen option inside <answer>, and three to five sentences explaining it inside <explanation>.",
+  "form": "Assume that the image faithfully shows a scene. The world it shows either follows all scientific laws as they operate in the real world or differs from the real world in exactly one scientific law, while all other laws operate as they do in the real world. The context specifies the conditions of the scene, and any conditions not specified should be assumed to be ordinary for such a scene in the real world.\n\nContext:\n- On the afternoon this storm grew, the upper-air sounding showed light winds at every height, from the ground up to above the tops of the tallest cloud towers.\n\nQuestion: Taking the image and the context above as true, in the world shown in the image, which variable does the tilt of the storm's updraft tower depend on?\n\nOptions:\nA. The height of each cloud tower.\nB. The vertical wind shear.\nC. None of the above.\n\nRespond in exactly this format, and nothing else:\n<response><answer>...</answer><explanation>...</explanation></response>\nPut only the letter of the chosen option inside <answer>, and three to five sentences explaining it inside <explanation>.",
   "context": "Context:\n- On the afternoon this storm grew, the upper-air sounding showed light winds at every height, from the ground up to above the tops of the tallest cloud towers.",
   "sha256": {
    "anomaly": "a3c0c7b5a742681db7b0e581b74d21ed7fe0f1c87fe57dbbd44763bdd98c2190",
-   "law": "66c4bb9016670a04b5362c545a638e69c93fd701fbd8b88ab82954b36dc192c6",
-   "form": "0add9cc6d49c43a29a0771320fb7d1526bb5ebaa19e37833920d62418b0a4c17"
+   "law": "45ddd652d724dcbbb4215f1f679f387477979a64a7c05eca1e00d90701a698d5",
+   "form": "f43cb23594fd4615e25a2480a4645bda5daff4ccdbdd40d4ce0d5f940843e562"
   }
  },
  "delivery": "one user message per item, the image first and then the text of its question type; no system prompt; every item in a fresh conversation",
  "gold": {
   "c1": {
    "anomaly": "A",
-   "law": "C",
-   "form": "A",
+   "law": "B",
+   "form": "B",
    "live": true
   },
   "c2": {
    "anomaly": "B",
-   "law": "D",
-   "form": "B",
+   "law": "C",
+   "form": "A",
    "live": true
   }
  },
@@ -123,7 +123,7 @@
     "sha256": "cf855bf64d7e2ea4c6a86d10152176d922a9008a3f5825b460b82b205d297025",
     "served": "gpt-image-2.5-sunburst-2026-09-08"
    },
-   "gold": "C"
+   "gold": "B"
   },
   {
    "item_id": "air-mass-thunderstorm-d5449882-c1-form",
@@ -134,7 +134,7 @@
     "sha256": "cf855bf64d7e2ea4c6a86d10152176d922a9008a3f5825b460b82b205d297025",
     "served": "gpt-image-2.5-sunburst-2026-09-08"
    },
-   "gold": "A"
+   "gold": "B"
   },
   {
    "item_id": "air-mass-thunderstorm-d5449882-c2-anomaly",
@@ -156,7 +156,7 @@
     "sha256": "0bbf91e9ac23b31c75da6773b0d2f132767c81b49439e3f36225c23184504fe1",
     "served": "gpt-image-2.5-sunburst-2026-09-08"
    },
-   "gold": "D"
+   "gold": "C"
   },
   {
    "item_id": "air-mass-thunderstorm-d5449882-c2-form",
@@ -167,7 +167,7 @@
     "sha256": "0bbf91e9ac23b31c75da6773b0d2f132767c81b49439e3f36225c23184504fe1",
     "served": "gpt-image-2.5-sunburst-2026-09-08"
    },
-   "gold": "B"
+   "gold": "A"
   }
  ],
  "receipt": {

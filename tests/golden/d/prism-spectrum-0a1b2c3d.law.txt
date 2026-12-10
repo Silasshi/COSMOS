@@ -8,10 +8,10 @@ Context:
 Question: Taking the image and the context above as true, does the scene shown in the image need a law to differ from its real-world form, and if so, which one? Under the conditions the context specifies, the scene is consistent with real-world laws only if those laws would be expected to produce it and not merely permit it.
 
 Options:
-A. How the reflectance of the glass depends on the angle of the light.
+A. No law needs to differ: the scene is consistent with every law in its real-world form.
 B. How the absorbance of the glass depends on the path length of the light.
-C. How the refractive index of the glass depends on the wavelength of the light.
-D. No law needs to differ: the scene is consistent with every law in its real-world form.
+C. How the reflectance of the glass depends on the angle of the light.
+D. How the refractive index of the glass depends on the wavelength of the light.
 E. A law not listed here needs to differ.
 
 Respond in exactly this format, and nothing else:

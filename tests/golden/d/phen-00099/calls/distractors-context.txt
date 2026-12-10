@@ -147,10 +147,10 @@ The three questions every image of the family will be asked:
   None of the above.
 - form question: Question: Taking the image and the context above as true, in the world shown in the image, how does the extent of degenerative change in the tissue depend on the amount of DNA damage? In the options below, "it" means the extent of degenerative change in the tissue and "the variable" means the amount of DNA damage.
   options:
-  A. It stays at one level for every value of the variable, still switched on.
-  B. It keeps decreasing as the variable increases, across the values in the scene.
+  A. It keeps increasing as the variable increases, across the values in the scene.
+  B. It stays at one level for every value of the variable, still switched on.
   C. It is switched off for every value of the variable: none.
-  D. It keeps increasing as the variable increases, across the values in the scene.
+  D. It keeps decreasing as the variable increases, across the values in the scene.
   E. None of the above.
 
 Words that must not appear in any context sentence:

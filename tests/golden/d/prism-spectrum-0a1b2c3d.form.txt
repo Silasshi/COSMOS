@@ -8,10 +8,10 @@ Context:
 Question: Taking the image and the context above as true, in the world shown in the image, how does the refractive index of the glass depend on the wavelength of the light? In the options below, "it" means the refractive index of the glass and "the variable" means the wavelength of the light.
 
 Options:
-A. It keeps increasing as the variable increases, across the values in the scene.
+A. It stays at one level for every value of the variable, still switched on.
 B. It is switched off for every value of the variable: 1.
-C. It stays at one level for every value of the variable, still switched on.
-D. It keeps decreasing as the variable increases, across the values in the scene.
+C. It keeps decreasing as the variable increases, across the values in the scene.
+D. It keeps increasing as the variable increases, across the values in the scene.
 E. None of the above.
 
 Respond in exactly this format, and nothing else:

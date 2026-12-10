@@ -182,11 +182,17 @@ def seed(phenomenon_name_id: str) -> str:
     return sha256_text(phenomenon_name_id)
 
 
+# The key each question enters the order hash under. The released packages were ordered with these keys, so they
+# are fixed: another key would reorder the options and change the correct letters.
+ORDER_KEYS = {"anomaly": "rp", "law": "ll", "form": "li"}
+
+
 def order(phenomenon_name_id: str, question: str, keys: list[str]) -> list[str]:
     """The substantive options of one question in the phenomenon's order: sorted by a hash of the seed, the
-    question and the option, so the order depends on nothing else and is the same on every item."""
+    question's order key and the option, so the order depends on nothing else and is the same on every item."""
     s = seed(phenomenon_name_id)
-    return sorted(keys, key=lambda k: sha256_text(f"{s}:{question}:{k}"))
+    q = ORDER_KEYS[question]
+    return sorted(keys, key=lambda k: sha256_text(f"{s}:{q}:{k}"))
 
 
 def null_value(card: dict, c: dict) -> str:
